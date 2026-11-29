@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 4076,
+ "count": 4086,
  "forms": [
   {
    "number": "270000001",
@@ -88013,6 +88013,78 @@
    ]
   },
   {
+   "number": "270001939",
+   "funding_year": "2027",
+   "entity_name": "LOCKWOOD SCHOOL DISTRICT 26 a.k.a. Lockwood Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134785",
+   "city": "LOCKWOOD",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983982-USAC_FCC_FORM_470_APPLICATION_270001939_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983974-2027%20Form%20470%20RFP%20_%20Internet%20_%2011.28.2026%20_%20Lockwood%20School%20District.pdf"
+   ],
+   "certified_at": "2026-11-28T11:35:02",
+   "last_modified_at": "2026-11-28T11:35:02",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983974-2027%20Form%20470%20RFP%20_%20Internet%20_%2011.28.2026%20_%20Lockwood%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983974-2027%20Form%20470%20RFP%20_%20Internet%20_%2011.28.2026%20_%20Lockwood%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983974-2027%20Form%20470%20RFP%20_%20Internet%20_%2011.28.2026%20_%20Lockwood%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001939/134785/22983974-2027%20Form%20470%20RFP%20_%20Internet%20_%2011.28.2026%20_%20Lockwood%20School%20District.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270001940",
    "funding_year": "2027",
    "entity_name": "Spokane Schools District R7",
@@ -117130,12 +117202,13 @@
    "state": "IN",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931772-USAC_FCC_FORM_470_APPLICATION_270002541_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983817-USAC_FCC_FORM_470_APPLICATION_270002541_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
    ],
    "certified_at": "2026-11-13T13:18:15",
-   "last_modified_at": "2026-11-13T13:18:15",
+   "last_modified_at": "2026-11-27T23:47:13",
    "allowable_contract_date": "2026-12-11",
    "service_requests": [
     {
@@ -117148,6 +117221,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Please reference Form 470 # 270002541 on all correspondence.  Your bid may not be considered received without reference to the specific 470 number. You must refer to the attached RFP document for full details.  Providence Cristo Rey High School seeks services provided by a third party for the operation, management, and monitoring of eligible broadband LAN/WLAN components (managed Wi-Fi).  We seek a three-year contract with the option of voluntary extensions for eligible MIBS services under this agreement.  Other terms will be considered. Providence Cristo Rey High School understands that eligible Basic Maintenance of Internal Connections items are also sometimes necessary to provision a Managed Internal Broadband service and expects bidders to propose those as necessary.  Providence Cristo Rey High School owns this equipment and is not considering proposals for the purchase of new equipment at this time, however USAC has advised applicants to list all three types of service on every Category 2 Form 470.  _____QuestionsNo informational meetings or building visits will be scheduled.   Any questions related to the technical aspects of this document should be directed to Tyler Moore at [redacted] with a copy to [redacted] no later than November 27, 2026 at Noon. Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued._____Proposal DeliveryProvidence Cristo Rey High School reserves the right to reject each and every bid, and to waive informalities, irregularities, and errors in the bidding to the extent permitted by law.  This includes the right to extend the date and time for receipt of bids.  In the event that a responsible bid is not received or if it is determined that the low bid received is too high, the bid received will be rejected and the project will be cancelled or re-bid.  Bids should e-mailed to the office of the Tyler Moore at [redacted] with a copy to [redacted] by Noon on December 30, 2026.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
      ]
     },
@@ -117161,6 +117235,7 @@
      "manufacturer": "Fortinet",
      "description": "Please reference Form 470 # 270002541 on all correspondence.  Your bid may not be considered received without reference to the specific 470 number. You must refer to the attached RFP document for full details.  Providence Cristo Rey High School seeks services provided by a third party for the operation, management, and monitoring of eligible broadband LAN/WLAN components (managed Wi-Fi).  We seek a three-year contract with the option of voluntary extensions for eligible MIBS services under this agreement.  Other terms will be considered. Providence Cristo Rey High School understands that eligible Basic Maintenance of Internal Connections items are also sometimes necessary to provision a Managed Internal Broadband service and expects bidders to propose those as necessary.  Providence Cristo Rey High School owns this equipment and is not considering proposals for the purchase of new equipment at this time, however USAC has advised applicants to list all three types of service on every Category 2 Form 470.  _____QuestionsNo informational meetings or building visits will be scheduled.   Any questions related to the technical aspects of this document should be directed to Tyler Moore at [redacted] with a copy to [redacted] no later than November 27, 2026 at Noon. Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued._____Proposal DeliveryProvidence Cristo Rey High School reserves the right to reject each and every bid, and to waive informalities, irregularities, and errors in the bidding to the extent permitted by law.  This includes the right to extend the date and time for receipt of bids.  In the event that a responsible bid is not received or if it is determined that the low bid received is too high, the bid received will be rejected and the project will be cancelled or re-bid.  Bids should e-mailed to the office of the Tyler Moore at [redacted] with a copy to [redacted] by Noon on December 30, 2026.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
      ]
     },
@@ -117174,6 +117249,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Please reference Form 470 # 270002541 on all correspondence.  Your bid may not be considered received without reference to the specific 470 number. You must refer to the attached RFP document for full details.  Providence Cristo Rey High School seeks services provided by a third party for the operation, management, and monitoring of eligible broadband LAN/WLAN components (managed Wi-Fi).  We seek a three-year contract with the option of voluntary extensions for eligible MIBS services under this agreement.  Other terms will be considered. Providence Cristo Rey High School understands that eligible Basic Maintenance of Internal Connections items are also sometimes necessary to provision a Managed Internal Broadband service and expects bidders to propose those as necessary.  Providence Cristo Rey High School owns this equipment and is not considering proposals for the purchase of new equipment at this time, however USAC has advised applicants to list all three types of service on every Category 2 Form 470.  _____QuestionsNo informational meetings or building visits will be scheduled.   Any questions related to the technical aspects of this document should be directed to Tyler Moore at [redacted] with a copy to [redacted] no later than November 27, 2026 at Noon. Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued._____Proposal DeliveryProvidence Cristo Rey High School reserves the right to reject each and every bid, and to waive informalities, irregularities, and errors in the bidding to the extent permitted by law.  This includes the right to extend the date and time for receipt of bids.  In the event that a responsible bid is not received or if it is determined that the low bid received is too high, the bid received will be rejected and the project will be cancelled or re-bid.  Bids should e-mailed to the office of the Tyler Moore at [redacted] with a copy to [redacted] by Noon on December 30, 2026.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
      ]
     },
@@ -117187,6 +117263,7 @@
      "manufacturer": "Fortinet",
      "description": "Please reference Form 470 # 270002541 on all correspondence.  Your bid may not be considered received without reference to the specific 470 number. You must refer to the attached RFP document for full details.  Providence Cristo Rey High School seeks services provided by a third party for the operation, management, and monitoring of eligible broadband LAN/WLAN components (managed Wi-Fi).  We seek a three-year contract with the option of voluntary extensions for eligible MIBS services under this agreement.  Other terms will be considered. Providence Cristo Rey High School understands that eligible Basic Maintenance of Internal Connections items are also sometimes necessary to provision a Managed Internal Broadband service and expects bidders to propose those as necessary.  Providence Cristo Rey High School owns this equipment and is not considering proposals for the purchase of new equipment at this time, however USAC has advised applicants to list all three types of service on every Category 2 Form 470.  _____QuestionsNo informational meetings or building visits will be scheduled.   Any questions related to the technical aspects of this document should be directed to Tyler Moore at [redacted] with a copy to [redacted] no later than November 27, 2026 at Noon. Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued._____Proposal DeliveryProvidence Cristo Rey High School reserves the right to reject each and every bid, and to waive informalities, irregularities, and errors in the bidding to the extent permitted by law.  This includes the right to extend the date and time for receipt of bids.  In the event that a responsible bid is not received or if it is determined that the low bid received is too high, the bid received will be rejected and the project will be cancelled or re-bid.  Bids should e-mailed to the office of the Tyler Moore at [redacted] with a copy to [redacted] by Noon on December 30, 2026.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
      ]
     },
@@ -117200,6 +117277,7 @@
      "manufacturer": null,
      "description": "Please reference Form 470 # 270002541 on all correspondence.  Your bid may not be considered received without reference to the specific 470 number. You must refer to the attached RFP document for full details.  Providence Cristo Rey High School seeks services provided by a third party for the operation, management, and monitoring of eligible broadband LAN/WLAN components (managed Wi-Fi).  We seek a three-year contract with the option of voluntary extensions for eligible MIBS services under this agreement.  Other terms will be considered. Providence Cristo Rey High School understands that eligible Basic Maintenance of Internal Connections items are also sometimes necessary to provision a Managed Internal Broadband service and expects bidders to propose those as necessary.  Providence Cristo Rey High School owns this equipment and is not considering proposals for the purchase of new equipment at this time, however USAC has advised applicants to list all three types of service on every Category 2 Form 470.  _____QuestionsNo informational meetings or building visits will be scheduled.   Any questions related to the technical aspects of this document should be directed to Tyler Moore at [redacted] with a copy to [redacted] no later than November 27, 2026 at Noon. Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued._____Proposal DeliveryProvidence Cristo Rey High School reserves the right to reject each and every bid, and to waive informalities, irregularities, and errors in the bidding to the extent permitted by law.  This includes the right to extend the date and time for receipt of bids.  In the event that a responsible bid is not received or if it is determined that the low bid received is too high, the bid received will be rejected and the project will be cancelled or re-bid.  Bids should e-mailed to the office of the Tyler Moore at [redacted] with a copy to [redacted] by Noon on December 30, 2026.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22983815-270002541%20RFP%20Questions%20and%20Responses.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002541/16034967/22931651-PCRHS%20MIBS%20RFP%20270002541.pdf"
      ]
     }
@@ -267002,6 +267080,497 @@
      "description": "33 wireless access points, cabling and connectors. See RFP documents for full details.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005940/137628/22983345-Burlingame%20USD%20454%202027%20AP%20and%20Cabling%20RFP%2011.27.2026.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005944",
+   "funding_year": "2027",
+   "entity_name": "LIVING FAITH ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "16075990",
+   "city": "DAYTONA BEACH",
+   "state": "FL",
+   "website": null,
+   "has_consultant": false,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005944/16075990/22983967-USAC_FCC_FORM_470_APPLICATION_270005944_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-11-28T10:49:17",
+   "last_modified_at": "2026-11-28T10:49:17",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270005945",
+   "funding_year": "2027",
+   "entity_name": "HUNTLEY PROJECT SCHOOL DIST 24 a.k.a. Huntley Project K-12 Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134778",
+   "city": "WORDEN",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984015-USAC_FCC_FORM_470_APPLICATION_270005945_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984007-2027%20Form%20470%20RFP%20_%20Internet%20_%20Huntley%20Project%20School%20District%2024%20a.k.a.%20Huntley%20Project%20K12%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-28T13:06:36",
+   "last_modified_at": "2026-11-28T13:06:36",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984007-2027%20Form%20470%20RFP%20_%20Internet%20_%20Huntley%20Project%20School%20District%2024%20a.k.a.%20Huntley%20Project%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984007-2027%20Form%20470%20RFP%20_%20Internet%20_%20Huntley%20Project%20School%20District%2024%20a.k.a.%20Huntley%20Project%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984007-2027%20Form%20470%20RFP%20_%20Internet%20_%20Huntley%20Project%20School%20District%2024%20a.k.a.%20Huntley%20Project%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005945/134778/22984007-2027%20Form%20470%20RFP%20_%20Internet%20_%20Huntley%20Project%20School%20District%2024%20a.k.a.%20Huntley%20Project%20K12%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005946",
+   "funding_year": "2027",
+   "entity_name": "New Hope Christian Academy - Harrisburg",
+   "applicant_type": "School District",
+   "billed_entity_number": "17026149",
+   "city": "Harrisburg",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005946/17026149/22984040-USAC_FCC_FORM_470_APPLICATION_270005946_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005946/17026149/22984018-MIBS%20Networking%20Support%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005946/17026149/22984019-New%20Hope%20Make%20and%20Model.docx.pdf"
+   ],
+   "certified_at": "2026-11-28T15:42:29",
+   "last_modified_at": "2026-11-28T15:42:29",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Manage existing equipment. See attached make and model of eligible items to be maintained.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005946/17026149/22984018-MIBS%20Networking%20Support%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005946/17026149/22984019-New%20Hope%20Make%20and%20Model.docx.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005947",
+   "funding_year": "2027",
+   "entity_name": "ST ROSE ELEMENTARY SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "61852",
+   "city": "CUBA CITY",
+   "state": "WI",
+   "website": "www.strose.us",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005947/61852/22984045-USAC_FCC_FORM_470_APPLICATION_270005947_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005947/61852/22984023-MIBS%20Networking%20Support%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005947/61852/22984022-St%20Rose%20Make%20and%20Model.docx"
+   ],
+   "certified_at": "2026-11-28T15:42:43",
+   "last_modified_at": "2026-11-28T15:42:43",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Manage existing equipment. See attached make and model of eligible items to be maintained.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005947/61852/22984023-MIBS%20Networking%20Support%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005947/61852/22984022-St%20Rose%20Make%20and%20Model.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005948",
+   "funding_year": "2027",
+   "entity_name": "BUNCOMBE CONS SCHOOL DIST 43",
+   "applicant_type": "School District",
+   "billed_entity_number": "136803",
+   "city": "BUNCOMBE",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005948/136803/22984047-USAC_FCC_FORM_470_APPLICATION_270005948_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005948/136803/22984027-Buncombe%20Make%20and%20Model.docx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005948/136803/22984026-MIBS%20Networking%20Support%20RFP.pdf"
+   ],
+   "certified_at": "2026-11-28T15:42:58",
+   "last_modified_at": "2026-11-28T15:42:58",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Manage existing equipment. See attached make and model of eligible items to be maintained.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005948/136803/22984027-Buncombe%20Make%20and%20Model.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005948/136803/22984026-MIBS%20Networking%20Support%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005950",
+   "funding_year": "2027",
+   "entity_name": "Absarokee School Dist 52-52 C a.k.a. Absarokee Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134696",
+   "city": "ABSAROKEE",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984058-USAC_FCC_FORM_470_APPLICATION_270005950_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984048-2027%20Form%20470%20RFP%20_%20Internet%20_%20Absarokee%20School%20District.pdf"
+   ],
+   "certified_at": "2026-11-28T15:51:32",
+   "last_modified_at": "2026-11-28T15:51:32",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984048-2027%20Form%20470%20RFP%20_%20Internet%20_%20Absarokee%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984048-2027%20Form%20470%20RFP%20_%20Internet%20_%20Absarokee%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984048-2027%20Form%20470%20RFP%20_%20Internet%20_%20Absarokee%20School%20District.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005950/134696/22984048-2027%20Form%20470%20RFP%20_%20Internet%20_%20Absarokee%20School%20District.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005951",
+   "funding_year": "2027",
+   "entity_name": "GRAND PRAIRIE INDEPENDENT SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "140464",
+   "city": "GRAND PRAIRIE",
+   "state": "TX",
+   "website": "www.gpisd.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984083-USAC_FCC_FORM_470_APPLICATION_270005951_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984071-Certificate%20of%20Insurance%20Program%20Vendors.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984069-Final%2026%2011%20WAN%20Super%20Core%20Refresh%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984072-Form%20CIQ%20Conflict%20of%20Interest%20Questionnaire.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984073-Form%20W%209%20Rev%20March%202024.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984074-GPISD%20ACH%20Setup%20Request%20Form.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984075-HB1295%20Instructions%20and%20Sample%20Form.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984070-Project%20Manual.pdf"
+   ],
+   "certified_at": "2026-11-28T16:53:17",
+   "last_modified_at": "2026-11-28T16:53:17",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984071-Certificate%20of%20Insurance%20Program%20Vendors.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984069-Final%2026%2011%20WAN%20Super%20Core%20Refresh%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984072-Form%20CIQ%20Conflict%20of%20Interest%20Questionnaire.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984073-Form%20W%209%20Rev%20March%202024.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984074-GPISD%20ACH%20Setup%20Request%20Form.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984075-HB1295%20Instructions%20and%20Sample%20Form.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984070-Project%20Manual.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Maintenance and Operations",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984071-Certificate%20of%20Insurance%20Program%20Vendors.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984069-Final%2026%2011%20WAN%20Super%20Core%20Refresh%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984072-Form%20CIQ%20Conflict%20of%20Interest%20Questionnaire.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984073-Form%20W%209%20Rev%20March%202024.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984074-GPISD%20ACH%20Setup%20Request%20Form.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984075-HB1295%20Instructions%20and%20Sample%20Form.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005951/140464/22984070-Project%20Manual.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005952",
+   "funding_year": "2027",
+   "entity_name": "SACO SCHOOL DISTRICT 12 A & B a.k.a. Saco Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134829",
+   "city": "SACO",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984162-USAC_FCC_FORM_470_APPLICATION_270005952_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984160-2027%20Form%20470%20RFP%20Amendment%20_%2011.28.2026%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984148-2027%20Form%20470%20RFP%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-28T17:53:38",
+   "last_modified_at": "2026-11-28T18:03:28",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984160-2027%20Form%20470%20RFP%20Amendment%20_%2011.28.2026%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984148-2027%20Form%20470%20RFP%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984160-2027%20Form%20470%20RFP%20Amendment%20_%2011.28.2026%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984148-2027%20Form%20470%20RFP%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984160-2027%20Form%20470%20RFP%20Amendment%20_%2011.28.2026%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984148-2027%20Form%20470%20RFP%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984160-2027%20Form%20470%20RFP%20Amendment%20_%2011.28.2026%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005952/134829/22984148-2027%20Form%20470%20RFP%20_%20Internet%20_%20Saco%20School%20District%2012%20A%20and%20B%20a.k.a.%20Saco%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005953",
+   "funding_year": "2027",
+   "entity_name": "CHINOOK SCHOOL DISTRICT 10 a.k.a. Chinook Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134996",
+   "city": "CHINOOK",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984171-USAC_FCC_FORM_470_APPLICATION_270005953_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-28T18:29:13",
+   "last_modified_at": "2026-11-28T18:29:13",
+   "allowable_contract_date": "2026-12-26",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
      ]
     }
    ]

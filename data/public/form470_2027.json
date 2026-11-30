@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 4086,
+ "count": 4097,
  "forms": [
   {
    "number": "270000001",
@@ -267571,6 +267571,733 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005953/134996/22984163-2027%20Form%20470%20RFP%20_%20Internet%20_%20Chinook%20School%20District%2010%20A.K.A.%20Chinook%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005954",
+   "funding_year": "2027",
+   "entity_name": "CONCORD COMMUNITY SCHOOLS",
+   "applicant_type": "School District",
+   "billed_entity_number": "131436",
+   "city": "CONCORD",
+   "state": "MI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005954/131436/22984498-USAC_FCC_FORM_470_APPLICATION_270005954_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005954/131436/22984484-Concord%20Network%20Cabinet%20Upgrade%202027%20RFP.pdf"
+   ],
+   "certified_at": "2026-11-29T12:23:26",
+   "last_modified_at": "2026-11-29T12:23:26",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Concord Community Schools is soliciting bids to upgrade a network cabinet. Prices quoted shall be all-inclusive and represent complete installation at the site indicated in the attached RFP specifications. The Vendor shall be responsible for all parts, labor, and all other associated apparatus necessary to completely install, test, and turnover for acceptance to the District.The building that the district is looking for replacement in is as follows: Concord Elementary School - 405 S Main St Concord, MI 49237Timeline:Intent To Bid Form Deadline - December 7, 2026 at 2:00 p.m.Required Vendor Site Visit - December 9, 2026 at 9:00 a.m.RFP Technical Questions Deadline  December 16, 2026 at 4:00 p.m.Proposal Due Date and bid opening  January 4, 2027 at 1:00 p.m.The sole point of contact concerning this solicitation is: Brad HessJackson County Intermediate School District 6700 Browns Lake Road Jackson, MI 49201 Subject: Concord Community Schools Network Cabinet UpgradeEmail: [redacted] Proposals must be delivered and received prior to proposal due date to the address noted above. E-mails will be accepted. Submit email responses to [redacted] specific project being requested is:Remove the current wall mounted cabinet in IDF1 and replace with a floor mounted 2 post rack. Reterminate and dress all cabling as needed .The 2 post rack should be 45U, Steel, 6 inch Channel Depth, 20. We will consider alternatesThe vendor shall be responsible for procurement, mounting, and migration of existing cabling and/or equipment from the existing rack/cabinet to the new unit.Specifications and requirements are included in  the attached RFP.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005954/131436/22984484-Concord%20Network%20Cabinet%20Upgrade%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "50",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Concord Community Schools is soliciting bids to upgrade a network cabinet. Prices quoted shall be all-inclusive and represent complete installation at the site indicated in the attached RFP specifications. The Vendor shall be responsible for all parts, labor, and all other associated apparatus necessary to completely install, test, and turnover for acceptance to the District.The building that the district is looking for replacement in is as follows: Concord Elementary School - 405 S Main St Concord, MI 49237Timeline:Intent To Bid Form Deadline - December 7, 2026 at 2:00 p.m.Required Vendor Site Visit - December 9, 2026 at 9:00 a.m.RFP Technical Questions Deadline  December 16, 2026 at 4:00 p.m.Proposal Due Date and bid opening  January 4, 2027 at 1:00 p.m.The sole point of contact concerning this solicitation is: Brad HessJackson County Intermediate School District 6700 Browns Lake Road Jackson, MI 49201 Subject: Concord Community Schools Network Cabinet UpgradeEmail: [redacted] Proposals must be delivered and received prior to proposal due date to the address noted above. E-mails will be accepted. Submit email responses to [redacted] specific project being requested is:Remove the current wall mounted cabinet in IDF1 and replace with a floor mounted 2 post rack. Reterminate and dress all cabling as needed .The 2 post rack should be 45U, Steel, 6 inch Channel Depth, 20. We will consider alternatesThe vendor shall be responsible for procurement, mounting, and migration of existing cabling and/or equipment from the existing rack/cabinet to the new unit.Specifications and requirements are included in  the attached RFP.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005954/131436/22984484-Concord%20Network%20Cabinet%20Upgrade%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "50",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Concord Community Schools is soliciting bids to upgrade a network cabinet. Prices quoted shall be all-inclusive and represent complete installation at the site indicated in the attached RFP specifications. The Vendor shall be responsible for all parts, labor, and all other associated apparatus necessary to completely install, test, and turnover for acceptance to the District.The building that the district is looking for replacement in is as follows: Concord Elementary School - 405 S Main St Concord, MI 49237Timeline:Intent To Bid Form Deadline - December 7, 2026 at 2:00 p.m.Required Vendor Site Visit - December 9, 2026 at 9:00 a.m.RFP Technical Questions Deadline  December 16, 2026 at 4:00 p.m.Proposal Due Date and bid opening  January 4, 2027 at 1:00 p.m.The sole point of contact concerning this solicitation is: Brad HessJackson County Intermediate School District 6700 Browns Lake Road Jackson, MI 49201 Subject: Concord Community Schools Network Cabinet UpgradeEmail: [redacted] Proposals must be delivered and received prior to proposal due date to the address noted above. E-mails will be accepted. Submit email responses to [redacted] specific project being requested is:Remove the current wall mounted cabinet in IDF1 and replace with a floor mounted 2 post rack. Reterminate and dress all cabling as needed .The 2 post rack should be 45U, Steel, 6 inch Channel Depth, 20. We will consider alternatesThe vendor shall be responsible for procurement, mounting, and migration of existing cabling and/or equipment from the existing rack/cabinet to the new unit.Specifications and requirements are included in  the attached RFP.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005954/131436/22984484-Concord%20Network%20Cabinet%20Upgrade%202027%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005955",
+   "funding_year": "2027",
+   "entity_name": "Big Timber School District 1 a.k.a. Big Timber Elementary",
+   "applicant_type": "School District",
+   "billed_entity_number": "134702",
+   "city": "Big Timber",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984553-USAC_FCC_FORM_470_APPLICATION_270005955_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984523-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Timber%20School%20District%201%20A.K.A.%20Big%20Timber%20Elementary.pdf"
+   ],
+   "certified_at": "2026-11-29T13:12:21",
+   "last_modified_at": "2026-11-29T13:12:21",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984523-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Timber%20School%20District%201%20A.K.A.%20Big%20Timber%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984523-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Timber%20School%20District%201%20A.K.A.%20Big%20Timber%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984523-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Timber%20School%20District%201%20A.K.A.%20Big%20Timber%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005955/134702/22984523-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Timber%20School%20District%201%20A.K.A.%20Big%20Timber%20Elementary.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005956",
+   "funding_year": "2027",
+   "entity_name": "GEYSER SCHOOL DISTRICT 58 a.k.a. Geyser Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134948",
+   "city": "GEYSER",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984592-USAC_FCC_FORM_470_APPLICATION_270005956_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984583-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geyser%20School%20District%2058%20a.k.a.%20Geyser%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-29T13:36:36",
+   "last_modified_at": "2026-11-29T13:36:36",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984583-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geyser%20School%20District%2058%20a.k.a.%20Geyser%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984583-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geyser%20School%20District%2058%20a.k.a.%20Geyser%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984583-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geyser%20School%20District%2058%20a.k.a.%20Geyser%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005956/134948/22984583-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geyser%20School%20District%2058%20a.k.a.%20Geyser%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005957",
+   "funding_year": "2027",
+   "entity_name": "Fort Benton School District 1 a.k.a. Fort Benton Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134943",
+   "city": "Fort Benton",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984611-USAC_FCC_FORM_470_APPLICATION_270005957_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984596-2027%20Form%20470%20RFP%20_%20Internet%20_%20Fort%20Benton%20School%20District%201%20a.k.a.%20Fort%20Benton%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-29T13:52:48",
+   "last_modified_at": "2026-11-29T13:52:48",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984596-2027%20Form%20470%20RFP%20_%20Internet%20_%20Fort%20Benton%20School%20District%201%20a.k.a.%20Fort%20Benton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984596-2027%20Form%20470%20RFP%20_%20Internet%20_%20Fort%20Benton%20School%20District%201%20a.k.a.%20Fort%20Benton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984596-2027%20Form%20470%20RFP%20_%20Internet%20_%20Fort%20Benton%20School%20District%201%20a.k.a.%20Fort%20Benton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005957/134943/22984596-2027%20Form%20470%20RFP%20_%20Internet%20_%20Fort%20Benton%20School%20District%201%20a.k.a.%20Fort%20Benton%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005959",
+   "funding_year": "2027",
+   "entity_name": "Centerville School District 5&C a.k.a. Centerville Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134968",
+   "city": "Sand Coulee",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984654-USAC_FCC_FORM_470_APPLICATION_270005959_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984635-2027%20Form%20470%20RFP%20_%20Internet%20_%20Centerville%20School%20District%205%20and%20C%20A.K.A.%20Centerville%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-29T14:15:45",
+   "last_modified_at": "2026-11-29T14:15:45",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984635-2027%20Form%20470%20RFP%20_%20Internet%20_%20Centerville%20School%20District%205%20and%20C%20A.K.A.%20Centerville%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984635-2027%20Form%20470%20RFP%20_%20Internet%20_%20Centerville%20School%20District%205%20and%20C%20A.K.A.%20Centerville%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984635-2027%20Form%20470%20RFP%20_%20Internet%20_%20Centerville%20School%20District%205%20and%20C%20A.K.A.%20Centerville%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005959/134968/22984635-2027%20Form%20470%20RFP%20_%20Internet%20_%20Centerville%20School%20District%205%20and%20C%20A.K.A.%20Centerville%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005960",
+   "funding_year": "2027",
+   "entity_name": "Geraldine School District 44-3 a.k.a. Geraldine Public Schools a.k.a. Geraldine K12",
+   "applicant_type": "School District",
+   "billed_entity_number": "134947",
+   "city": "GERALDINE",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984670-USAC_FCC_FORM_470_APPLICATION_270005960_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984660-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geraldine%20School%20District%2044_3%20a.k.a.%20Geraldine%20Public%20Schools%20a.k.a.%20Geraldine%20K12%20Schools.pdf"
+   ],
+   "certified_at": "2026-11-29T14:33:27",
+   "last_modified_at": "2026-11-29T14:33:27",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984660-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geraldine%20School%20District%2044_3%20a.k.a.%20Geraldine%20Public%20Schools%20a.k.a.%20Geraldine%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984660-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geraldine%20School%20District%2044_3%20a.k.a.%20Geraldine%20Public%20Schools%20a.k.a.%20Geraldine%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984660-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geraldine%20School%20District%2044_3%20a.k.a.%20Geraldine%20Public%20Schools%20a.k.a.%20Geraldine%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005960/134947/22984660-2027%20Form%20470%20RFP%20_%20Internet%20_%20Geraldine%20School%20District%2044_3%20a.k.a.%20Geraldine%20Public%20Schools%20a.k.a.%20Geraldine%20K12%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005961",
+   "funding_year": "2027",
+   "entity_name": "PHOENIX UN HIGH SCH DIST 210",
+   "applicant_type": "School District",
+   "billed_entity_number": "142901",
+   "city": "PHOENIX",
+   "state": "AZ",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984881-USAC_FCC_FORM_470_APPLICATION_270005961_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+   ],
+   "certified_at": "2026-11-29T18:29:31",
+   "last_modified_at": "2026-11-29T18:29:31",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "294",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "The applicant is seeking bids and proposals for Category Two (C2) switching configurations across all locations identified within the attached RFP, posted in Open Gov Portal on 11/25/26Phoenix Union High School District (PXU) provides a high-speed network infrastructure and internet access for its end users through a complex wide area network (WAN) serving 23 schools, over 25,000 students, and over 3,000 employees.  PXU is seeking to replace legacy school campus network switch equipment and necessary components through this RFP process, utilizing the FCCs E-Rate funding support model.The district currently uses Cisco brand network switches, access points, and firewalls. In this RFP, the district is seeking new network switch equipment and components that are Cisco brand or equivalent and has suggested base models for reference when considering equivalent models from all manufacturers, as well as for transceivers, stack cables, power supplies, patch cables, & necessary components.Please refer the requirements within the attached RFP document, especially pages labeled 20-46 for the exact make and model and configuration of all requested switching equipment and related components.- Qty 294 24-port, Layer 2 access switches needed: (Cisco C9200L-24PXG-2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 551 48-port, Layer 2 access switches needed: (Cisco C9200L-48PXG2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 10 24-port, Layer 2 aggregation switches needed: (Cisco C9300X-24Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 8 24-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-24Y4C or equivalent, with transceivers, stack cables, & necessary components)- Qty 11 48-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-48Y4C or equivalent, with transceivers, stack cables, & necessary components)Bids must include all eligible and any ineligible NRC (Non-Recurring Costs), so applicant can evaluate all bids properly and fairly. Do not forget to include any applicable local surcharges, taxes and fees.  The Applicant prefers Service Provider Invoicing (SPI) and will score bids in accordance with the bidders agreement to abide by this preference. Products and services are expected to be available as of July 1, 2025 for all sites.  Bidder must identify all special or construction costs. Label bid Project ID: RFP # 1-127. Proposals must be submitted in the E-Bid system on OpenGov at https://procurement.opengov.com/portal/phoenixunion.Integration:Each campus local area network (LAN) has a Single-mode fi er backbone from its MDF to all IDF locations, using SFP+ 10Gbps Single-mode (SMF) Duplex LC transceivers. For this RFP, all new switch equipment connecting from IDFs to the MDF will be required to support the same or higher transmission rates: 10Gbps up to 25Gbps, with SFP28 25Gbps preferred for all IDF to MDF uplinks, with related fiber patch cabling.Installation: Configuration/installation of these new network switches is part of this RFP, as they will be installed by the awardee into School campus IDFs and MDFs to replace the existing legacy network switches and equipment. The installation work during non-school hours (after hours and some Saturdays) will include removing of retired, legacy switch equipment and replacing with new switch equipment to ensure no downtime for our school campuses. Additionally, new pre-made CAT6 patch cords will be required and installed using various lengths as necessary for a clean IDF and MDF patch cable layout.Warranty: Per USACs E-Rate Eligible Services List: A manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost, may be included in the cost of the component. The district will accept a manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost. The district will not accept any additional warrantee options beyond this.Offeror shall have a DEDICATED field representative available at all times during the contract period.Offeror guarantees that equipment or material offered is standard, new, and as required by the specifications. - Every item delivered must be guaranteed against faulty material and workmanship for a period of at least one (1) year from the date of purchase. - If during this period such faults develop, the successful Offeror agrees to replace the item affected without cost to the District.Please upload your proposal response to the E-Bid system at https://procurement.opengov.com/portal/phoenixunionSubmit all questions in writing through the Procurement Portal E-Bid system at https://procurement.opengov.com/portal/phoenixunion, attention Lila McCleery, CPPB, Director of Purchasing.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "551",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "The applicant is seeking bids and proposals for Category Two (C2) switching configurations across all locations identified within the attached RFP, posted in Open Gov Portal on 11/25/26Phoenix Union High School District (PXU) provides a high-speed network infrastructure and internet access for its end users through a complex wide area network (WAN) serving 23 schools, over 25,000 students, and over 3,000 employees.  PXU is seeking to replace legacy school campus network switch equipment and necessary components through this RFP process, utilizing the FCCs E-Rate funding support model.The district currently uses Cisco brand network switches, access points, and firewalls. In this RFP, the district is seeking new network switch equipment and components that are Cisco brand or equivalent and has suggested base models for reference when considering equivalent models from all manufacturers, as well as for transceivers, stack cables, power supplies, patch cables, & necessary components.Please refer the requirements within the attached RFP document, especially pages labeled 20-46 for the exact make and model and configuration of all requested switching equipment and related components.- Qty 294 24-port, Layer 2 access switches needed: (Cisco C9200L-24PXG-2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 551 48-port, Layer 2 access switches needed: (Cisco C9200L-48PXG2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 10 24-port, Layer 2 aggregation switches needed: (Cisco C9300X-24Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 8 24-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-24Y4C or equivalent, with transceivers, stack cables, & necessary components)- Qty 11 48-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-48Y4C or equivalent, with transceivers, stack cables, & necessary components)Bids must include all eligible and any ineligible NRC (Non-Recurring Costs), so applicant can evaluate all bids properly and fairly. Do not forget to include any applicable local surcharges, taxes and fees.  The Applicant prefers Service Provider Invoicing (SPI) and will score bids in accordance with the bidders agreement to abide by this preference. Products and services are expected to be available as of July 1, 2025 for all sites.  Bidder must identify all special or construction costs. Label bid Project ID: RFP # 1-127. Proposals must be submitted in the E-Bid system on OpenGov at https://procurement.opengov.com/portal/phoenixunion.Integration:Each campus local area network (LAN) has a Single-mode fi er backbone from its MDF to all IDF locations, using SFP+ 10Gbps Single-mode (SMF) Duplex LC transceivers. For this RFP, all new switch equipment connecting from IDFs to the MDF will be required to support the same or higher transmission rates: 10Gbps up to 25Gbps, with SFP28 25Gbps preferred for all IDF to MDF uplinks, with related fiber patch cabling.Installation: Configuration/installation of these new network switches is part of this RFP, as they will be installed by the awardee into School campus IDFs and MDFs to replace the existing legacy network switches and equipment. The installation work during non-school hours (after hours and some Saturdays) will include removing of retired, legacy switch equipment and replacing with new switch equipment to ensure no downtime for our school campuses. Additionally, new pre-made CAT6 patch cords will be required and installed using various lengths as necessary for a clean IDF and MDF patch cable layout.Warranty: Per USACs E-Rate Eligible Services List: A manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost, may be included in the cost of the component. The district will accept a manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost. The district will not accept any additional warrantee options beyond this.Offeror shall have a DEDICATED field representative available at all times during the contract period.Offeror guarantees that equipment or material offered is standard, new, and as required by the specifications. - Every item delivered must be guaranteed against faulty material and workmanship for a period of at least one (1) year from the date of purchase. - If during this period such faults develop, the successful Offeror agrees to replace the item affected without cost to the District.Please upload your proposal response to the E-Bid system at https://procurement.opengov.com/portal/phoenixunionSubmit all questions in writing through the Procurement Portal E-Bid system at https://procurement.opengov.com/portal/phoenixunion, attention Lila McCleery, CPPB, Director of Purchasing.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "The applicant is seeking bids and proposals for Category Two (C2) switching configurations across all locations identified within the attached RFP, posted in Open Gov Portal on 11/25/26Phoenix Union High School District (PXU) provides a high-speed network infrastructure and internet access for its end users through a complex wide area network (WAN) serving 23 schools, over 25,000 students, and over 3,000 employees.  PXU is seeking to replace legacy school campus network switch equipment and necessary components through this RFP process, utilizing the FCCs E-Rate funding support model.The district currently uses Cisco brand network switches, access points, and firewalls. In this RFP, the district is seeking new network switch equipment and components that are Cisco brand or equivalent and has suggested base models for reference when considering equivalent models from all manufacturers, as well as for transceivers, stack cables, power supplies, patch cables, & necessary components.Please refer the requirements within the attached RFP document, especially pages labeled 20-46 for the exact make and model and configuration of all requested switching equipment and related components.- Qty 294 24-port, Layer 2 access switches needed: (Cisco C9200L-24PXG-2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 551 48-port, Layer 2 access switches needed: (Cisco C9200L-48PXG2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 10 24-port, Layer 2 aggregation switches needed: (Cisco C9300X-24Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 8 24-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-24Y4C or equivalent, with transceivers, stack cables, & necessary components)- Qty 11 48-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-48Y4C or equivalent, with transceivers, stack cables, & necessary components)Bids must include all eligible and any ineligible NRC (Non-Recurring Costs), so applicant can evaluate all bids properly and fairly. Do not forget to include any applicable local surcharges, taxes and fees.  The Applicant prefers Service Provider Invoicing (SPI) and will score bids in accordance with the bidders agreement to abide by this preference. Products and services are expected to be available as of July 1, 2025 for all sites.  Bidder must identify all special or construction costs. Label bid Project ID: RFP # 1-127. Proposals must be submitted in the E-Bid system on OpenGov at https://procurement.opengov.com/portal/phoenixunion.Integration:Each campus local area network (LAN) has a Single-mode fi er backbone from its MDF to all IDF locations, using SFP+ 10Gbps Single-mode (SMF) Duplex LC transceivers. For this RFP, all new switch equipment connecting from IDFs to the MDF will be required to support the same or higher transmission rates: 10Gbps up to 25Gbps, with SFP28 25Gbps preferred for all IDF to MDF uplinks, with related fiber patch cabling.Installation: Configuration/installation of these new network switches is part of this RFP, as they will be installed by the awardee into School campus IDFs and MDFs to replace the existing legacy network switches and equipment. The installation work during non-school hours (after hours and some Saturdays) will include removing of retired, legacy switch equipment and replacing with new switch equipment to ensure no downtime for our school campuses. Additionally, new pre-made CAT6 patch cords will be required and installed using various lengths as necessary for a clean IDF and MDF patch cable layout.Warranty: Per USACs E-Rate Eligible Services List: A manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost, may be included in the cost of the component. The district will accept a manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost. The district will not accept any additional warrantee options beyond this.Offeror shall have a DEDICATED field representative available at all times during the contract period.Offeror guarantees that equipment or material offered is standard, new, and as required by the specifications. - Every item delivered must be guaranteed against faulty material and workmanship for a period of at least one (1) year from the date of purchase. - If during this period such faults develop, the successful Offeror agrees to replace the item affected without cost to the District.Please upload your proposal response to the E-Bid system at https://procurement.opengov.com/portal/phoenixunionSubmit all questions in writing through the Procurement Portal E-Bid system at https://procurement.opengov.com/portal/phoenixunion, attention Lila McCleery, CPPB, Director of Purchasing.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "The applicant is seeking bids and proposals for Category Two (C2) switching configurations across all locations identified within the attached RFP, posted in Open Gov Portal on 11/25/26Phoenix Union High School District (PXU) provides a high-speed network infrastructure and internet access for its end users through a complex wide area network (WAN) serving 23 schools, over 25,000 students, and over 3,000 employees.  PXU is seeking to replace legacy school campus network switch equipment and necessary components through this RFP process, utilizing the FCCs E-Rate funding support model.The district currently uses Cisco brand network switches, access points, and firewalls. In this RFP, the district is seeking new network switch equipment and components that are Cisco brand or equivalent and has suggested base models for reference when considering equivalent models from all manufacturers, as well as for transceivers, stack cables, power supplies, patch cables, & necessary components.Please refer the requirements within the attached RFP document, especially pages labeled 20-46 for the exact make and model and configuration of all requested switching equipment and related components.- Qty 294 24-port, Layer 2 access switches needed: (Cisco C9200L-24PXG-2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 551 48-port, Layer 2 access switches needed: (Cisco C9200L-48PXG2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 10 24-port, Layer 2 aggregation switches needed: (Cisco C9300X-24Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 8 24-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-24Y4C or equivalent, with transceivers, stack cables, & necessary components)- Qty 11 48-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-48Y4C or equivalent, with transceivers, stack cables, & necessary components)Bids must include all eligible and any ineligible NRC (Non-Recurring Costs), so applicant can evaluate all bids properly and fairly. Do not forget to include any applicable local surcharges, taxes and fees.  The Applicant prefers Service Provider Invoicing (SPI) and will score bids in accordance with the bidders agreement to abide by this preference. Products and services are expected to be available as of July 1, 2025 for all sites.  Bidder must identify all special or construction costs. Label bid Project ID: RFP # 1-127. Proposals must be submitted in the E-Bid system on OpenGov at https://procurement.opengov.com/portal/phoenixunion.Integration:Each campus local area network (LAN) has a Single-mode fi er backbone from its MDF to all IDF locations, using SFP+ 10Gbps Single-mode (SMF) Duplex LC transceivers. For this RFP, all new switch equipment connecting from IDFs to the MDF will be required to support the same or higher transmission rates: 10Gbps up to 25Gbps, with SFP28 25Gbps preferred for all IDF to MDF uplinks, with related fiber patch cabling.Installation: Configuration/installation of these new network switches is part of this RFP, as they will be installed by the awardee into School campus IDFs and MDFs to replace the existing legacy network switches and equipment. The installation work during non-school hours (after hours and some Saturdays) will include removing of retired, legacy switch equipment and replacing with new switch equipment to ensure no downtime for our school campuses. Additionally, new pre-made CAT6 patch cords will be required and installed using various lengths as necessary for a clean IDF and MDF patch cable layout.Warranty: Per USACs E-Rate Eligible Services List: A manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost, may be included in the cost of the component. The district will accept a manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost. The district will not accept any additional warrantee options beyond this.Offeror shall have a DEDICATED field representative available at all times during the contract period.Offeror guarantees that equipment or material offered is standard, new, and as required by the specifications. - Every item delivered must be guaranteed against faulty material and workmanship for a period of at least one (1) year from the date of purchase. - If during this period such faults develop, the successful Offeror agrees to replace the item affected without cost to the District.Please upload your proposal response to the E-Bid system at https://procurement.opengov.com/portal/phoenixunionSubmit all questions in writing through the Procurement Portal E-Bid system at https://procurement.opengov.com/portal/phoenixunion, attention Lila McCleery, CPPB, Director of Purchasing.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "11",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "The applicant is seeking bids and proposals for Category Two (C2) switching configurations across all locations identified within the attached RFP, posted in Open Gov Portal on 11/25/26Phoenix Union High School District (PXU) provides a high-speed network infrastructure and internet access for its end users through a complex wide area network (WAN) serving 23 schools, over 25,000 students, and over 3,000 employees.  PXU is seeking to replace legacy school campus network switch equipment and necessary components through this RFP process, utilizing the FCCs E-Rate funding support model.The district currently uses Cisco brand network switches, access points, and firewalls. In this RFP, the district is seeking new network switch equipment and components that are Cisco brand or equivalent and has suggested base models for reference when considering equivalent models from all manufacturers, as well as for transceivers, stack cables, power supplies, patch cables, & necessary components.Please refer the requirements within the attached RFP document, especially pages labeled 20-46 for the exact make and model and configuration of all requested switching equipment and related components.- Qty 294 24-port, Layer 2 access switches needed: (Cisco C9200L-24PXG-2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 551 48-port, Layer 2 access switches needed: (Cisco C9200L-48PXG2Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 10 24-port, Layer 2 aggregation switches needed: (Cisco C9300X-24Y or equivalent, with transceivers, stack cables, & necessary components)- Qty 8 24-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-24Y4C or equivalent, with transceivers, stack cables, & necessary components)- Qty 11 48-port, Layer 3 & Layer 2 aggregation switches needed: (Cisco C9500-48Y4C or equivalent, with transceivers, stack cables, & necessary components)Bids must include all eligible and any ineligible NRC (Non-Recurring Costs), so applicant can evaluate all bids properly and fairly. Do not forget to include any applicable local surcharges, taxes and fees.  The Applicant prefers Service Provider Invoicing (SPI) and will score bids in accordance with the bidders agreement to abide by this preference. Products and services are expected to be available as of July 1, 2025 for all sites.  Bidder must identify all special or construction costs. Label bid Project ID: RFP # 1-127. Proposals must be submitted in the E-Bid system on OpenGov at https://procurement.opengov.com/portal/phoenixunion.Integration:Each campus local area network (LAN) has a Single-mode fi er backbone from its MDF to all IDF locations, using SFP+ 10Gbps Single-mode (SMF) Duplex LC transceivers. For this RFP, all new switch equipment connecting from IDFs to the MDF will be required to support the same or higher transmission rates: 10Gbps up to 25Gbps, with SFP28 25Gbps preferred for all IDF to MDF uplinks, with related fiber patch cabling.Installation: Configuration/installation of these new network switches is part of this RFP, as they will be installed by the awardee into School campus IDFs and MDFs to replace the existing legacy network switches and equipment. The installation work during non-school hours (after hours and some Saturdays) will include removing of retired, legacy switch equipment and replacing with new switch equipment to ensure no downtime for our school campuses. Additionally, new pre-made CAT6 patch cords will be required and installed using various lengths as necessary for a clean IDF and MDF patch cable layout.Warranty: Per USACs E-Rate Eligible Services List: A manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost, may be included in the cost of the component. The district will accept a manufacturers multi-year warranty for a period up to three years that is provided as an integral part of an eligible component, without a separately identifiable cost. The district will not accept any additional warrantee options beyond this.Offeror shall have a DEDICATED field representative available at all times during the contract period.Offeror guarantees that equipment or material offered is standard, new, and as required by the specifications. - Every item delivered must be guaranteed against faulty material and workmanship for a period of at least one (1) year from the date of purchase. - If during this period such faults develop, the successful Offeror agrees to replace the item affected without cost to the District.Please upload your proposal response to the E-Bid system at https://procurement.opengov.com/portal/phoenixunionSubmit all questions in writing through the Procurement Portal E-Bid system at https://procurement.opengov.com/portal/phoenixunion, attention Lila McCleery, CPPB, Director of Purchasing.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005961/142901/22984726-PUHSD%20Project%20Detail.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005962",
+   "funding_year": "2027",
+   "entity_name": "ST JOSEPH COUNTY PUB LIBRARY",
+   "applicant_type": "Library System",
+   "billed_entity_number": "130399",
+   "city": "SOUTH BEND",
+   "state": "IN",
+   "website": "http://www.sjcpl.org/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984732-USAC_FCC_FORM_470_APPLICATION_270005962_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+   ],
+   "certified_at": "2026-11-29T15:42:02",
+   "last_modified_at": "2026-11-29T15:42:02",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "21",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "21",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "30",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "70",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "50",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "St Joseph County Public Library would like to receive proposals to update 21 Wireless Access Points, 4 Meraki switches and 3 cable runs for the Library. Please include licenses and installation for all items listed.  Cabling is listed with approximate footage. Please see the attached RFP for additional details",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005962/130399/22984720-RFP%20SJCPL%20CAT%202%20FY2027.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005964",
+   "funding_year": "2027",
+   "entity_name": "ARCHDIOCESE OF ST LOUIS SCHS",
+   "applicant_type": "School District",
+   "billed_entity_number": "136905",
+   "city": "SAINT LOUIS",
+   "state": "MO",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005964/136905/22984898-USAC_FCC_FORM_470_APPLICATION_270005964_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005964/136905/22984890-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-11-29T19:23:44",
+   "last_modified_at": "2026-11-29T19:23:44",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005964/136905/22984890-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005965",
+   "funding_year": "2027",
+   "entity_name": "Sacred Heart Catholic School",
+   "applicant_type": "School",
+   "billed_entity_number": "35176",
+   "city": "Jacksonville",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005965/35176/22984910-USAC_FCC_FORM_470_APPLICATION_270005965_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005965/35176/22984902-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-11-29T19:59:50",
+   "last_modified_at": "2026-11-29T19:59:50",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005965/35176/22984902-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005965/35176/22984902-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005966",
+   "funding_year": "2027",
+   "entity_name": "Columbia Independent School",
+   "applicant_type": "School",
+   "billed_entity_number": "16058286",
+   "city": "Columbia",
+   "state": "MO",
+   "website": "www.cislions.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005966/16058286/22984925-USAC_FCC_FORM_470_APPLICATION_270005966_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005966/16058286/22984917-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-11-29T20:26:27",
+   "last_modified_at": "2026-11-29T20:26:27",
+   "allowable_contract_date": "2026-12-27",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005966/16058286/22984917-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
      ]
     }
    ]

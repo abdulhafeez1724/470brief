@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 4892,
+ "count": 4915,
  "forms": [
   {
    "number": "270000001",
@@ -83781,6 +83781,65 @@
    ]
   },
   {
+   "number": "270001803",
+   "funding_year": "2027",
+   "entity_name": "KILDEER COUNTRYSIDE DIST 96",
+   "applicant_type": "School District",
+   "billed_entity_number": "135335",
+   "city": "BUFFALO GROVE",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001803/135335/23026361-USAC_FCC_FORM_470_APPLICATION_270001803_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001803/135335/23026353-Form%20470%20Narrative%20Description.pdf"
+   ],
+   "certified_at": "2026-12-05T17:33:21",
+   "last_modified_at": "2026-12-05T17:33:21",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001803/135335/23026353-Form%20470%20Narrative%20Description.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001803/135335/23026353-Form%20470%20Narrative%20Description.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001803/135335/23026353-Form%20470%20Narrative%20Description.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270001804",
    "funding_year": "2027",
    "entity_name": "WEST CENTRAL SCHOOL CORP",
@@ -111650,65 +111709,6 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270002376/17035388/22791374-MPA27RFP_Site%20list.xlsx"
-     ]
-    }
-   ]
-  },
-  {
-   "number": "270002377",
-   "funding_year": "2027",
-   "entity_name": "TEEN INTERLOCAL 632",
-   "applicant_type": "Consortium",
-   "billed_entity_number": "16045576",
-   "city": "HILLSBORO",
-   "state": "KS",
-   "website": null,
-   "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270002377/16045576/22784305-USAC_FCC_FORM_470_APPLICATION_270002377_CERTIFIED.pdf",
-   "rfp_document_urls": [
-    "https://publicdata.usac.org/EPC/Prd/Form470/270002377/16045576/22784254-Internet%20and%20IP%20RFP%20for%202027%2028.docx"
-   ],
-   "certified_at": "2026-10-20T17:44:34",
-   "last_modified_at": "2026-10-20T17:44:34",
-   "allowable_contract_date": "2026-11-17",
-   "service_requests": [
-    {
-     "id": "1",
-     "category": "Category 1",
-     "service_type": "Data Transmission and/or Internet Access",
-     "function": "Internet Access and Data Transmission Service",
-     "quantity": "5",
-     "unit": "Each",
-     "manufacturer": null,
-     "description": null,
-     "rfp_document_urls": [
-      "https://publicdata.usac.org/EPC/Prd/Form470/270002377/16045576/22784254-Internet%20and%20IP%20RFP%20for%202027%2028.docx"
-     ]
-    },
-    {
-     "id": "2",
-     "category": "Category 1",
-     "service_type": "Data Transmission and/or Internet Access",
-     "function": "Internet Access and Data Transmission Service",
-     "quantity": "255",
-     "unit": "Each",
-     "manufacturer": null,
-     "description": null,
-     "rfp_document_urls": [
-      "https://publicdata.usac.org/EPC/Prd/Form470/270002377/16045576/22784254-Internet%20and%20IP%20RFP%20for%202027%2028.docx"
-     ]
-    },
-    {
-     "id": "3",
-     "category": "Category 1",
-     "service_type": "Data Transmission and/or Internet Access",
-     "function": "Category One Network Equipment",
-     "quantity": "5",
-     "unit": "Each",
-     "manufacturer": null,
-     "description": null,
-     "rfp_document_urls": [
-      "https://publicdata.usac.org/EPC/Prd/Form470/270002377/16045576/22784254-Internet%20and%20IP%20RFP%20for%202027%2028.docx"
      ]
     }
    ]
@@ -217498,10 +217498,12 @@
    "state": "OH",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004584/16028794/22930376-USAC_FCC_FORM_470_APPLICATION_270004584_CERTIFIED.pdf",
-   "rfp_document_urls": [],
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004584/16028794/23025838-USAC_FCC_FORM_470_APPLICATION_270004584_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004584/16028794/23025834-2027%20FRP%20Q%20and%20A%20%20HSA%20Denison%2012.05.26.pdf"
+   ],
    "certified_at": "2026-11-13T10:50:25",
-   "last_modified_at": "2026-11-13T10:50:25",
+   "last_modified_at": "2026-12-04T21:27:43",
    "allowable_contract_date": "2026-12-11",
    "service_requests": [
     {
@@ -217513,7 +217515,9 @@
      "unit": "Each",
      "manufacturer": "Ubiquiti or equivalent",
      "description": "Applicant requests bids for:(5) Each Ubiquiti  USW-Pro-XG-48 Professional-grade, 48-port Layer 3 Etherlighting switch with (32) 10 GbE, (16) 2.5 GbE, and (4) 25G SFP28 ports.",
-     "rfp_document_urls": []
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004584/16028794/23025834-2027%20FRP%20Q%20and%20A%20%20HSA%20Denison%2012.05.26.pdf"
+     ]
     }
    ]
   },
@@ -219458,12 +219462,13 @@
    "state": "MO",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22958328-USAC_FCC_FORM_470_APPLICATION_270004619_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026276-USAC_FCC_FORM_470_APPLICATION_270004619_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
    ],
    "certified_at": "2026-11-19T15:40:04",
-   "last_modified_at": "2026-11-19T15:40:04",
+   "last_modified_at": "2026-12-05T15:54:16",
    "allowable_contract_date": "2026-12-17",
    "service_requests": [
     {
@@ -219476,6 +219481,7 @@
      "manufacturer": "Aruba or equivalent",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219489,6 +219495,7 @@
      "manufacturer": "Aruba",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219502,6 +219509,7 @@
      "manufacturer": "Aruba or equivalent",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219515,6 +219523,7 @@
      "manufacturer": "Aruba",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219528,6 +219537,7 @@
      "manufacturer": "Aruba or equivalent",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219541,6 +219551,7 @@
      "manufacturer": "Aruba",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219554,6 +219565,7 @@
      "manufacturer": "No Preference",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     },
@@ -219567,6 +219579,7 @@
      "manufacturer": "No Preference",
      "description": "Switch and WiFi upgrades at selected schools. See RFP for details.   Note the request for 1, 3 and 5 year licenses on some items. Quantities are estimates. District reserves the right to change actual quantities as needed due to needs and budget constraints. Also see notes under State and Local Procurement Restrictions.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/23026272-Addendum%2001%20JSD%20Cat2%20RFP%202027.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004619/136928/22951546-JSD%20Cat2%20RFP%202027%20Final%2011_18_27.xlsx"
      ]
     }
@@ -221362,12 +221375,13 @@
    "state": "FL",
    "website": null,
    "has_consultant": false,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934145-USAC_FCC_FORM_470_APPLICATION_270004650_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025936-USAC_FCC_FORM_470_APPLICATION_270004650_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
    ],
    "certified_at": "2026-11-13T19:45:45",
-   "last_modified_at": "2026-11-13T19:45:45",
+   "last_modified_at": "2026-12-04T23:15:22",
    "allowable_contract_date": "2026-12-11",
    "service_requests": [
     {
@@ -221380,6 +221394,7 @@
      "manufacturer": "Extreme Networks or equivalent",
      "description": "Washington County School District is requesting bids on equipment to upgrade their existing infrastructure.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
      ]
     },
@@ -221393,6 +221408,7 @@
      "manufacturer": "Extreme Networks",
      "description": "Washington County School District is requesting bids on equipment to upgrade their existing infrastructure.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
      ]
     },
@@ -221406,6 +221422,7 @@
      "manufacturer": "Extreme Networks or equivalent",
      "description": "Washington County School District is requesting bids on equipment to upgrade their existing infrastructure.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
      ]
     },
@@ -221419,6 +221436,7 @@
      "manufacturer": "Extreme Networks",
      "description": "Washington County School District is requesting bids on equipment to upgrade their existing infrastructure.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
      ]
     },
@@ -221432,6 +221450,7 @@
      "manufacturer": "Tripplite or equivalent",
      "description": "Washington County School District is requesting bids on equipment to upgrade their existing infrastructure.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/23025934-Questions%20and%20Answers_12_4_26.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004650/127631/22934122-REQUEST%20FOR%20PROPOSAL%20FOR%20CATEGORY%202_11_13_26_Final.pdf"
      ]
     },
@@ -269098,13 +269117,14 @@
    "state": "IL",
    "website": "http://stbcs.com",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966533-USAC_FCC_FORM_470_APPLICATION_270005591_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/23026427-USAC_FCC_FORM_470_APPLICATION_270005591_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966472-MIBS%20Networking%20Support%20RFP.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966473-Shiloh%20Make%20and%20Model.docx.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966473-Shiloh%20Make%20and%20Model.docx.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/23026425-Sister%20Thea%20Network%20Inventory%20Make%20and%20Model.xlsx"
    ],
    "certified_at": "2026-11-21T15:18:20",
-   "last_modified_at": "2026-11-21T15:18:20",
+   "last_modified_at": "2026-12-05T20:31:30",
    "allowable_contract_date": "2026-12-19",
    "service_requests": [
     {
@@ -269118,7 +269138,8 @@
      "description": "Manage existing equipment. See attached make and model of eligible items to be maintained.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966472-MIBS%20Networking%20Support%20RFP.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966473-Shiloh%20Make%20and%20Model.docx.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/22966473-Shiloh%20Make%20and%20Model.docx.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005591/72558/23026425-Sister%20Thea%20Network%20Inventory%20Make%20and%20Model.xlsx"
      ]
     }
    ]
@@ -284645,14 +284666,15 @@
    "state": "WI",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23019263-USAC_FCC_FORM_470_APPLICATION_270005888_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23026430-USAC_FCC_FORM_470_APPLICATION_270005888_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979083-MIBS%20Networking%20Support%20RFP.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23019259-WESTBY%20MIBS%20INVENTORY%20Revised.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979084-WESTBY%20Make%20and%20Model.docx.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979084-WESTBY%20Make%20and%20Model.docx.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23026428-Westby%20REVISED%202.0%20Network%20Make%20and%20Model.xlsx"
    ],
    "certified_at": "2026-11-25T11:05:35",
-   "last_modified_at": "2026-12-03T19:15:21",
+   "last_modified_at": "2026-12-05T20:34:27",
    "allowable_contract_date": "2026-12-31",
    "service_requests": [
     {
@@ -284667,7 +284689,8 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979083-MIBS%20Networking%20Support%20RFP.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23019259-WESTBY%20MIBS%20INVENTORY%20Revised.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979084-WESTBY%20Make%20and%20Model.docx.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/22979084-WESTBY%20Make%20and%20Model.docx.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005888/133345/23026428-Westby%20REVISED%202.0%20Network%20Make%20and%20Model.xlsx"
      ]
     }
    ]
@@ -302846,6 +302869,35 @@
    ]
   },
   {
+   "number": "270006330",
+   "funding_year": "2027",
+   "entity_name": "OUR LADY OF GRACE SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "64562",
+   "city": "MINNEAPOLIS",
+   "state": "MN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006330/64562/23026251-USAC_FCC_FORM_470_APPLICATION_270006330_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-05T14:53:45",
+   "last_modified_at": "2026-12-05T14:53:45",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270006334",
    "funding_year": "2027",
    "entity_name": "CAMBRIDGE SCHOOL DISTRICT",
@@ -316236,6 +316288,35 @@
    ]
   },
   {
+   "number": "270006657",
+   "funding_year": "2027",
+   "entity_name": "SOUTH BEND SCHOOL DISTRICT 118",
+   "applicant_type": "School District",
+   "billed_entity_number": "145329",
+   "city": "SOUTH BEND",
+   "state": "WA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006657/145329/23026367-USAC_FCC_FORM_470_APPLICATION_270006657_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-05T17:37:28",
+   "last_modified_at": "2026-12-05T17:37:28",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "The District is seeking bids on the equipment listed below.  Sales tax MUST be listed and any other costs associated with the bid should be included but listed on a separate line of the bid.  Bidders MUST specify the percentage on their bid of any items that are not E-rate eligible or partially ineligible.  Bids must be submitted by the allowable contract date listed on this Form 470.  SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.10  R7J28A Aruba AP-635 (US) Tri-radio 2x2;2 802.1 1AX wI-fI 6E Internal Antennas Campus AP or equivalent",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270006658",
    "funding_year": "2027",
    "entity_name": "WINDHAM PUBLIC SCHOOL DISTRICT",
@@ -324854,6 +324935,117 @@
    ]
   },
   {
+   "number": "270006914",
+   "funding_year": "2027",
+   "entity_name": "GALLATIN COUNTY SCHOOL DIST",
+   "applicant_type": "School District",
+   "billed_entity_number": "128886",
+   "city": "WARSAW",
+   "state": "KY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025924-USAC_FCC_FORM_470_APPLICATION_270006914_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+   ],
+   "certified_at": "2026-12-04T23:03:24",
+   "last_modified_at": "2026-12-04T23:03:24",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Dark Fiber",
+     "quantity": "64",
+     "unit": "Fiber Strands",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Lit Fiber",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Self-Provisioned Network (Applicant Owned and Operated Network)",
+     "quantity": "192",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Services Provided Over Third-Party Networks",
+     "quantity": "16",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "16",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Maintenance and Operations",
+     "quantity": "16",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006914/128886/23025893-Gallatin%20County%20School%20District%20WAN%20RFP%202.docx"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270006915",
    "funding_year": "2027",
    "entity_name": "FAIRFIELD SCHOOL DISTRICT 21 a.k.a Fairfield Public Schools",
@@ -325593,6 +325785,926 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006935/17053273/23025624-GPR_RFP_C1_2027_28.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006936",
+   "funding_year": "2027",
+   "entity_name": "LORAIN PREPARATORY ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "16034080",
+   "city": "LORAIN",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006936/16034080/23025818-USAC_FCC_FORM_470_APPLICATION_270006936_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006936/16034080/23025807-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T21:14:52",
+   "last_modified_at": "2026-12-04T21:14:52",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006936/16034080/23025807-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006937",
+   "funding_year": "2027",
+   "entity_name": "Mosaic Classical Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17036859",
+   "city": "TOLEDO",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006937/17036859/23025844-USAC_FCC_FORM_470_APPLICATION_270006937_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006937/17036859/23025832-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T21:31:15",
+   "last_modified_at": "2026-12-04T21:31:15",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006937/17036859/23025832-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006938",
+   "funding_year": "2027",
+   "entity_name": "St. Jerome School",
+   "applicant_type": "School",
+   "billed_entity_number": "63815",
+   "city": "Maplewood",
+   "state": "MN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006938/63815/23025853-USAC_FCC_FORM_470_APPLICATION_270006938_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006938/63815/23025845-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-04T21:37:18",
+   "last_modified_at": "2026-12-04T21:37:18",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006938/63815/23025845-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006939",
+   "funding_year": "2027",
+   "entity_name": "New Richmond Preparatory Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17036125",
+   "city": "NEW RICHMOND",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006939/17036125/23025864-USAC_FCC_FORM_470_APPLICATION_270006939_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006939/17036125/23025854-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T21:47:15",
+   "last_modified_at": "2026-12-04T21:47:15",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006939/17036125/23025854-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006940",
+   "funding_year": "2027",
+   "entity_name": "Lutheran High School of St. Charles County",
+   "applicant_type": "School",
+   "billed_entity_number": "74431",
+   "city": "St. Peters",
+   "state": "MO",
+   "website": "http://www.lhssc.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006940/74431/23025873-USAC_FCC_FORM_470_APPLICATION_270006940_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006940/74431/23025865-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-04T21:55:17",
+   "last_modified_at": "2026-12-04T21:55:17",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006940/74431/23025865-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006941",
+   "funding_year": "2027",
+   "entity_name": "Redeemer Lutheran School",
+   "applicant_type": "School",
+   "billed_entity_number": "91961",
+   "city": "Austin",
+   "state": "TX",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006941/91961/23025883-USAC_FCC_FORM_470_APPLICATION_270006941_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006941/91961/23025875-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-04T22:10:35",
+   "last_modified_at": "2026-12-04T22:10:35",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006941/91961/23025875-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006942",
+   "funding_year": "2027",
+   "entity_name": "North Columbus Preparatory Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17020446",
+   "city": "Columbus",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006942/17020446/23025892-USAC_FCC_FORM_470_APPLICATION_270006942_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006942/17020446/23025884-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T22:33:14",
+   "last_modified_at": "2026-12-04T22:33:14",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006942/17020446/23025884-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006943",
+   "funding_year": "2027",
+   "entity_name": "Northwest School Of The Arts",
+   "applicant_type": "School",
+   "billed_entity_number": "16027437",
+   "city": "CLEVELAND",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006943/16027437/23025905-USAC_FCC_FORM_470_APPLICATION_270006943_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006943/16027437/23025897-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T22:46:04",
+   "last_modified_at": "2026-12-04T22:46:04",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006943/16027437/23025897-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006944",
+   "funding_year": "2027",
+   "entity_name": "RIVERSIDE ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "208331",
+   "city": "CINCINNATI",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006944/208331/23025918-USAC_FCC_FORM_470_APPLICATION_270006944_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006944/208331/23025908-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T23:00:51",
+   "last_modified_at": "2026-12-04T23:00:51",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006944/208331/23025908-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006945",
+   "funding_year": "2027",
+   "entity_name": "STEAM ACADEMY OF WARREN",
+   "applicant_type": "School",
+   "billed_entity_number": "16069049",
+   "city": "WARREN",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006945/16069049/23025933-USAC_FCC_FORM_470_APPLICATION_270006945_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006945/16069049/23025925-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T23:13:37",
+   "last_modified_at": "2026-12-04T23:13:37",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006945/16069049/23025925-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006946",
+   "funding_year": "2027",
+   "entity_name": "Virtual Preparatory Academy of Arizona",
+   "applicant_type": "School",
+   "billed_entity_number": "17034038",
+   "city": "MESA",
+   "state": "AZ",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006946/17034038/23025956-USAC_FCC_FORM_470_APPLICATION_270006946_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006946/17034038/23025937-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T23:32:55",
+   "last_modified_at": "2026-12-04T23:32:55",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006946/17034038/23025937-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006947",
+   "funding_year": "2027",
+   "entity_name": "Thompson School for Girls",
+   "applicant_type": "School",
+   "billed_entity_number": "17036857",
+   "city": "CLEVELAND",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006947/17036857/23025966-USAC_FCC_FORM_470_APPLICATION_270006947_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006947/17036857/23025958-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-04T23:50:28",
+   "last_modified_at": "2026-12-04T23:50:28",
+   "allowable_contract_date": "2027-01-01",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006947/17036857/23025958-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006948",
+   "funding_year": "2027",
+   "entity_name": "Washington Park Community School",
+   "applicant_type": "School",
+   "billed_entity_number": "17036121",
+   "city": "Newburgh Heights",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006948/17036121/23025975-USAC_FCC_FORM_470_APPLICATION_270006948_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006948/17036121/23025967-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-05T00:02:42",
+   "last_modified_at": "2026-12-05T00:02:42",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006948/17036121/23025967-2027%20CAT1%20Internet%20Services%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006955",
+   "funding_year": "2027",
+   "entity_name": "Brockton School District 55-55 F a.k.a. Brockton Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134800",
+   "city": "Brockton",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026192-USAC_FCC_FORM_470_APPLICATION_270006955_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026184-2027%20Form%20470%20RFP%20_%20Internet%20_%20Brockton%20School%20District%2055_55F%20A.K.A.%20Brockton%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-05T12:07:25",
+   "last_modified_at": "2026-12-05T12:07:25",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026184-2027%20Form%20470%20RFP%20_%20Internet%20_%20Brockton%20School%20District%2055_55F%20A.K.A.%20Brockton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026184-2027%20Form%20470%20RFP%20_%20Internet%20_%20Brockton%20School%20District%2055_55F%20A.K.A.%20Brockton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026184-2027%20Form%20470%20RFP%20_%20Internet%20_%20Brockton%20School%20District%2055_55F%20A.K.A.%20Brockton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006955/134800/23026184-2027%20Form%20470%20RFP%20_%20Internet%20_%20Brockton%20School%20District%2055_55F%20A.K.A.%20Brockton%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006956",
+   "funding_year": "2027",
+   "entity_name": "ROCKY BOY SCHOOL DISTRICT 87-J a.k.a. Rocky Boy Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134989",
+   "city": "BOX ELDER",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026217-USAC_FCC_FORM_470_APPLICATION_270006956_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026197-2027%20Form%20470%20RFP%20_%20Internet%20_%20Rocky%20Boy%20School%20District%2087J%20a.k.a.%20Rocky%20Boy%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-05T12:54:50",
+   "last_modified_at": "2026-12-05T12:54:50",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026197-2027%20Form%20470%20RFP%20_%20Internet%20_%20Rocky%20Boy%20School%20District%2087J%20a.k.a.%20Rocky%20Boy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026197-2027%20Form%20470%20RFP%20_%20Internet%20_%20Rocky%20Boy%20School%20District%2087J%20a.k.a.%20Rocky%20Boy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026197-2027%20Form%20470%20RFP%20_%20Internet%20_%20Rocky%20Boy%20School%20District%2087J%20a.k.a.%20Rocky%20Boy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006956/134989/23026197-2027%20Form%20470%20RFP%20_%20Internet%20_%20Rocky%20Boy%20School%20District%2087J%20a.k.a.%20Rocky%20Boy%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006957",
+   "funding_year": "2027",
+   "entity_name": "MELSTONE SCHOOL DIST 64 J-64 H a.k.a. Melstone Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134746",
+   "city": "MELSTONE",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026241-USAC_FCC_FORM_470_APPLICATION_270006957_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026233-2027%20Form%20470%20RFP%20_%20Internet%20_%20Melstone%20School%20District%2064J%2064H%20a.k.a.%20Melstone%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-05T14:19:27",
+   "last_modified_at": "2026-12-05T14:19:27",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026233-2027%20Form%20470%20RFP%20_%20Internet%20_%20Melstone%20School%20District%2064J%2064H%20a.k.a.%20Melstone%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026233-2027%20Form%20470%20RFP%20_%20Internet%20_%20Melstone%20School%20District%2064J%2064H%20a.k.a.%20Melstone%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026233-2027%20Form%20470%20RFP%20_%20Internet%20_%20Melstone%20School%20District%2064J%2064H%20a.k.a.%20Melstone%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006957/134746/23026233-2027%20Form%20470%20RFP%20_%20Internet%20_%20Melstone%20School%20District%2064J%2064H%20a.k.a.%20Melstone%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006960",
+   "funding_year": "2027",
+   "entity_name": "LAMBERT SCHOOL DISTRICT 86 & 4 a.k.a. Lambert Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134817",
+   "city": "LAMBERT",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026284-USAC_FCC_FORM_470_APPLICATION_270006960_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026269-2027%20Form%20470%20RFP%20_%20Internet%20_%20Lambert%20School%20District%2086%20and%204%20a.k.a.%20Lambert%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-05T15:58:56",
+   "last_modified_at": "2026-12-05T15:58:56",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026269-2027%20Form%20470%20RFP%20_%20Internet%20_%20Lambert%20School%20District%2086%20and%204%20a.k.a.%20Lambert%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026269-2027%20Form%20470%20RFP%20_%20Internet%20_%20Lambert%20School%20District%2086%20and%204%20a.k.a.%20Lambert%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026269-2027%20Form%20470%20RFP%20_%20Internet%20_%20Lambert%20School%20District%2086%20and%204%20a.k.a.%20Lambert%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006960/134817/23026269-2027%20Form%20470%20RFP%20_%20Internet%20_%20Lambert%20School%20District%2086%20and%204%20a.k.a.%20Lambert%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006962",
+   "funding_year": "2027",
+   "entity_name": "Academy for Global Citizenship",
+   "applicant_type": "School",
+   "billed_entity_number": "17050997",
+   "city": "CHICAGO",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026385-USAC_FCC_FORM_470_APPLICATION_270006962_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+   ],
+   "certified_at": "2026-12-05T18:04:25",
+   "last_modified_at": "2026-12-05T18:04:25",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "MPORTANT INFORMATION: Form 470 figures are estimates. AGC is seeking proposals for the following Category 2 Aruba Networking Central Foundation subscriptions, or equivalent. All subscriptions must, at a minimum, meet the following specifications or their equivalent.  Refer to the AGC_FY2027_Mininum _Requirements for additional information.Line Item 1: Switch Licensing- +/-8 Aruba Networking Central Switch Class-3 Foundation 1-year subscriptions, SKU Q9Y78AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 3-year subscriptions, SKU Q9Y79AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 5-year subscriptions, SKU Q9Y80AAE, or equivalent.Subscriptions must support +/-1 existing Aruba 6300M switch and +/-7 existing Aruba 6200F switches. Vendors must verify the appropriate subscription class and compatibility for each model and identify any required SKU corrections.Line Item 2: Wireless Access Point Licensing- +/-48 Aruba Networking Central AP Foundation 1-year subscriptions, SKU Q9Y58AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 3-year subscriptions, SKU Q9Y59AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 5-year subscriptions, SKU Q9Y60AAE, or equivalent.Subscriptions must support the existing Aruba wireless access points, including AP-515-US, SKU Q9H63A, and AP-577-US, SKU R4H23A.Vendors must provide separate pricing and a total for each 1-year, 3-year, and 5-year subscription term. Quantities are not cumulative. Each pricing option covers the same +/-8 switches and +/-48 access points.This is a licensing-only request. No new switches, access points, or physical installation are requested. Proposals must identify the quoted SKU, subscription tier, term, covered device quantity, activation or assignment requirements, and proposed coverage start and end dates. Include itemized unit and extended pricing by device type.Note: Any E-Rate ineligible products, services, or components bundled with eligible products or services must be separately identified and priced. Vendors must identify the applicable E-Rate eligibility percentage.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "48",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "MPORTANT INFORMATION: Form 470 figures are estimates. AGC is seeking proposals for the following Category 2 Aruba Networking Central Foundation subscriptions, or equivalent. All subscriptions must, at a minimum, meet the following specifications or their equivalent.  Refer to the AGC_FY2027_Mininum _Requirements for additional information.Line Item 1: Switch Licensing- +/-8 Aruba Networking Central Switch Class-3 Foundation 1-year subscriptions, SKU Q9Y78AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 3-year subscriptions, SKU Q9Y79AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 5-year subscriptions, SKU Q9Y80AAE, or equivalent.Subscriptions must support +/-1 existing Aruba 6300M switch and +/-7 existing Aruba 6200F switches. Vendors must verify the appropriate subscription class and compatibility for each model and identify any required SKU corrections.Line Item 2: Wireless Access Point Licensing- +/-48 Aruba Networking Central AP Foundation 1-year subscriptions, SKU Q9Y58AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 3-year subscriptions, SKU Q9Y59AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 5-year subscriptions, SKU Q9Y60AAE, or equivalent.Subscriptions must support the existing Aruba wireless access points, including AP-515-US, SKU Q9H63A, and AP-577-US, SKU R4H23A.Vendors must provide separate pricing and a total for each 1-year, 3-year, and 5-year subscription term. Quantities are not cumulative. Each pricing option covers the same +/-8 switches and +/-48 access points.This is a licensing-only request. No new switches, access points, or physical installation are requested. Proposals must identify the quoted SKU, subscription tier, term, covered device quantity, activation or assignment requirements, and proposed coverage start and end dates. Include itemized unit and extended pricing by device type.Note: Any E-Rate ineligible products, services, or components bundled with eligible products or services must be separately identified and priced. Vendors must identify the applicable E-Rate eligibility percentage.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "MPORTANT INFORMATION: Form 470 figures are estimates. AGC is seeking proposals for the following Category 2 Aruba Networking Central Foundation subscriptions, or equivalent. All subscriptions must, at a minimum, meet the following specifications or their equivalent.  Refer to the AGC_FY2027_Mininum _Requirements for additional information.Line Item 1: Switch Licensing- +/-8 Aruba Networking Central Switch Class-3 Foundation 1-year subscriptions, SKU Q9Y78AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 3-year subscriptions, SKU Q9Y79AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 5-year subscriptions, SKU Q9Y80AAE, or equivalent.Subscriptions must support +/-1 existing Aruba 6300M switch and +/-7 existing Aruba 6200F switches. Vendors must verify the appropriate subscription class and compatibility for each model and identify any required SKU corrections.Line Item 2: Wireless Access Point Licensing- +/-48 Aruba Networking Central AP Foundation 1-year subscriptions, SKU Q9Y58AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 3-year subscriptions, SKU Q9Y59AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 5-year subscriptions, SKU Q9Y60AAE, or equivalent.Subscriptions must support the existing Aruba wireless access points, including AP-515-US, SKU Q9H63A, and AP-577-US, SKU R4H23A.Vendors must provide separate pricing and a total for each 1-year, 3-year, and 5-year subscription term. Quantities are not cumulative. Each pricing option covers the same +/-8 switches and +/-48 access points.This is a licensing-only request. No new switches, access points, or physical installation are requested. Proposals must identify the quoted SKU, subscription tier, term, covered device quantity, activation or assignment requirements, and proposed coverage start and end dates. Include itemized unit and extended pricing by device type.Note: Any E-Rate ineligible products, services, or components bundled with eligible products or services must be separately identified and priced. Vendors must identify the applicable E-Rate eligibility percentage.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": "Aruba",
+     "description": "MPORTANT INFORMATION: Form 470 figures are estimates. AGC is seeking proposals for the following Category 2 Aruba Networking Central Foundation subscriptions, or equivalent. All subscriptions must, at a minimum, meet the following specifications or their equivalent.  Refer to the AGC_FY2027_Mininum _Requirements for additional information.Line Item 1: Switch Licensing- +/-8 Aruba Networking Central Switch Class-3 Foundation 1-year subscriptions, SKU Q9Y78AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 3-year subscriptions, SKU Q9Y79AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 5-year subscriptions, SKU Q9Y80AAE, or equivalent.Subscriptions must support +/-1 existing Aruba 6300M switch and +/-7 existing Aruba 6200F switches. Vendors must verify the appropriate subscription class and compatibility for each model and identify any required SKU corrections.Line Item 2: Wireless Access Point Licensing- +/-48 Aruba Networking Central AP Foundation 1-year subscriptions, SKU Q9Y58AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 3-year subscriptions, SKU Q9Y59AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 5-year subscriptions, SKU Q9Y60AAE, or equivalent.Subscriptions must support the existing Aruba wireless access points, including AP-515-US, SKU Q9H63A, and AP-577-US, SKU R4H23A.Vendors must provide separate pricing and a total for each 1-year, 3-year, and 5-year subscription term. Quantities are not cumulative. Each pricing option covers the same +/-8 switches and +/-48 access points.This is a licensing-only request. No new switches, access points, or physical installation are requested. Proposals must identify the quoted SKU, subscription tier, term, covered device quantity, activation or assignment requirements, and proposed coverage start and end dates. Include itemized unit and extended pricing by device type.Note: Any E-Rate ineligible products, services, or components bundled with eligible products or services must be separately identified and priced. Vendors must identify the applicable E-Rate eligibility percentage.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "48",
+     "unit": "Each",
+     "manufacturer": "Aruba",
+     "description": "MPORTANT INFORMATION: Form 470 figures are estimates. AGC is seeking proposals for the following Category 2 Aruba Networking Central Foundation subscriptions, or equivalent. All subscriptions must, at a minimum, meet the following specifications or their equivalent.  Refer to the AGC_FY2027_Mininum _Requirements for additional information.Line Item 1: Switch Licensing- +/-8 Aruba Networking Central Switch Class-3 Foundation 1-year subscriptions, SKU Q9Y78AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 3-year subscriptions, SKU Q9Y79AAE, or equivalent.- +/-8 Aruba Networking Central Switch Class-3 Foundation 5-year subscriptions, SKU Q9Y80AAE, or equivalent.Subscriptions must support +/-1 existing Aruba 6300M switch and +/-7 existing Aruba 6200F switches. Vendors must verify the appropriate subscription class and compatibility for each model and identify any required SKU corrections.Line Item 2: Wireless Access Point Licensing- +/-48 Aruba Networking Central AP Foundation 1-year subscriptions, SKU Q9Y58AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 3-year subscriptions, SKU Q9Y59AAE, or equivalent.- +/-48 Aruba Networking Central AP Foundation 5-year subscriptions, SKU Q9Y60AAE, or equivalent.Subscriptions must support the existing Aruba wireless access points, including AP-515-US, SKU Q9H63A, and AP-577-US, SKU R4H23A.Vendors must provide separate pricing and a total for each 1-year, 3-year, and 5-year subscription term. Quantities are not cumulative. Each pricing option covers the same +/-8 switches and +/-48 access points.This is a licensing-only request. No new switches, access points, or physical installation are requested. Proposals must identify the quoted SKU, subscription tier, term, covered device quantity, activation or assignment requirements, and proposed coverage start and end dates. Include itemized unit and extended pricing by device type.Note: Any E-Rate ineligible products, services, or components bundled with eligible products or services must be separately identified and priced. Vendors must identify the applicable E-Rate eligibility percentage.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006962/17050997/23026370-AGC_FY2027_Minimum_Requirements.xlsx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006963",
+   "funding_year": "2027",
+   "entity_name": "Augusta School District 45 a.k.a. Augusta Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134911",
+   "city": "Augusta",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026387-USAC_FCC_FORM_470_APPLICATION_270006963_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026371-2027%20Form%20470%20RFP%20_%20Internet%20_%20Augusta%20School%20District%2045%20a.k.a.%20Augusta%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-05T18:04:31",
+   "last_modified_at": "2026-12-05T18:04:31",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026371-2027%20Form%20470%20RFP%20_%20Internet%20_%20Augusta%20School%20District%2045%20a.k.a.%20Augusta%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026371-2027%20Form%20470%20RFP%20_%20Internet%20_%20Augusta%20School%20District%2045%20a.k.a.%20Augusta%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026371-2027%20Form%20470%20RFP%20_%20Internet%20_%20Augusta%20School%20District%2045%20a.k.a.%20Augusta%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006963/134911/23026371-2027%20Form%20470%20RFP%20_%20Internet%20_%20Augusta%20School%20District%2045%20a.k.a.%20Augusta%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006965",
+   "funding_year": "2027",
+   "entity_name": "CAVE SPRINGS SCHOOL DIST 30",
+   "applicant_type": "School District",
+   "billed_entity_number": "140393",
+   "city": "BUNCH",
+   "state": "OK",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006965/140393/23026406-USAC_FCC_FORM_470_APPLICATION_270006965_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006965/140393/23026396-RFPCaveSpringsYear30%202027.pdf"
+   ],
+   "certified_at": "2026-12-05T18:57:22",
+   "last_modified_at": "2026-12-05T18:57:22",
+   "allowable_contract_date": "2027-01-02",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006965/140393/23026396-RFPCaveSpringsYear30%202027.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006965/140393/23026396-RFPCaveSpringsYear30%202027.pdf"
      ]
     }
    ]

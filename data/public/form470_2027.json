@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 4915,
+ "count": 4924,
  "forms": [
   {
    "number": "270000001",
@@ -86825,10 +86825,12 @@
    "state": "TX",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/22967692-USAC_FCC_FORM_470_APPLICATION_270001872_CERTIFIED.pdf",
-   "rfp_document_urls": [],
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/23027143-USAC_FCC_FORM_470_APPLICATION_270001872_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/23027141-FY2027%20Grape%20Creek%20Vendor%20Questions%20and%20Answers.docx"
+   ],
    "certified_at": "2026-11-22T16:34:17",
-   "last_modified_at": "2026-11-22T16:34:17",
+   "last_modified_at": "2026-12-06T15:56:51",
    "allowable_contract_date": "2026-12-20",
    "service_requests": [
     {
@@ -86840,7 +86842,9 @@
      "unit": "Each",
      "manufacturer": "Cisco Systems or equivalent",
      "description": "SEEKING BIDS FOR:Quantity 1  Cisco Catalyst 9300-M Series SwitchQuantity 6  Cisco Meraki MS130-48 Series 48-Port Switches---------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
-     "rfp_document_urls": []
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/23027141-FY2027%20Grape%20Creek%20Vendor%20Questions%20and%20Answers.docx"
+     ]
     },
     {
      "id": "2",
@@ -86851,7 +86855,9 @@
      "unit": "Each",
      "manufacturer": "Cisco Systems",
      "description": "SEEKING BIDS FOR:Quantity 1  Cisco Catalyst 9300-M Series SwitchQuantity 6  Cisco Meraki MS130-48 Series 48-Port Switches---------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
-     "rfp_document_urls": []
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/23027141-FY2027%20Grape%20Creek%20Vendor%20Questions%20and%20Answers.docx"
+     ]
     },
     {
      "id": "3",
@@ -86862,7 +86868,9 @@
      "unit": "Each",
      "manufacturer": "No Preference",
      "description": "SEEKING BIDS FOR:Quantity 1  Cisco Catalyst 9300-M Series SwitchQuantity 6  Cisco Meraki MS130-48 Series 48-Port Switches---------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
-     "rfp_document_urls": []
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001872/159847/23027141-FY2027%20Grape%20Creek%20Vendor%20Questions%20and%20Answers.docx"
+     ]
     }
    ]
   },
@@ -87268,12 +87276,13 @@
    "state": "MO",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22967700-USAC_FCC_FORM_470_APPLICATION_270001881_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027146-USAC_FCC_FORM_470_APPLICATION_270001881_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027144-2027%20Aurora%20Cable%20Path%20Images%20and%20Questions%20and%20Answers.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22737287-Aurora%20R8%20eRate%20FY27.xlsx"
    ],
    "certified_at": "2026-11-22T16:34:41",
-   "last_modified_at": "2026-11-22T16:34:41",
+   "last_modified_at": "2026-12-06T16:02:00",
    "allowable_contract_date": "2026-12-20",
    "service_requests": [
     {
@@ -87286,6 +87295,7 @@
      "manufacturer": "Aruba or equivalent",
      "description": "Please see attachment for details, SEEKING BIDS FOR:Quantity 7 Switches and Licensing w remote installationQuantity 14 Power SupplyQuantity 8 TransceiversQuantity 6 Link CablesQuantity 3 Single Mode Plenum Fiber Run with installation-------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.PLEASE SEE ATTACHMENT FR=OR DETAILS.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027144-2027%20Aurora%20Cable%20Path%20Images%20and%20Questions%20and%20Answers.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22737287-Aurora%20R8%20eRate%20FY27.xlsx"
      ]
     },
@@ -87299,6 +87309,7 @@
      "manufacturer": "Aruba",
      "description": "Please see attachment for details, SEEKING BIDS FOR:Quantity 7 Switches and Licensing w remote installationQuantity 14 Power SupplyQuantity 8 TransceiversQuantity 6 Link CablesQuantity 3 Single Mode Plenum Fiber Run with installation-------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.PLEASE SEE ATTACHMENT FR=OR DETAILS.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027144-2027%20Aurora%20Cable%20Path%20Images%20and%20Questions%20and%20Answers.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22737287-Aurora%20R8%20eRate%20FY27.xlsx"
      ]
     },
@@ -87312,6 +87323,7 @@
      "manufacturer": "Aruba or equivalent",
      "description": "Please see attachment for details, SEEKING BIDS FOR:Quantity 7 Switches and Licensing w remote installationQuantity 14 Power SupplyQuantity 8 TransceiversQuantity 6 Link CablesQuantity 3 Single Mode Plenum Fiber Run with installation-------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.PLEASE SEE ATTACHMENT FR=OR DETAILS.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027144-2027%20Aurora%20Cable%20Path%20Images%20and%20Questions%20and%20Answers.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22737287-Aurora%20R8%20eRate%20FY27.xlsx"
      ]
     },
@@ -87325,6 +87337,7 @@
      "manufacturer": "No Preference",
      "description": "Please see attachment for details, SEEKING BIDS FOR:Quantity 7 Switches and Licensing w remote installationQuantity 14 Power SupplyQuantity 8 TransceiversQuantity 6 Link CablesQuantity 3 Single Mode Plenum Fiber Run with installation-------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.PLEASE SEE ATTACHMENT FR=OR DETAILS.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/23027144-2027%20Aurora%20Cable%20Path%20Images%20and%20Questions%20and%20Answers.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001881/137441/22737287-Aurora%20R8%20eRate%20FY27.xlsx"
      ]
     }
@@ -197353,13 +197366,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22961840-USAC_FCC_FORM_470_APPLICATION_270004124_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026948-USAC_FCC_FORM_470_APPLICATION_270004124_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:15:09",
-   "last_modified_at": "2026-11-20T11:15:09",
+   "last_modified_at": "2026-12-06T10:52:27",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -197373,7 +197387,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     },
     {
@@ -197387,7 +197402,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     },
     {
@@ -197401,7 +197417,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     },
     {
@@ -197415,7 +197432,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     },
     {
@@ -197429,7 +197447,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     },
     {
@@ -197443,7 +197462,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.**Please be advised that the quantities above include counts for new equipment and licensing for pre-existing equipment. Please refer to the pricing sheet attached for details.Additional related component line item included above as a placeholder in the event bidding vendor suggests components necessary for optimal functionality of listed equipment.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.MIBS included as a precaution in event quoted items include components deemed as such.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956512-27_201%20Brighton%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/22956513-27_201_Attachment%201_Brighton.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004124/17001947/23026946-Addendum%20No.1_RFQ%2027_201%20QandA.pdf"
      ]
     }
    ]
@@ -207379,13 +207399,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22967592-USAC_FCC_FORM_470_APPLICATION_270004329_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027130-USAC_FCC_FORM_470_APPLICATION_270004329_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
    ],
    "certified_at": "2026-11-22T16:13:21",
-   "last_modified_at": "2026-11-22T16:13:21",
+   "last_modified_at": "2026-12-06T15:31:43",
    "allowable_contract_date": "2026-12-20",
    "service_requests": [
     {
@@ -207398,6 +207419,7 @@
      "manufacturer": "No Preference",
      "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS.-------------------------District #123646 Greenburgh Central----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.------------------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through. -------------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal.Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.-------------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.-----------------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.--------------------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
      ]
@@ -207412,6 +207434,7 @@
      "manufacturer": "Cisco Systems or equivalent",
      "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS.-------------------------District #123646 Greenburgh Central----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.------------------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through. -------------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal.Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.-------------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.-----------------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.--------------------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
      ]
@@ -207426,6 +207449,7 @@
      "manufacturer": "Cisco Systems or equivalent",
      "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS.-------------------------District #123646 Greenburgh Central----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.------------------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through. -------------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal.Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.-------------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.-----------------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.--------------------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
      ]
@@ -207440,6 +207464,7 @@
      "manufacturer": "No Preference",
      "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS.-------------------------District #123646 Greenburgh Central----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.------------------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through. -------------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal.Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.-------------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.-----------------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.--------------------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
      ]
@@ -207454,6 +207479,7 @@
      "manufacturer": "No Preference",
      "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS.-------------------------District #123646 Greenburgh Central----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.------------------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through. -------------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal.Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.-------------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.-----------------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.--------------------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/23027126-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet%20UPDATED%20120626.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949570-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004329/123677/22949572-FY2027%20Walk%20Through%20Opportunity%20GCSD.docx"
      ]
@@ -221635,13 +221661,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22961838-USAC_FCC_FORM_470_APPLICATION_270004651_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026951-USAC_FCC_FORM_470_APPLICATION_270004651_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:14:49",
-   "last_modified_at": "2026-11-20T11:14:49",
+   "last_modified_at": "2026-12-06T10:54:52",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -221655,7 +221682,8 @@
      "description": "Stacking cables included under related components and cabling as a precaution.Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
      ]
     },
     {
@@ -221669,7 +221697,8 @@
      "description": "Stacking cables included under related components and cabling as a precaution.Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
      ]
     },
     {
@@ -221683,7 +221712,8 @@
      "description": "Stacking cables included under related components and cabling as a precaution.Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
      ]
     },
     {
@@ -221697,7 +221727,8 @@
      "description": "Stacking cables included under related components and cabling as a precaution.Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
      ]
     },
     {
@@ -221711,7 +221742,8 @@
      "description": "Stacking cables included under related components and cabling as a precaution.Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956488-27_204%20East%20Rochester%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/22956489-27_204_Attachment%201_East%20Rochester.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004651/17001947/23026949-Addendum%20No.1_RFQ%2027_204%20QandA.pdf"
      ]
     }
    ]
@@ -221726,13 +221758,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22961825-USAC_FCC_FORM_470_APPLICATION_270004652_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026954-USAC_FCC_FORM_470_APPLICATION_270004652_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:14:07",
-   "last_modified_at": "2026-11-20T11:14:07",
+   "last_modified_at": "2026-12-06T10:56:05",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -221746,7 +221779,8 @@
      "description": "Please be advised that cables were also included under related components in the event USAC deems them as such.Please see attached RFQ for additional information related to this procurement.An additional related components line item has been included above as a placeholder in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
      ]
     },
     {
@@ -221760,7 +221794,8 @@
      "description": "Please be advised that cables were also included under related components in the event USAC deems them as such.Please see attached RFQ for additional information related to this procurement.An additional related components line item has been included above as a placeholder in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
      ]
     },
     {
@@ -221774,7 +221809,8 @@
      "description": "Please be advised that cables were also included under related components in the event USAC deems them as such.Please see attached RFQ for additional information related to this procurement.An additional related components line item has been included above as a placeholder in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
      ]
     },
     {
@@ -221788,7 +221824,8 @@
      "description": "Please be advised that cables were also included under related components in the event USAC deems them as such.Please see attached RFQ for additional information related to this procurement.An additional related components line item has been included above as a placeholder in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
      ]
     },
     {
@@ -221802,7 +221839,8 @@
      "description": "Please be advised that cables were also included under related components in the event USAC deems them as such.Please see attached RFQ for additional information related to this procurement.An additional related components line item has been included above as a placeholder in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956457-27_205%20Fairport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/22956460-27_205_Attachment%201_Fairport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004652/17001947/23026952-Addendum%20No.1_RFQ%2027_205%20QandA.pdf"
      ]
     }
    ]
@@ -221817,13 +221855,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22961882-USAC_FCC_FORM_470_APPLICATION_270004653_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026945-USAC_FCC_FORM_470_APPLICATION_270004653_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:17:22",
-   "last_modified_at": "2026-11-20T11:17:22",
+   "last_modified_at": "2026-12-06T10:49:09",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -221837,7 +221876,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests additional components for hardware.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
      ]
     },
     {
@@ -221851,7 +221891,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests additional components for hardware.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
      ]
     },
     {
@@ -221865,7 +221906,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests additional components for hardware.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
      ]
     },
     {
@@ -221879,7 +221921,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests additional components for hardware.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
      ]
     },
     {
@@ -221893,7 +221936,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Additional related components included above as placeholder line item in event bidding vendor suggests additional components for hardware.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951210-27_202%20Greece%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/22951212-27_202_Attachment%201_Greece.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004653/17001947/23026943-Addendum%20No.1_RFQ%2027_202%20QandA.pdf"
      ]
     }
    ]
@@ -221908,13 +221952,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22961890-USAC_FCC_FORM_470_APPLICATION_270004654_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026960-USAC_FCC_FORM_470_APPLICATION_270004654_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:17:47",
-   "last_modified_at": "2026-11-20T11:17:47",
+   "last_modified_at": "2026-12-06T11:02:10",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -221928,7 +221973,8 @@
      "description": "Stacking cables included under cabling and related components above as precaution.Additional related components included above as placeholder line item in event bidding vendor suggests additional related components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
      ]
     },
     {
@@ -221942,7 +221988,8 @@
      "description": "Stacking cables included under cabling and related components above as precaution.Additional related components included above as placeholder line item in event bidding vendor suggests additional related components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
      ]
     },
     {
@@ -221956,7 +222003,8 @@
      "description": "Stacking cables included under cabling and related components above as precaution.Additional related components included above as placeholder line item in event bidding vendor suggests additional related components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
      ]
     },
     {
@@ -221970,7 +222018,8 @@
      "description": "Stacking cables included under cabling and related components above as precaution.Additional related components included above as placeholder line item in event bidding vendor suggests additional related components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
      ]
     },
     {
@@ -221984,7 +222033,8 @@
      "description": "Stacking cables included under cabling and related components above as precaution.Additional related components included above as placeholder line item in event bidding vendor suggests additional related components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951163-27_203%20Monroe%201%20BOCES%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/22951164-27_203_Attachment%201_Monroe%201B%20SD.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004654/17001947/23026958-Addendum%20No.1_RFQ%2027_203%20QandA.pdf"
      ]
     }
    ]
@@ -221999,13 +222049,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22961939-USAC_FCC_FORM_470_APPLICATION_270004655_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026963-USAC_FCC_FORM_470_APPLICATION_270004655_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:20:33",
-   "last_modified_at": "2026-11-20T11:20:33",
+   "last_modified_at": "2026-12-06T11:03:44",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -222019,7 +222070,8 @@
      "description": "Cables included under cabling and related components in event USAC deems them as such.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
      ]
     },
     {
@@ -222033,7 +222085,8 @@
      "description": "Cables included under cabling and related components in event USAC deems them as such.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
      ]
     },
     {
@@ -222047,7 +222100,8 @@
      "description": "Cables included under cabling and related components in event USAC deems them as such.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
      ]
     },
     {
@@ -222061,7 +222115,8 @@
      "description": "Cables included under cabling and related components in event USAC deems them as such.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
      ]
     },
     {
@@ -222075,7 +222130,8 @@
      "description": "Cables included under cabling and related components in event USAC deems them as such.Additional related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Please see attached RFQ for additional information related to this procurement.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951089-27_209%20Rush_Henrietta%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/22951090-27_209_Attachment%201_Rush%20Henrietta.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004655/17001947/23026961-Addendum%20No.1_RFQ%2027_209%20QandA.pdf"
      ]
     }
    ]
@@ -222090,13 +222146,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22961714-USAC_FCC_FORM_470_APPLICATION_270004656_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026966-USAC_FCC_FORM_470_APPLICATION_270004656_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956420-27_206%20Spencerport%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026964-Addendum%20No.1_RFQ%2027_206%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:04:51",
-   "last_modified_at": "2026-11-20T11:04:51",
+   "last_modified_at": "2026-12-06T11:05:59",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -222110,7 +222167,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956420-27_206%20Spencerport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026964-Addendum%20No.1_RFQ%2027_206%20QandA.pdf"
      ]
     },
     {
@@ -222124,7 +222182,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956420-27_206%20Spencerport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026964-Addendum%20No.1_RFQ%2027_206%20QandA.pdf"
      ]
     },
     {
@@ -222138,7 +222197,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956420-27_206%20Spencerport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026964-Addendum%20No.1_RFQ%2027_206%20QandA.pdf"
      ]
     },
     {
@@ -222152,7 +222212,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956420-27_206%20Spencerport%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/22956421-27_206_Attachment%201_Spencerport.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004656/17001947/23026964-Addendum%20No.1_RFQ%2027_206%20QandA.pdf"
      ]
     }
    ]
@@ -222167,13 +222228,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22961926-USAC_FCC_FORM_470_APPLICATION_270004657_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/23026969-USAC_FCC_FORM_470_APPLICATION_270004657_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951139-27_207%20Wheatland%20Chili%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/23026967-Addendum%20No.1_RFQ%2027_207%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:19:58",
-   "last_modified_at": "2026-11-20T11:19:58",
+   "last_modified_at": "2026-12-06T11:07:35",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -222187,7 +222249,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor includes additional related components necessary.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951139-27_207%20Wheatland%20Chili%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/23026967-Addendum%20No.1_RFQ%2027_207%20QandA.pdf"
      ]
     },
     {
@@ -222201,7 +222264,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor includes additional related components necessary.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951139-27_207%20Wheatland%20Chili%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/23026967-Addendum%20No.1_RFQ%2027_207%20QandA.pdf"
      ]
     },
     {
@@ -222215,7 +222279,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor includes additional related components necessary.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951139-27_207%20Wheatland%20Chili%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/22951152-27_207_Attachment%201_Wheatland%20Chili.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004657/17001947/23026967-Addendum%20No.1_RFQ%2027_207%20QandA.pdf"
      ]
     }
    ]
@@ -222230,13 +222295,14 @@
    "state": "NY",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22961793-USAC_FCC_FORM_470_APPLICATION_270004658_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/23026957-USAC_FCC_FORM_470_APPLICATION_270004658_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956434-27_208%20HFL%20RFQ.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/23026955-Addendum%20No.1_RFQ%2027_208%20QandA.pdf"
    ],
    "certified_at": "2026-11-20T11:09:59",
-   "last_modified_at": "2026-11-20T11:09:59",
+   "last_modified_at": "2026-12-06T11:00:20",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -222250,7 +222316,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956434-27_208%20HFL%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/23026955-Addendum%20No.1_RFQ%2027_208%20QandA.pdf"
      ]
     },
     {
@@ -222264,7 +222331,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956434-27_208%20HFL%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/23026955-Addendum%20No.1_RFQ%2027_208%20QandA.pdf"
      ]
     },
     {
@@ -222278,7 +222346,8 @@
      "description": "Please see attached RFQ for additional information related to this procurement.Related components included above as placeholder line item in event bidding vendor suggests components necessary for optimal functionality of listed equipment.Offers including a generic listing of services beyond the scope of this solicitation and/or encyclopedic price lists will be disqualified. SPAM and/or robotic responses will not be considered valid responses and will be disqualified from consideration.MIBS included as a precaution in event quoted items include components deemed as such.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956434-27_208%20HFL%20RFQ.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/22956435-27_208_Attachment%201_Honeoye%20Falls%20Lima.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004658/17001947/23026955-Addendum%20No.1_RFQ%2027_208%20QandA.pdf"
      ]
     }
    ]
@@ -254560,6 +254629,46 @@
      "unit": null,
      "manufacturer": null,
      "description": "Seeking one (1) HPE Aruba Networking CX 6405 v2 chassis or equivalent modular switch, configured with one (1) 48-port Class 6 PoE module with 4 SFP56 uplinks (or equivalent) and one (1) 1800 W power supply. Must support Layer 3, stacking/VSF where applicable, and be compatible with the Districts existing Aruba infrastructure and Aruba Central management. All required software, subscription, or management licensing necessary for operation and management must be included for a period of five (5) years. Include all required power cords and mounting hardware. Equipment is used solely to support District-owned internal network infrastructure.Seeking three (3) HPE Aruba Networking CX 6200M or equivalent 48-port Layer 3 managed PoE switches with multi-gigabit access ports (including 5GBase-T Class 6 PoE) and 4 SFP+ uplinks. Approximately 1440 W PoE budget; rack-mountable with power supplies sized for full PoE. Must be compatible with the Districts existing Aruba infrastructure and Aruba Central management. All required software, subscription, or management licensing necessary for operation and management must be included for a period of five (5) years. Include stacking hardware and one stack cable per switch. Equipment is used solely to support District-owned internal network infrastructure.HPE 6200M 36G 12SR5 Class6 PoE 4SFP+ Switch - 24 Ports - Manageable - 10 Gigabit Ethernet, Gigabit Ethernet, 5 Gigabit Ethernet - 10/100/1000Base-T, 10GBase-X, 5GBase-T - 3 Layer Supported - Modular - 60 W Power Consumption - 1440 W PoE Budget - Optical FSeeking ten (10) 10G SFP+ to SFP+ direct attach copper (DAC) cables, approximately 2 meters (6 ft) or longer, Aruba or equivalent, for high-speed connectivity between the eligible network switches being quoted. Must be compatible with the switches proposed. Equipment is used solely to support District-owned internal network infrastructure.Seeking six (6) 10G SFP+ SR (short-range) fiber optical transceivers (LC), HPE Aruba J9150 or newer compatible model or equivalent, for fiber uplinks between District network closets. Must be supported by the switch manufacturer and compatible with the switches being quoted. Equipment is used solely to support District-owned internal network infrastructure.Seeking six (6) HPE 6400 1800 W power supplies (R0X35A or equivalent) with C16 inlet adapter, compatible with the Aruba CX 6405 chassis being quoted. Input 120/230 V AC, 54 V DC output, 1800 W. Equipment is used solely to support District-owned internal network infrastructure.Seeking six (6) HPE Aruba X372 54 VDC 1050 W power supplies (JL087A or equivalent) or equivalent, compatible with the Aruba CX 6200M switches being quoted, providing power for full PoE operation. Equipment is used solely to support District-owned internal network infrastructure.Seeking three (3) Vertiv Liebert External Battery Cabinets (VEBCLI-48VRT1U) or equivalent for Liebert GXT5 lithium-ion UPS systems, 48 V, rack/tower form factor, compact 1U size, to extend UPS runtime. Include all required interconnect cabling and mounting hardware. Units are used solely to support District-owned network switches, wireless access points, and related internal connections equipment.All costs not eligible for E-Rate funding must be clearly identified separately in your proposal to allow for proper cost allocations. Any costs not identified in the proposal will be the responsibility of the vendor and will not be paid by the school district or the E-Rate program.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270005305",
+   "funding_year": "2027",
+   "entity_name": "CRISTO REY TAMPA SALESIAN HIGH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "17029159",
+   "city": "TAMPA",
+   "state": "FL",
+   "website": "WWW.CRISTOREYTAMPA.ORG",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005305/17029159/23027042-USAC_FCC_FORM_470_APPLICATION_270005305_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-06T13:31:56",
+   "last_modified_at": "2026-12-06T13:31:56",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Cristo Rey Tampa Salesian High School would like quotes for: 1+ Firewall; (preferably SONICWALL NSA 3800 firewall with Secure Upgrade and 3-year Advanced Protection or equivalent;  03-SSC-4671 or equivalent). Cristo Rey Tampa Salesian High School is not looking for quotes for installation and configuration. If applicable, please indicate if your organization is an authorized reseller of the equipment you are proposing.If applicable, please indicate if the equipment you are proposing is used equipment. If applicable, please indicate if the equipment you are proposing is gray market equipment or equivalent.If applicable, please provide the SKUs or manufacturer part numbers for the products/services listed in your quote. As per E-Rate rules, all equivalent solutions will be accepted and evaluated.  Vendors - Please include your SPIN and the 470 number with your proposal. Please be advised that the numbers above are approximate. Please list all assumptions used in creating your proposals. The preferred mode of contact is email. The applicant takes no responsibility for phone inquiries. Please email all bid responses to this 470 Application to both the applicant contact person listed under Contact Information on the 470 Application and the consultant ([redacted]). All proposals must comply with FCC LCP rules as well as state and local laws. By submitting a bid on the requested services herein, the vendor certifies that its proposed prices are consistent with the FCCs Lowest Corresponding Price (LCP) requirements and that its equipment and services are compliant with the FCCs Security Rules Order (FCC 19-121) prohibiting the sale, provision, maintenance, modification, or other support of equipment or services provided or manufactured by Huawei, ZTE Corporation, or any other covered company deemed a national security threat.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "SonicWALL or equivalent",
+     "description": "Cristo Rey Tampa Salesian High School would like quotes for: 1+ Firewall; (preferably SONICWALL NSA 3800 firewall with Secure Upgrade and 3-year Advanced Protection or equivalent;  03-SSC-4671 or equivalent). Cristo Rey Tampa Salesian High School is not looking for quotes for installation and configuration. If applicable, please indicate if your organization is an authorized reseller of the equipment you are proposing.If applicable, please indicate if the equipment you are proposing is used equipment. If applicable, please indicate if the equipment you are proposing is gray market equipment or equivalent.If applicable, please provide the SKUs or manufacturer part numbers for the products/services listed in your quote. As per E-Rate rules, all equivalent solutions will be accepted and evaluated.  Vendors - Please include your SPIN and the 470 number with your proposal. Please be advised that the numbers above are approximate. Please list all assumptions used in creating your proposals. The preferred mode of contact is email. The applicant takes no responsibility for phone inquiries. Please email all bid responses to this 470 Application to both the applicant contact person listed under Contact Information on the 470 Application and the consultant ([redacted]). All proposals must comply with FCC LCP rules as well as state and local laws. By submitting a bid on the requested services herein, the vendor certifies that its proposed prices are consistent with the FCCs Lowest Corresponding Price (LCP) requirements and that its equipment and services are compliant with the FCCs Security Rules Order (FCC 19-121) prohibiting the sale, provision, maintenance, modification, or other support of equipment or services provided or manufactured by Huawei, ZTE Corporation, or any other covered company deemed a national security threat.",
      "rfp_document_urls": []
     }
    ]
@@ -326705,6 +326814,652 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006965/140393/23026396-RFPCaveSpringsYear30%202027.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006971",
+   "funding_year": "2027",
+   "entity_name": "RUDLIN TORAH ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "25165",
+   "city": "RICHMOND",
+   "state": "VA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006971/25165/23026854-USAC_FCC_FORM_470_APPLICATION_270006971_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-06T08:45:02",
+   "last_modified_at": "2026-12-06T08:45:02",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "15",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "6000",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Wi-Fi and network equipment for Rudlin Torah Academy's new school building at 1701 E Parham Rd, Richmond, VA 23228 (about 114 students), which the school expects to occupy for August 2027. Requested: up to 15 indoor wireless access points, up to 2 PoE switches, one basic firewall, structured cabling for up to 40 drops (up to 6,000 feet), one equipment rack and one UPS, each with installation and configuration. Quantities are estimates; site walk-throughs can be arranged once the school takes possession. Please itemize make, model, quantity and unit price. Bidders must have a SPIN and a current FCC Form 498; please include your SPIN and price any ineligible items separately. Installation may begin no earlier than April 1, 2027. Questions: Abe Chervitz, E-Rate Path, [redacted].",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270006972",
+   "funding_year": "2027",
+   "entity_name": "RUDLIN TORAH ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "25165",
+   "city": "RICHMOND",
+   "state": "VA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006972/25165/23026933-USAC_FCC_FORM_470_APPLICATION_270006972_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-06T10:19:10",
+   "last_modified_at": "2026-12-06T10:19:10",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270006974",
+   "funding_year": "2027",
+   "entity_name": "POWER SCHOOL DISTRICT 30 a.k.a. Power Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134965",
+   "city": "POWER",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23027003-USAC_FCC_FORM_470_APPLICATION_270006974_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23026995-2027%20Form%20470%20RFP%20_%20Internet%20_%20Power%20School%20District%2030%20a.k.a.%20Power%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-06T12:39:21",
+   "last_modified_at": "2026-12-06T12:39:21",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23026995-2027%20Form%20470%20RFP%20_%20Internet%20_%20Power%20School%20District%2030%20a.k.a.%20Power%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23026995-2027%20Form%20470%20RFP%20_%20Internet%20_%20Power%20School%20District%2030%20a.k.a.%20Power%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23026995-2027%20Form%20470%20RFP%20_%20Internet%20_%20Power%20School%20District%2030%20a.k.a.%20Power%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006974/134965/23026995-2027%20Form%20470%20RFP%20_%20Internet%20_%20Power%20School%20District%2030%20a.k.a.%20Power%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006975",
+   "funding_year": "2027",
+   "entity_name": "Frontier School District 3 a.k.a. Frontier Elementary",
+   "applicant_type": "School District",
+   "billed_entity_number": "134794",
+   "city": "Wolf Point",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027032-USAC_FCC_FORM_470_APPLICATION_270006975_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027010-2027%20Form%20470%20RFP%20_%20Internet%20_%20Frontier%20School%20Distsrict%203%20a.k.a.%20Frontier%20Elementary.pdf"
+   ],
+   "certified_at": "2026-12-06T13:15:22",
+   "last_modified_at": "2026-12-06T13:15:22",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027010-2027%20Form%20470%20RFP%20_%20Internet%20_%20Frontier%20School%20Distsrict%203%20a.k.a.%20Frontier%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027010-2027%20Form%20470%20RFP%20_%20Internet%20_%20Frontier%20School%20Distsrict%203%20a.k.a.%20Frontier%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027010-2027%20Form%20470%20RFP%20_%20Internet%20_%20Frontier%20School%20Distsrict%203%20a.k.a.%20Frontier%20Elementary.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006975/134794/23027010-2027%20Form%20470%20RFP%20_%20Internet%20_%20Frontier%20School%20Distsrict%203%20a.k.a.%20Frontier%20Elementary.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006976",
+   "funding_year": "2027",
+   "entity_name": "COLSTRIP PUBLIC SCHOOL DIST 19 a.k.a. Colstrip Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134870",
+   "city": "COLSTRIP",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027058-USAC_FCC_FORM_470_APPLICATION_270006976_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027043-2027%20Form%20470%20RFP%20_%20Internet%20_%20Colstrip%20Public%20School%20District%2019%20A.K.A.%20Colstrip%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-06T13:45:51",
+   "last_modified_at": "2026-12-06T13:45:51",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027043-2027%20Form%20470%20RFP%20_%20Internet%20_%20Colstrip%20Public%20School%20District%2019%20A.K.A.%20Colstrip%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027043-2027%20Form%20470%20RFP%20_%20Internet%20_%20Colstrip%20Public%20School%20District%2019%20A.K.A.%20Colstrip%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027043-2027%20Form%20470%20RFP%20_%20Internet%20_%20Colstrip%20Public%20School%20District%2019%20A.K.A.%20Colstrip%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006976/134870/23027043-2027%20Form%20470%20RFP%20_%20Internet%20_%20Colstrip%20Public%20School%20District%2019%20A.K.A.%20Colstrip%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006977",
+   "funding_year": "2027",
+   "entity_name": "BIG SANDY SCHOOL DISTRICT 2-11 a.k.a. Big Sandy Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134986",
+   "city": "BIG SANDY",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027080-USAC_FCC_FORM_470_APPLICATION_270006977_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-06T14:49:36",
+   "last_modified_at": "2026-12-06T14:49:36",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Dark Fiber",
+     "quantity": "2",
+     "unit": "Fiber Strands",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Lit Fiber",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Self-Provisioned Network (Applicant Owned and Operated Network)",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Services Provided Over Third-Party Networks",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027066-2027%20Form%20470%20RFP%20_%20Internet%20_%20Big%20Sandy%20School%20District%202%20_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "2000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "11",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Maintenance and Operations",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006977/134986/23027067-2027%20Form%20470%20RFP%20_%20WAN%20_%20Big%20Sandy%20School%20District%202_11%20A.K.A.%20Big%20Sandy%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006979",
+   "funding_year": "2027",
+   "entity_name": "Ossining Union Free School District",
+   "applicant_type": "School District",
+   "billed_entity_number": "123668",
+   "city": "Ossining",
+   "state": "NY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027098-USAC_FCC_FORM_470_APPLICATION_270006979_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027085-FY2027%20SWB%20Ossining%20Project%20Scope%20and%20Vendor%20Sheet.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027086-FY2027%20Walk%20Through%20Opportunity%20Ossining%20UFSD.docx"
+   ],
+   "certified_at": "2026-12-06T15:02:48",
+   "last_modified_at": "2026-12-06T15:02:48",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "1",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "District #123668 Ossining UFSD---------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004536, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.--------------------------Please indicate whether your company is able to accommodate E-Rate Service Provider Invoice (SPI) billing. ---------------------Bidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and applicable contract expiration date. The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing. If no applicable contract is available, the bidder shall clearly state this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase by SWB.------------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027085-FY2027%20SWB%20Ossining%20Project%20Scope%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027086-FY2027%20Walk%20Through%20Opportunity%20Ossining%20UFSD.docx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "300",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "District #123668 Ossining UFSD---------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004536, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.--------------------------Please indicate whether your company is able to accommodate E-Rate Service Provider Invoice (SPI) billing. ---------------------Bidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and applicable contract expiration date. The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing. If no applicable contract is available, the bidder shall clearly state this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase by SWB.------------------------BID SUBMISSION REQUIREMENTSPlease submit all bids to the designated Technical Contact listed on the FCC Form 470. Include the Applicant/School or Library name AND FCC Form 470 number in the subject line of the bid submission.The Technical Contact listed on this FCC Form 470 is responsible for responding to vendor questions, collecting vendor bids, and coordinating the distribution of bids to the Applicant. All vendor questions, responses, and bid submissions must be communicated in writing via the Technical Contact email address listed on the FCC Form 470.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make decisions regarding the services or equipment sought. The Applicant makes all bid evaluations, vendor selections, and procurement decisions.The deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027085-FY2027%20SWB%20Ossining%20Project%20Scope%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006979/123668/23027086-FY2027%20Walk%20Through%20Opportunity%20Ossining%20UFSD.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270006981",
+   "funding_year": "2027",
+   "entity_name": "Greenburgh Central School District",
+   "applicant_type": "School District",
+   "billed_entity_number": "123646",
+   "city": "Hartsdale",
+   "state": "NY",
+   "website": "www.greenburghcsd.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027124-USAC_FCC_FORM_470_APPLICATION_270006981_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
+   ],
+   "certified_at": "2026-12-06T15:29:45",
+   "last_modified_at": "2026-12-06T15:29:45",
+   "allowable_contract_date": "2027-01-03",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS. -----------------------------District #123646 Greenburgh Central-----------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004329, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.-----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.---------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through.---------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.---------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.---------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "36",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS. -----------------------------District #123646 Greenburgh Central-----------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004329, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.-----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.---------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through.---------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.---------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.---------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "72",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS. -----------------------------District #123646 Greenburgh Central-----------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004329, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.-----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.---------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through.---------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.---------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.---------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS. -----------------------------District #123646 Greenburgh Central-----------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004329, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.-----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.---------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through.---------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.---------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.---------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "150",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "** District is NOT seeking the purchase of new UPS, only the installation/labor costs for the existing 6 UPS. -----------------------------District #123646 Greenburgh Central-----------------------------The services requested under this FCC Form 470 are also being sought under FCC Form 470 #270004329, filed by SW BOCES. This posting is intended to allow the district to independently solicit and evaluate competitive proposals for direct procurement of the requested services. The district will pursue only one procurement path for these services, and no duplicative E-Rate funding will be requested.-----------------------------EQUIPMENT SPECIFICATIONS AND VENDOR RESPONSE SHEETPlease refer to the attached equipment specifications and vendor response sheet for the products and services being requested. Bidders should complete the vendor response sheet and include it with their proposals.---------------------WALK-THROUGH OPPORTUNITIESPlease see the attachment regarding details to attend a walk-through.---------------------------PURCHASING CONTRACT REQUIREMENTSBidders shall identify any applicable New York State, cooperative, or other purchasing contract through which the proposed equipment and services may be purchased, including the contract name, contract number, and expiration date.The identified contract must be available for use by the purchasing entity and cover the proposed products or services. The purchasing contract name and number must also appear on the final quotation submitted for purchase order processing.If no applicable purchasing contract is available, the bidder shall clearly indicate this in its proposal. Please note: Southern Westchester BOCES (SWB) requires an applicable purchasing contract to issue a purchase order. Accordingly, identification of a valid, applicable purchasing contract is a mandatory condition of purchase through SWB.---------------------------------E-RATE INVOICING REQUIREMENTSBidders shall indicate whether they can accommodate E-Rate Service Provider Invoice (SPI) billing.---------------------------------BID SUBMISSION REQUIREMENTSAll bids must be submitted in writing to the designated Technical Contact listed on the FCC Form 470.Bid submissions must include the Applicant/School or Library name and FCC Form 470 number in the email subject line.All vendor questions, responses, and bid submissions must be communicated in writing through the Technical Contact email address listed on the FCC Form 470.------------------------------COMPETITIVE BIDDING RESPONSIBILITIESThe designated Technical Contact is responsible for responding to vendor inquiries, collecting bids, and coordinating the distribution of proposals to the Applicant.If a Consultant is listed, the Consultant does not evaluate bids, select vendors, or make final procurement decisions. The Applicant remains responsible for bid evaluations, vendor selections, and compliance with applicable state and local procurement requirements.---------------------------------BID SUBMISSION DEADLINEThe deadline for bid submission is 28 days after the FCC Form 470 certification date, unless a different deadline is specified in an accompanying RFP or the deadline is extended through an amendment made available to all prospective bidders.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027113-FY2027%20SWB%20Greenburgh%20Central%20Specs%20and%20Vendor%20Sheet.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006981/123646/23027114-FY2027%20Walk%20Through%20Opportunities%20GCSD.docx"
      ]
     }
    ]

@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 5920,
+ "count": 5933,
  "forms": [
   {
    "number": "270000001",
@@ -227116,14 +227116,16 @@
    "state": "CO",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018893-USAC_FCC_FORM_470_APPLICATION_270004604_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063005-USAC_FCC_FORM_470_APPLICATION_270004604_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/22931365-2027_rfp_general_info_20261007.docx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018512-bvsd_2027_pricing_form_c1_20261203.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063000-bvsd_2027_rfp_amend_c1_due_date_20261204.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063003-bvsd_2027_rfp_amend_c1_vndr_q_20261211.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018513-bvsd_2027_rfp_spec_info_c1_20261203.pdf"
    ],
    "certified_at": "2026-12-03T18:33:37",
-   "last_modified_at": "2026-12-03T18:33:37",
+   "last_modified_at": "2026-12-12T15:14:18",
    "allowable_contract_date": "2026-12-31",
    "service_requests": [
     {
@@ -227138,6 +227140,8 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/22931365-2027_rfp_general_info_20261007.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018512-bvsd_2027_pricing_form_c1_20261203.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063000-bvsd_2027_rfp_amend_c1_due_date_20261204.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063003-bvsd_2027_rfp_amend_c1_vndr_q_20261211.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018513-bvsd_2027_rfp_spec_info_c1_20261203.pdf"
      ]
     },
@@ -227153,6 +227157,8 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/22931365-2027_rfp_general_info_20261007.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018512-bvsd_2027_pricing_form_c1_20261203.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063000-bvsd_2027_rfp_amend_c1_due_date_20261204.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23063003-bvsd_2027_rfp_amend_c1_vndr_q_20261211.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004604/142405/23018513-bvsd_2027_rfp_spec_info_c1_20261203.pdf"
      ]
     }
@@ -280846,6 +280852,35 @@
    ]
   },
   {
+   "number": "270005582",
+   "funding_year": "2027",
+   "entity_name": "DISCOVERY CHARTER SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "16068126",
+   "city": "ROCHESTER",
+   "state": "NY",
+   "website": "https://www.rochesterdiscovery.com/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005582/16068126/23062955-USAC_FCC_FORM_470_APPLICATION_270005582_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-12T14:10:59",
+   "last_modified_at": "2026-12-12T14:10:59",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270005583",
    "funding_year": "2027",
    "entity_name": "Independence Academy School",
@@ -280943,6 +280978,46 @@
      "unit": "Each",
      "manufacturer": "American Power Conversion or equivalent",
      "description": "Summerville Advantage Academy would like quotes for: (2) UPS Rack Mountable Battery Backup or equivalent (preferably APC Smart-UPS X, Line Interactive, 1500VA, Rack/tower convertible 2U or equivalent; SMX1500RM2UC or equivalent) and all related components(1) UPS Battery Backup Tower or equivalent (preferably APC Smart-UPS C, Line Interactive, 1440VA, Tower, 120V or equivalent; SMC1500C or equivalent) and all related componentsThe school does not need quotes for installation or configuration. If applicable, please provide the SKUs or manufacturer part numbers for the products/services listed in your quote. As per E-Rate rules, all equivalent solutions will be accepted and evaluated.  Vendors - Please include your SPIN and the 470 number with your proposal. Please be advised that the numbers above are approximate. Please list all assumptions used in creating your proposals. The preferred mode of contact is email. The applicant takes no responsibility for phone inquiries. Please email all bid responses to this 470 Application to both the applicant contact person listed under Contact Information on the 470 Application and the consultant ([redacted]). All proposals must comply with FCC LCP rules as well as state and local laws. By submitting a bid on the requested services herein, the vendor certifies that its proposed prices are consistent with the FCCs Lowest Corresponding Price (LCP) requirements and that its equipment and services are compliant with the FCCs Security Rules Order (FCC 19-121) prohibiting the sale, provision, maintenance, modification, or other support of equipment or services provided or manufactured by Huawei, ZTE Corporation, or any other covered company deemed a national security threat.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270005586",
+   "funding_year": "2027",
+   "entity_name": "NORMAN HOWARD SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "15962",
+   "city": "ROCHESTER",
+   "state": "NY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005586/15962/23062949-USAC_FCC_FORM_470_APPLICATION_270005586_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-12T14:10:44",
+   "last_modified_at": "2026-12-12T14:10:44",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Norman Howard School would like quotes for:37+ Wireless Access Points; (preferably Cisco Meraki MR57-HW or equivalent) and all related components, including any software or licenses (preferably Cisco Meraki LIC-ENT-5YR or equivalent). These wireless access points are all replacements. No new cabling is needed.The school is not looking for quotes for configuration or installation. If applicable, please indicate if your organization is an authorized reseller of the equipment you are proposing.If applicable, please indicate if the equipment you are proposing is used equipment. If applicable, please indicate if the equipment you are proposing is gray market equipment or equivalent.If applicable, please provide the SKUs or manufacturer part numbers for the products/services listed in your quote. As per E-Rate rules, all equivalent solutions will be accepted and evaluated.  Vendors - Please include your SPIN and the 470 number with your proposal. Please be advised that the numbers above are approximate. Please list all assumptions used in creating your proposals. The preferred mode of contact is email. The applicant takes no responsibility for phone inquiries. Please email all bid responses to this 470 Application to both the applicant contact person listed under Contact Information on the 470 Application and the consultant ([redacted]). All proposals must comply with FCC LCP rules as well as state and local laws. By submitting a bid on the requested services herein, the vendor certifies that its proposed prices are consistent with the FCCs Lowest Corresponding Price (LCP) requirements and that its equipment and services are compliant with the FCCs Security Rules Order (FCC 19-121) prohibiting the sale, provision, maintenance, modification, or other support of equipment or services provided or manufactured by Huawei, ZTE Corporation, or any other covered company deemed a national security threat.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "37",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "Norman Howard School would like quotes for:37+ Wireless Access Points; (preferably Cisco Meraki MR57-HW or equivalent) and all related components, including any software or licenses (preferably Cisco Meraki LIC-ENT-5YR or equivalent). These wireless access points are all replacements. No new cabling is needed.The school is not looking for quotes for configuration or installation. If applicable, please indicate if your organization is an authorized reseller of the equipment you are proposing.If applicable, please indicate if the equipment you are proposing is used equipment. If applicable, please indicate if the equipment you are proposing is gray market equipment or equivalent.If applicable, please provide the SKUs or manufacturer part numbers for the products/services listed in your quote. As per E-Rate rules, all equivalent solutions will be accepted and evaluated.  Vendors - Please include your SPIN and the 470 number with your proposal. Please be advised that the numbers above are approximate. Please list all assumptions used in creating your proposals. The preferred mode of contact is email. The applicant takes no responsibility for phone inquiries. Please email all bid responses to this 470 Application to both the applicant contact person listed under Contact Information on the 470 Application and the consultant ([redacted]). All proposals must comply with FCC LCP rules as well as state and local laws. By submitting a bid on the requested services herein, the vendor certifies that its proposed prices are consistent with the FCCs Lowest Corresponding Price (LCP) requirements and that its equipment and services are compliant with the FCCs Security Rules Order (FCC 19-121) prohibiting the sale, provision, maintenance, modification, or other support of equipment or services provided or manufactured by Huawei, ZTE Corporation, or any other covered company deemed a national security threat.",
      "rfp_document_urls": []
     }
    ]
@@ -301386,15 +301461,16 @@
    "state": "CA",
    "website": "oxnard.gov/library",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056778-USAC_FCC_FORM_470_APPLICATION_270005941_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062674-USAC_FCC_FORM_470_APPLICATION_270005941_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
    ],
    "certified_at": "2026-12-01T20:29:41",
-   "last_modified_at": "2026-12-10T20:32:41",
+   "last_modified_at": "2026-12-11T22:10:12",
    "allowable_contract_date": "2026-12-29",
    "service_requests": [
     {
@@ -301409,6 +301485,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301425,6 +301502,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301441,6 +301519,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301457,6 +301536,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301473,6 +301553,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301489,6 +301570,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301505,6 +301587,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301521,6 +301604,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301537,6 +301621,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301553,6 +301638,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301569,6 +301655,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301585,6 +301672,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301601,6 +301689,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301617,6 +301706,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -301633,6 +301723,7 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22997552-27_58%20E_Rate%20Category%202%20Network%20Infrastructure%20Equipment%20and%20Licensing_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/22990942-Oxnard%20PL_Vendor%20Questions%20and%20Answers.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23062670-QUESTIONS%20FOR%20E_RATE%2027_58%20Oxnard%20Public%20Library_%20Update%2012.11.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23056765-QUESTIONS%20FOR%20E_RATE%2027_58_Oxnard%20Public%20Library_12.10.2026.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005941/17005446/23042579-Quick%20Start%20Guide%20for%20Vendor%20Registration_PlanetBids.pdf"
      ]
@@ -382852,6 +382943,117 @@
    ]
   },
   {
+   "number": "270007674",
+   "funding_year": "2027",
+   "entity_name": "MISSION CONS INDEP SCHOOL DIST",
+   "applicant_type": "School District",
+   "billed_entity_number": "141663",
+   "city": "MISSION",
+   "state": "TX",
+   "website": null,
+   "has_consultant": false,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062819-USAC_FCC_FORM_470_APPLICATION_270007674_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+   ],
+   "certified_at": "2026-12-12T09:07:46",
+   "last_modified_at": "2026-12-12T09:07:46",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "56",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Routers and Necessary Software and Licenses",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "245",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Controllers and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "1808",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Cabling (56 network drops, not linear feet), Network Equipment, Wireless, and UPS  Please see the attached RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007674/141663/23062811-RFP_345_27_0_E_Rate_Round_30_Internet_Access_and_Internal_Connections.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270007675",
    "funding_year": "2027",
    "entity_name": "ACADEMY OF THE HOLY FAMILY SCH",
@@ -389125,8 +389327,9 @@
    "state": "TX",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23061630-USAC_FCC_FORM_470_APPLICATION_270007829_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23062822-USAC_FCC_FORM_470_APPLICATION_270007829_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23062820-Abilene%20ISD_Bid%20Invitation_Addendum_1.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059252-Bid%20Invitation%20_2026_12_10T140117.752.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059256-Conflict%20of%20Interest%20Disclosure%20Statement_002.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059261-Conflict%20of%20Interest%20Form%20CIQ.pdf",
@@ -389142,8 +389345,8 @@
     "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059266-Terms%20and%20Conditions%20for%20Standard%20RFPs%209_1_2025A.pdf"
    ],
    "certified_at": "2026-12-11T17:04:32",
-   "last_modified_at": "2026-12-11T17:04:32",
-   "allowable_contract_date": "2027-01-08",
+   "last_modified_at": "2026-12-12T09:16:58",
+   "allowable_contract_date": "2027-01-09",
    "service_requests": [
     {
      "id": "1",
@@ -389155,6 +389358,7 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23062820-Abilene%20ISD_Bid%20Invitation_Addendum_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059252-Bid%20Invitation%20_2026_12_10T140117.752.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059256-Conflict%20of%20Interest%20Disclosure%20Statement_002.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007829/142041/23059261-Conflict%20of%20Interest%20Form%20CIQ.pdf",
@@ -398981,6 +399185,854 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270008135/144924/23062515-WESD%20CON_FY2027_C1_IA_RFP.docx"
      ]
+    }
+   ]
+  },
+  {
+   "number": "270008136",
+   "funding_year": "2027",
+   "entity_name": "TACOMA SCHOOL DISTRICT 10",
+   "applicant_type": "School District",
+   "billed_entity_number": "145279",
+   "city": "TACOMA",
+   "state": "WA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062639-USAC_FCC_FORM_470_APPLICATION_270008136_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-11T21:31:51",
+   "last_modified_at": "2026-12-11T21:31:51",
+   "allowable_contract_date": "2027-01-08",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "430",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "430",
+     "unit": "Each",
+     "manufacturer": "Aruba",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "125",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "125",
+     "unit": "Each",
+     "manufacturer": "Aruba",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "20000",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Cabling",
+     "quantity": "20000",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "300",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "300",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "This request is for switches and routers, wireless access points and installation, cabling, gbics, firewall and license.  Review RFP for full details. The district will have a site walk at Silas HS for the cabling portion of this solicitation, on Dec 18th, 2026, at 3pm.  This is optional, but highly recommended for all proposers to attend.   Address: Silas High School, 1202 N. Orchard, Tacoma Wa 98406Must check in at the front office. District Networking Technician will meet you on site.  All proposals, are to be submitted via Bonfire. https://tacoma.bonfirehub.com/portal/?tab=openOpportunitiesSealed Bids are due no later than January 22nd 2027 2:00pm Purchasing DepartmentLori Adams, NIGP-CPP3321 S Union Ave, Tacoma WA [redacted] | [redacted]",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008136/145279/23062513-Tacoma%20SD%20Erate%202027%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008137",
+   "funding_year": "2027",
+   "entity_name": "APACHE JUNCTION UNIFIED DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "142918",
+   "city": "APACHE JUNCTION",
+   "state": "AZ",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062669-USAC_FCC_FORM_470_APPLICATION_270008137_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+   ],
+   "certified_at": "2026-12-11T21:58:16",
+   "last_modified_at": "2026-12-11T21:58:16",
+   "allowable_contract_date": "2027-01-08",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "9",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "415",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "44800",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "325",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "325",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Controllers and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Antennas, Connectors, Related(2) Cisco SFP-10/25G-LR-S, or equivalent transceiver(4) Cisco SFP-10G-LR, or equivalent transceiver(3) Cisco SFP-10G-LRM, or equivalent transceiver_______Antennas, Connectors, Related\t(30) 6ft OM4 LC to LC patch cable(60) 24-port Category 6 patch panels(325) 3-foot Category 6 patch cables_______Cabling\tA new cable drop will be required for approximately half of the new wireless access points requested on this Form 470.  Pricing should be based on (160) cable drops with an average run length of 280 feet.  Cabling may be awarded separately from the Wireless LAN Equipment at the discretion of the District.  Pricing for cabling should be independent of the equipment pricing.______Switches\t(2) C9500-24Y4C or equivalent 24 port fiber switch(5) C9300X-12Y or equivalent 12-port fiber switchInclude (5) C9300X-NM-8Y or equivalent 8-port 25G moduleInclude 3-year enterprise license_______WAP\t(325) Meraki MR57 or equivalent tri-band Wi-Fi 6E indoor wireless access points. Include 3-year enterprise license_____Wireless Controller\tWireless controller and/or licenses for access points requested on this Form 470. Include 3-year enterprise licenseSee posted scope of work for details._______THIS PROCUREMENT IS NOT A FORMAL SEALED BID/RFP PROCESS. There are no state or local restrictions or regulations on how service providers can contact the District's technology or business manager. Arizona State Procurement Code requires a formal sealed bidding process; or purchasing from an IGA, State Master Contract, other approved cooperative purchasing contract, or compliant consortium procured contract for any procurement in excess of $100,000.00. Any quote/proposal whose total value exceeds $100,000.00 and is not linked to a current State Master Contract, other approved cooperative purchasing contract, or a compliant consortium procured contract will be disqualified by Arizona State Procurement Code. Any quotes must  comply with the underlying state master/cooperative purchasing agreement in pricing and terms. Any quote/proposal submitted that does not specifically address the services requested, is generic in nature or otherwise does not meet the requirements contained in this Form 470 and associated specifications may be considered non-responsive and may be disqualified. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. All original contracts offered that are less than a 60 month term should include specifications that allow for annual one year extensions and/or month to month extensions at the discretion of the applicant; not to exceed a total of 60 months. Please quote all eligible and ineligible products/services separately. Any pricing proposed must comply with the FCC Lowest Corresponding Price Rule as required by the Universal Service First Report and Order, and restated in the FCC E-Rate Modernization Report and Order, adopted July 11, 2014. The FCC Lowest Corresponding Price rule prohibits an E-rate services offeror from offering or charging E-rate applicants a price higher than the lowest price that the offeror charges to non-residential customers who are similarly situated to a particular school, library, rural health care provider or consortium that purchase directly from the offeror.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008137/142918/23062631-ApJUSD_2027_RFQ_WLAN_Equipment_Cabling.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008138",
+   "funding_year": "2027",
+   "entity_name": "SALOME SCHOOL DISTRICT 30",
+   "applicant_type": "School District",
+   "billed_entity_number": "143006",
+   "city": "SALOME",
+   "state": "AZ",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008138/143006/23062659-USAC_FCC_FORM_470_APPLICATION_270008138_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-11T21:55:20",
+   "last_modified_at": "2026-12-11T21:55:20",
+   "allowable_contract_date": "2027-01-08",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008141",
+   "funding_year": "2027",
+   "entity_name": "NexTech High School of Grand Rapids",
+   "applicant_type": "School",
+   "billed_entity_number": "16071643",
+   "city": "GRAND RAPIDS",
+   "state": "MI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008141/16071643/23062696-USAC_FCC_FORM_470_APPLICATION_270008141_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-11T23:00:58",
+   "last_modified_at": "2026-12-11T23:00:58",
+   "allowable_contract_date": "2027-01-08",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "New equipment to include installation charges and configuration.Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 1 Vertiv\tPSI5-1500RM1201UN or equivalentWireless Access Points and Necessary Software and Licenses: 11 Ubiquiti U7-Pro-XG or equivalent",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "11",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "New equipment to include installation charges and configuration.Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 1 Vertiv\tPSI5-1500RM1201UN or equivalentWireless Access Points and Necessary Software and Licenses: 11 Ubiquiti U7-Pro-XG or equivalent",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008142",
+   "funding_year": "2027",
+   "entity_name": "RICHFIELD PUBLIC SCHOOL ACADEMY DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "14157901",
+   "city": "FLINT",
+   "state": "MI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008142/14157901/23062712-USAC_FCC_FORM_470_APPLICATION_270008142_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-11T23:51:54",
+   "last_modified_at": "2026-12-11T23:51:54",
+   "allowable_contract_date": "2027-01-08",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "1",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": "American Power Conversion or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "New equipment to include installation charges and configuration.Antennas, Connectors, and Related Components: 1 Ubiquiti UniFi Building Bridge UBB 2-pack (or equivalent)Cabling:\t1 Cat6 (any manufacturer), Cat6 cabling, connectors, and installation (or equivalent)\t\tFirewall Service, Components, and Necessary Software and Licenses: 2\tUbiquiti UniFi UDM Pro Max (or equivalent)Switches and Necessary Software and Licenses: 1 Ubiquiti UniFi UniFi PoE switch, USW Ultra (or equivalent)Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses: 3 APC Smart-UPS 1500VA rack-mount SMT1500RM2U (or equivalent)Wireless Access Points and Necessary Software and Licenses: 2 Ubiquiti UniFi 1 U7 Long-Range + 1 U7 Pro (or equivalent)Ongoing maintenance of the existing equipment is listed below. This list may change due to breaks or changing needs of the school:Access Points 40\tUnifi U6 and U7Firewall\t3 Unifi UDM Pro & UDM Pro MaxSwitches 10 Unifi USW Pro Max 24 & 48 port PoERouter 3 Unifi UDM Pro & UDM Pro MaxRacks/Cabinets 7\tHP/Compaq\tIP Adapters 6 Algo 8305UPS/Battery Backup 5\tUbiquiti\tUSP-RPS 950WUPS/Battery Backup 30 Ubiquiti USP-RPS 950W Unifi-Cable UPS Power cable",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008148",
+   "funding_year": "2027",
+   "entity_name": "TENKILLER SCHOOL DISTRICT 66",
+   "applicant_type": "School District",
+   "billed_entity_number": "140220",
+   "city": "WELLING",
+   "state": "OK",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008148/140220/23062847-USAC_FCC_FORM_470_APPLICATION_270008148_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008148/140220/23062839-RFPTenkillerYear30.pdf"
+   ],
+   "certified_at": "2026-12-12T10:39:04",
+   "last_modified_at": "2026-12-12T10:39:04",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "SEE ATTACHED RFP FOR DETAILS.  1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008148/140220/23062839-RFPTenkillerYear30.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "SEE ATTACHED RFP FOR DETAILS.  1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008148/140220/23062839-RFPTenkillerYear30.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "4",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE ATTACHED RFP FOR DETAILS.  1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008148/140220/23062839-RFPTenkillerYear30.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008150",
+   "funding_year": "2027",
+   "entity_name": "CENTRAL BERKSHIRE REG SCH DIST",
+   "applicant_type": "School District",
+   "billed_entity_number": "120101",
+   "city": "DALTON",
+   "state": "MA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008150/120101/23062859-USAC_FCC_FORM_470_APPLICATION_270008150_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-12T11:15:53",
+   "last_modified_at": "2026-12-12T11:15:53",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "228",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "ALL QUESTIONS/BIDS SHOULD BE SENT TO [redacted] AND [redacted] !Seeking 228 NEW access points, Extreme AP3020, AP4020, AP4060 or equivalent, no installation, 1-year licenses or similar.Seeking 1-year licensing renewals for 44 EXISTING switches (for Extreme x440-G2 & Extreme 5320 or equivalent), XIQ license/support or equivalent.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration at thediscretion of the applicant.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "228",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks",
+     "description": "ALL QUESTIONS/BIDS SHOULD BE SENT TO [redacted] AND [redacted] !Seeking 228 NEW access points, Extreme AP3020, AP4020, AP4060 or equivalent, no installation, 1-year licenses or similar.Seeking 1-year licensing renewals for 44 EXISTING switches (for Extreme x440-G2 & Extreme 5320 or equivalent), XIQ license/support or equivalent.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration at thediscretion of the applicant.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "44",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "ALL QUESTIONS/BIDS SHOULD BE SENT TO [redacted] AND [redacted] !Seeking 228 NEW access points, Extreme AP3020, AP4020, AP4060 or equivalent, no installation, 1-year licenses or similar.Seeking 1-year licensing renewals for 44 EXISTING switches (for Extreme x440-G2 & Extreme 5320 or equivalent), XIQ license/support or equivalent.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration at thediscretion of the applicant.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "44",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks",
+     "description": "ALL QUESTIONS/BIDS SHOULD BE SENT TO [redacted] AND [redacted] !Seeking 228 NEW access points, Extreme AP3020, AP4020, AP4060 or equivalent, no installation, 1-year licenses or similar.Seeking 1-year licensing renewals for 44 EXISTING switches (for Extreme x440-G2 & Extreme 5320 or equivalent), XIQ license/support or equivalent.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration at thediscretion of the applicant.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008152",
+   "funding_year": "2027",
+   "entity_name": "Harlem School District 12 a.k.a. Harlem Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "135003",
+   "city": "HARLEM",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062900-USAC_FCC_FORM_470_APPLICATION_270008152_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-12T12:40:52",
+   "last_modified_at": "2026-12-12T12:40:52",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "2000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Dark Fiber",
+     "quantity": "12",
+     "unit": "Fiber Strands",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Lit Fiber",
+     "quantity": "12",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Self-Provisioned Network (Applicant Owned and Operated Network)",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Services Provided Over Third-Party Networks",
+     "quantity": "12",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062889-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "2000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "11",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Maintenance and Operations",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008152/135003/23062890-2027%20Form%20470%20RFP%20_%20WAN%20_%20Harlem%20School%20District%2012%20a.k.a.%20Harlem%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008154",
+   "funding_year": "2027",
+   "entity_name": "MOSELEY SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "140133",
+   "city": "COLCORD",
+   "state": "OK",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062992-USAC_FCC_FORM_470_APPLICATION_270008154_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062960-RFPMoseleyYear30.pdf"
+   ],
+   "certified_at": "2026-12-12T14:47:04",
+   "last_modified_at": "2026-12-12T14:47:04",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "PLEASE SEE THE ATTACHED RFP FOR DETAILS. 1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062960-RFPMoseleyYear30.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "PLEASE SEE THE ATTACHED RFP FOR DETAILS. 1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062960-RFPMoseleyYear30.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR DETAILS. 1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062960-RFPMoseleyYear30.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR DETAILS. 1.\tCost allocate any ineligible charges and/or functionalities.2.\tPlease separate the price of the tangible Internal Connections from the cost of installation. 3.\tAll bids must be sent to [redacted] on or before 11:59 PM on January 12, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008154/140133/23062960-RFPMoseleyYear30.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008156",
+   "funding_year": "2027",
+   "entity_name": "NORDONIA HILLS CITY SCHOOLS",
+   "applicant_type": "School District",
+   "billed_entity_number": "129444",
+   "city": "NORTHFIELD",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008156/129444/23063021-USAC_FCC_FORM_470_APPLICATION_270008156_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-12T15:53:59",
+   "last_modified_at": "2026-12-12T15:53:59",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "45",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "SEEKING ARUBA CENTRAL LICENSING OR EQUIVALENT FOR 330 FOUNDATION APS, 42 FOUNDATION-SWITCH-CLASS 3, 3 FOUNDATION-SWITCH-CLASS 4",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "330",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "SEEKING ARUBA CENTRAL LICENSING OR EQUIVALENT FOR 330 FOUNDATION APS, 42 FOUNDATION-SWITCH-CLASS 3, 3 FOUNDATION-SWITCH-CLASS 4",
+     "rfp_document_urls": []
     }
    ]
   }

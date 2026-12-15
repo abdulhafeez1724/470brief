@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 5933,
+ "count": 5961,
  "forms": [
   {
    "number": "270000001",
@@ -81755,6 +81755,117 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270001722",
+   "funding_year": "2027",
+   "entity_name": "Tres Pinos Union Elementary School District",
+   "applicant_type": "School District",
+   "billed_entity_number": "144315",
+   "city": "TRES PINOS",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23063724-USAC_FCC_FORM_470_APPLICATION_270001722_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+   ],
+   "certified_at": "2026-12-13T13:42:56",
+   "last_modified_at": "2026-12-13T13:42:56",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "9",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "9",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "20",
+     "unit": "Feet",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Cabling",
+     "quantity": "20",
+     "unit": "Feet",
+     "manufacturer": "Cisco Systems",
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Send bids to [redacted] AND [redacted] by January 22, 2027, 10:00 AM PST. Please reference Tres Pinos C2 - Form #270001722 in the subject line. The applicant is seeking Switches and Necessary Software and Licenses, Cabling, Antennas, Connectors, and Related Components, and Basic Maintenance of Internal Connections and/or Managed Internal Broadband Services for above serving for 1 site(s). Multiple function and service types have been added as well as quantities increased as a precaution in the event that any services may be reclassified by USAC as needed during the application review process. The applicant has standardized on Cisco platforms; however, equivalent products are acceptable. If proposing an equivalent product, please submit data verifying equivalency with proposal. Vendor Selection Criteria: The applicant will abide by USAC/E-rate rules relative to selection criteria. Specifically, the applicant will use the price is the highest weight in their evaluations to follow the requirements of the FCC (price being primary factor FCC 54.503) Selection Criteria will be (but not limited to): 1. Cost of eligible goods and services (the highest weights) 2. Cost of ineligible goods and services 3. Vendor quote clear and accurate relative to the RFP and meets technical specifications and design or bid requirements. 4. E-Rate experience, Applicant experience, references and personnel qualifications 5. Financial stability. Vendor Information requests must reference this Form 470 number and should be emailed to the Technical Contact listed on this form no later than 10 AM PST January 4, 2027. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.  Any questions and responses will be posted as an addendum on the 470 posting. All potential bidders are encouraged to follow this record to see news related to it in their news feed. Service Providers submitting proposals in response to this FCC Form 470 must be in compliance with the rules and orders governed by the FCC. Failure to be in compliance and remain in compliance may result in the denial of discount funding. NOTE that the service types \"Basic Maintenance of Internal Connections\" (BMIC) and \"Managed Internal Broadband Services\" (MIBS) are only as applicable with the Internal Connections solution proposed meeting the RFP requirements. The District is not soliciting separate bids for BMIC or MIBS.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001722/144315/23062959-Tres%20Pinos%20FY27%20C2%20270001722.pdf"
+     ]
     }
    ]
   },
@@ -281595,7 +281706,7 @@
     "https://publicdata.usac.org/EPC/Prd/Form470/270005603/133037/22966507-Southwestern%20Make%20and%20Model.pdf"
    ],
    "certified_at": "2026-11-21T15:19:16",
-   "last_modified_at": "2026-11-21T15:19:16",
+   "last_modified_at": "2026-12-13T12:41:04",
    "allowable_contract_date": "2026-12-19",
    "service_requests": [
     {
@@ -358717,6 +358828,78 @@
    ]
   },
   {
+   "number": "270007077",
+   "funding_year": "2027",
+   "entity_name": "SANDWICH SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "120653",
+   "city": "SANDWICH",
+   "state": "MA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23064102-USAC_FCC_FORM_470_APPLICATION_270007077_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23030121-Sandwich%20C2%20Request.docx"
+   ],
+   "certified_at": "2026-12-13T19:16:53",
+   "last_modified_at": "2026-12-13T19:16:53",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "SonicWALL or equivalent",
+     "description": "Vendors must send pricing to [redacted] and technical contact.Seeking approximately:-(3) 03-SSC-4682 with 3-year licenses or similar/equivalent-(1) 03-SSC-7029 or 03-SSC-7054 with 3-year licenses or similar/equivalent-cabling, antennas, connectors, etc. as needed for project. Project request may include additional firewalls and/or other related equipment as needed.Request includes installation, configuration, along with any necessary software, licenses, warranties, and fees. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23030121-Sandwich%20C2%20Request.docx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "SonicWALL",
+     "description": "Vendors must send pricing to [redacted] and technical contact.Seeking approximately:-(3) 03-SSC-4682 with 3-year licenses or similar/equivalent-(1) 03-SSC-7029 or 03-SSC-7054 with 3-year licenses or similar/equivalent-cabling, antennas, connectors, etc. as needed for project. Project request may include additional firewalls and/or other related equipment as needed.Request includes installation, configuration, along with any necessary software, licenses, warranties, and fees. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23030121-Sandwich%20C2%20Request.docx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "9999",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Vendors must send pricing to [redacted] and technical contact.Seeking approximately:-(3) 03-SSC-4682 with 3-year licenses or similar/equivalent-(1) 03-SSC-7029 or 03-SSC-7054 with 3-year licenses or similar/equivalent-cabling, antennas, connectors, etc. as needed for project. Project request may include additional firewalls and/or other related equipment as needed.Request includes installation, configuration, along with any necessary software, licenses, warranties, and fees. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23030121-Sandwich%20C2%20Request.docx"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "100",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Vendors must send pricing to [redacted] and technical contact.Seeking approximately:-(3) 03-SSC-4682 with 3-year licenses or similar/equivalent-(1) 03-SSC-7029 or 03-SSC-7054 with 3-year licenses or similar/equivalent-cabling, antennas, connectors, etc. as needed for project. Project request may include additional firewalls and/or other related equipment as needed.Request includes installation, configuration, along with any necessary software, licenses, warranties, and fees. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007077/120653/23030121-Sandwich%20C2%20Request.docx"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270007079",
    "funding_year": "2027",
    "entity_name": "CATOOSA INDEP SCHOOL DIST 2",
@@ -373370,6 +373553,112 @@
    ]
   },
   {
+   "number": "270007427",
+   "funding_year": "2027",
+   "entity_name": "ST LOUIS CO IND SCH DIST 2142",
+   "applicant_type": "School District",
+   "billed_entity_number": "133693",
+   "city": "VIRGINIA",
+   "state": "MN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007427/133693/23063595-USAC_FCC_FORM_470_APPLICATION_270007427_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T10:31:23",
+   "last_modified_at": "2026-12-13T10:31:23",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "35",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "NOTICE TO BIDDERSSLC 2142 is seeking competitive bids for the following Category 2 equipment. Please Note: All questions for [redacted] and [redacted] will only be answered by email.SCOPE OF REQUESTThe District is seeking bids for network infrastructure hardware that is new, refurbished, matching, replacement, or equivalent. All bids must meet or exceed the technical specifications of the models listed below.EQUIPMENT LISTFIREWALLQty 1 - Firewall - Fortinet 120G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 120G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsQty 1 - Firewall - Fortinet 200G - Firewall with five (5) years licensing with installation (New, refurbished, matching, replacement, or equivalent).Qty 1 - Firewall - Fortinet 200G - Five (5) year Basic Maintenance and Support - Basic Maintenance of Internal ConnectionsBMICHPE ARUBA SWITCHING AND COMPONENTSQty 2 - Data Switch - JL071A HPE ARUBA 3810M (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI SWITCHING AND COMPONENTSQty 4 - Data Switch and licenses - Cisco Meraki  MS150-48FP-4X (New, refurbished, matching, replacement, or equivalent)Qty 4 - License - Cisco-Meraki - LIC-MS-100-L-E or corresponding  5 year license for the MS150-48FP-4X switch (New, refurbished, matching, replacement, or equivalent)CISCO MERAKI WIRELESS ACCESS POINTSQty 35 - Access Points: Cisco CW9162I-MR or equivalent with 5-year licenses (New, refurbished, matching, replacement, or equivalent)BID GUIDELINESCondition of Equipment: Bidders may provide quotes for new, refurbished, matching, replacement (New, refurbished, matching, replacement, or equivalent) equipment. If refurbished equipment is proposed, it must be certified for manufacturer support.EQUAVLENCYProposers of \"equivalent\" products must provide sufficient technical documentation to prove the equipment offers the same or better functionality and compatibility as the requested models.COMPATIILITYAll items must be fully compatible with existing District network infrastructure.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270007428",
    "funding_year": "2027",
    "entity_name": "TEMPLE CITY UNIF SCHOOL DIST",
@@ -384458,6 +384747,68 @@
    ]
   },
   {
+   "number": "270007716",
+   "funding_year": "2027",
+   "entity_name": "SOUTHWICK-TOLLAND-GRANVILLE REGIONAL SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "16067084",
+   "city": "SOUTHWICK",
+   "state": "MA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007716/16067084/23064118-USAC_FCC_FORM_470_APPLICATION_270007716_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T19:32:46",
+   "last_modified_at": "2026-12-13T19:32:46",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "Vendors must send pricing to [redacted] and technical contactSeeking approximately:-(4) Fortinet AP231-G or similar/equivalent-(2) Fortinet AP431-G or similar/equivalentSeeking Tellab service or similar/equivalent, including service for approximately:(2) 81.11C-OIU8-R6 or similar/equivalent(16) 81.11T-XFPXGSPON or similar/equivalent(4) C.11T-XO192SR1851M or similar/equivalent(1) 81.11P-PWRSHV19-R5 or similar/equivalent(1) 0470-0132 or similar/equivalent(2) 0470-0093 or similar/equivalent(20) 81.11G-ONT140C-R6 or similar/equivalent(200) 81.11G-ONT205 or similar/equivalent-(197) Fortinet APs or similar/equivalentAll quantities are approximate.  Request includes, but is not limited to, the items listed and may include other eligible equipment.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "244",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "Vendors must send pricing to [redacted] and technical contactSeeking approximately:-(4) Fortinet AP231-G or similar/equivalent-(2) Fortinet AP431-G or similar/equivalentSeeking Tellab service or similar/equivalent, including service for approximately:(2) 81.11C-OIU8-R6 or similar/equivalent(16) 81.11T-XFPXGSPON or similar/equivalent(4) C.11T-XO192SR1851M or similar/equivalent(1) 81.11P-PWRSHV19-R5 or similar/equivalent(1) 0470-0132 or similar/equivalent(2) 0470-0093 or similar/equivalent(20) 81.11G-ONT140C-R6 or similar/equivalent(200) 81.11G-ONT205 or similar/equivalent-(197) Fortinet APs or similar/equivalentAll quantities are approximate.  Request includes, but is not limited to, the items listed and may include other eligible equipment.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Controllers",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "Vendors must send pricing to [redacted] and technical contactSeeking approximately:-(4) Fortinet AP231-G or similar/equivalent-(2) Fortinet AP431-G or similar/equivalentSeeking Tellab service or similar/equivalent, including service for approximately:(2) 81.11C-OIU8-R6 or similar/equivalent(16) 81.11T-XFPXGSPON or similar/equivalent(4) C.11T-XO192SR1851M or similar/equivalent(1) 81.11P-PWRSHV19-R5 or similar/equivalent(1) 0470-0132 or similar/equivalent(2) 0470-0093 or similar/equivalent(20) 81.11G-ONT140C-R6 or similar/equivalent(200) 81.11G-ONT205 or similar/equivalent-(197) Fortinet APs or similar/equivalentAll quantities are approximate.  Request includes, but is not limited to, the items listed and may include other eligible equipment.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "197",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "Vendors must send pricing to [redacted] and technical contactSeeking approximately:-(4) Fortinet AP231-G or similar/equivalent-(2) Fortinet AP431-G or similar/equivalentSeeking Tellab service or similar/equivalent, including service for approximately:(2) 81.11C-OIU8-R6 or similar/equivalent(16) 81.11T-XFPXGSPON or similar/equivalent(4) C.11T-XO192SR1851M or similar/equivalent(1) 81.11P-PWRSHV19-R5 or similar/equivalent(1) 0470-0132 or similar/equivalent(2) 0470-0093 or similar/equivalent(20) 81.11G-ONT140C-R6 or similar/equivalent(200) 81.11G-ONT205 or similar/equivalent-(197) Fortinet APs or similar/equivalentAll quantities are approximate.  Request includes, but is not limited to, the items listed and may include other eligible equipment.SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration. Only bids received for items listed on Form 470 will be considered in the bid evaluation. All other irrelevant quotes will be disqualified.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270007719",
    "funding_year": "2027",
    "entity_name": "NORTHEAST UNIF SCH DIST 246",
@@ -390054,6 +390405,78 @@
    ]
   },
   {
+   "number": "270007840",
+   "funding_year": "2027",
+   "entity_name": "ZURICH ELEMENTARY SCHOOL a.k.a. ZURICH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "67744",
+   "city": "ZURICH",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23064081-USAC_FCC_FORM_470_APPLICATION_270007840_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23055846-ZURICH_Cat%201_RFP%20Internet_2027.pdf"
+   ],
+   "certified_at": "2026-12-13T18:46:35",
+   "last_modified_at": "2026-12-13T18:46:35",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23055846-ZURICH_Cat%201_RFP%20Internet_2027.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23055846-ZURICH_Cat%201_RFP%20Internet_2027.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23055846-ZURICH_Cat%201_RFP%20Internet_2027.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007840/67744/23055846-ZURICH_Cat%201_RFP%20Internet_2027.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270007841",
    "funding_year": "2027",
    "entity_name": "MINOOKA HIGH SCHOOL DIST 111",
@@ -391948,6 +392371,35 @@
    ]
   },
   {
+   "number": "270007885",
+   "funding_year": "2027",
+   "entity_name": "PORT TOWNSEND SCHOOL DIST 50",
+   "applicant_type": "School District",
+   "billed_entity_number": "145265",
+   "city": "PORT TOWNSEND",
+   "state": "WA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007885/145265/23064148-USAC_FCC_FORM_470_APPLICATION_270007885_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T20:05:11",
+   "last_modified_at": "2026-12-13T20:05:11",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270007886",
    "funding_year": "2027",
    "entity_name": "CREIGHTON ELEM SCH DISTRICT 14",
@@ -392081,6 +392533,180 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007886/142904/23056949-CrESD_2027_RFQ_Network%20Infrastructure%20Equipment_Biltmore%20Prep.pdf"
      ]
+    }
+   ]
+  },
+  {
+   "number": "270007922",
+   "funding_year": "2027",
+   "entity_name": "Sandia Preparatory School",
+   "applicant_type": "School",
+   "billed_entity_number": "99098",
+   "city": "ALBUQUERQUE",
+   "state": "NM",
+   "website": "www.sandiaprep.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007922/99098/23063833-USAC_FCC_FORM_470_APPLICATION_270007922_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T15:04:41",
+   "last_modified_at": "2026-12-13T15:04:41",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007923",
+   "funding_year": "2027",
+   "entity_name": "Oaks Christian School",
+   "applicant_type": "School",
+   "billed_entity_number": "16060676",
+   "city": "WESTLAKE VILLAGE",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007923/16060676/23063818-USAC_FCC_FORM_470_APPLICATION_270007923_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T14:59:17",
+   "last_modified_at": "2026-12-13T14:59:17",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007924",
+   "funding_year": "2027",
+   "entity_name": "Cathedral Catholic High School",
+   "applicant_type": "School",
+   "billed_entity_number": "17002594",
+   "city": "SAN DIEGO",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007924/17002594/23063787-USAC_FCC_FORM_470_APPLICATION_270007924_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T14:47:31",
+   "last_modified_at": "2026-12-13T14:47:31",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007925",
+   "funding_year": "2027",
+   "entity_name": "Christian Academy of Lawrenceburg",
+   "applicant_type": "School",
+   "billed_entity_number": "16082073",
+   "city": "LAWRENCEBURG",
+   "state": "KY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007925/16082073/23063755-USAC_FCC_FORM_470_APPLICATION_270007925_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T14:14:17",
+   "last_modified_at": "2026-12-13T14:14:17",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007926",
+   "funding_year": "2027",
+   "entity_name": "Calvary Christian Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17024180",
+   "city": "Port St Lucie",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007926/17024180/23063778-USAC_FCC_FORM_470_APPLICATION_270007926_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T14:42:16",
+   "last_modified_at": "2026-12-13T14:42:16",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007927",
+   "funding_year": "2027",
+   "entity_name": "Pacific Bay Christian School",
+   "applicant_type": "School District",
+   "billed_entity_number": "107997",
+   "city": "PACIFICA",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007927/107997/23063745-USAC_FCC_FORM_470_APPLICATION_270007927_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T14:06:21",
+   "last_modified_at": "2026-12-13T14:06:21",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
     }
    ]
   },
@@ -392248,6 +392874,35 @@
      "service_type": "Data Transmission and/or Internet Access",
      "function": "Internet Access and Data Transmission Service",
      "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007934",
+   "funding_year": "2027",
+   "entity_name": "St Michael",
+   "applicant_type": "School",
+   "billed_entity_number": "44457",
+   "city": "LOUISVILLE",
+   "state": "KY",
+   "website": "www.stmlou.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007934/44457/23063733-USAC_FCC_FORM_470_APPLICATION_270007934_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T13:52:25",
+   "last_modified_at": "2026-12-13T13:52:25",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
      "unit": "Each",
      "manufacturer": null,
      "description": null,
@@ -397629,6 +398284,91 @@
    ]
   },
   {
+   "number": "270008109",
+   "funding_year": "2027",
+   "entity_name": "HESPERIA UNIF SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "143721",
+   "city": "HESPERIA",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23063794-USAC_FCC_FORM_470_APPLICATION_270008109_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+   ],
+   "certified_at": "2026-12-13T14:51:28",
+   "last_modified_at": "2026-12-13T14:51:28",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "31",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "The Hesperia Unified School District of San Bernardino County, California is soliciting sealed Proposals from responsive and responsible Vendors to supply, deliver and install network Firewalls throughout the District. See specifics of individual components in RFP documents.Important Information:  Due to the way EPC has been created with the service category questions, please consider information drafted into quantities, fields, and units as an educated guess at a minimum for the issuance of this Form 470.  All quantities are estimates as solutions proposed by service providers to meet the minimum specifications required may necessitate differing quantities.  Please refer to the RFP for full specifications and requirements.Note that the service type Basic Maintenance of Internal Connections (BMIC) and Managed Internal Broadband Services (MIBS) are only as applicable with the Internal Connections solution proposed in the RFP.  The District is not soliciting separate bids for BMIC or MIBS.SPAM and/or robotic responses will not be considered valid Proposals and will be disqualified from consideration.All inquiries, comments, or exceptions to the RFP materials must be submitted in writing to the attention of Paul Lopez via email at [redacted] no later than Wednesday, January 6, 2027 at 12:00 P.M.Questions and responses will be posted on the districts website and the EPC portal site https://portal.usac.org/suite/.. In the event that there is a discrepancy between in documentation posted in multiple locations, the controlling (master) document will always be located https://www.hesperiausd.org/page/current-bids or by requesting, by e-mail, a digital copy from [redacted] (1) original, four (4) copies, and one (1) USB Drive containing the Proposal shall be sealed in one package. The package must be clearly labeled Hesperia USD RFP # 26/27-005 E-RATE  Firewalls and include the legal name, address, Bidders contact person, and a telephone number on the outside of the package. All Proposals must be received no later than 2:00 PM on THURSDAY, JANUARY 14, 2027. Proposals shall be delivered to the attention of Paul Lopez, Director, Purchasing Department, Hesperia Unified School District, 15576 Main Street, Hesperia, CA 92345. Please see RFP documents for additional details and requirements for proposal submissions.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "31",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "The Hesperia Unified School District of San Bernardino County, California is soliciting sealed Proposals from responsive and responsible Vendors to supply, deliver and install network Firewalls throughout the District. See specifics of individual components in RFP documents.Important Information:  Due to the way EPC has been created with the service category questions, please consider information drafted into quantities, fields, and units as an educated guess at a minimum for the issuance of this Form 470.  All quantities are estimates as solutions proposed by service providers to meet the minimum specifications required may necessitate differing quantities.  Please refer to the RFP for full specifications and requirements.Note that the service type Basic Maintenance of Internal Connections (BMIC) and Managed Internal Broadband Services (MIBS) are only as applicable with the Internal Connections solution proposed in the RFP.  The District is not soliciting separate bids for BMIC or MIBS.SPAM and/or robotic responses will not be considered valid Proposals and will be disqualified from consideration.All inquiries, comments, or exceptions to the RFP materials must be submitted in writing to the attention of Paul Lopez via email at [redacted] no later than Wednesday, January 6, 2027 at 12:00 P.M.Questions and responses will be posted on the districts website and the EPC portal site https://portal.usac.org/suite/.. In the event that there is a discrepancy between in documentation posted in multiple locations, the controlling (master) document will always be located https://www.hesperiausd.org/page/current-bids or by requesting, by e-mail, a digital copy from [redacted] (1) original, four (4) copies, and one (1) USB Drive containing the Proposal shall be sealed in one package. The package must be clearly labeled Hesperia USD RFP # 26/27-005 E-RATE  Firewalls and include the legal name, address, Bidders contact person, and a telephone number on the outside of the package. All Proposals must be received no later than 2:00 PM on THURSDAY, JANUARY 14, 2027. Proposals shall be delivered to the attention of Paul Lopez, Director, Purchasing Department, Hesperia Unified School District, 15576 Main Street, Hesperia, CA 92345. Please see RFP documents for additional details and requirements for proposal submissions.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "31",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "The Hesperia Unified School District of San Bernardino County, California is soliciting sealed Proposals from responsive and responsible Vendors to supply, deliver and install network Firewalls throughout the District. See specifics of individual components in RFP documents.Important Information:  Due to the way EPC has been created with the service category questions, please consider information drafted into quantities, fields, and units as an educated guess at a minimum for the issuance of this Form 470.  All quantities are estimates as solutions proposed by service providers to meet the minimum specifications required may necessitate differing quantities.  Please refer to the RFP for full specifications and requirements.Note that the service type Basic Maintenance of Internal Connections (BMIC) and Managed Internal Broadband Services (MIBS) are only as applicable with the Internal Connections solution proposed in the RFP.  The District is not soliciting separate bids for BMIC or MIBS.SPAM and/or robotic responses will not be considered valid Proposals and will be disqualified from consideration.All inquiries, comments, or exceptions to the RFP materials must be submitted in writing to the attention of Paul Lopez via email at [redacted] no later than Wednesday, January 6, 2027 at 12:00 P.M.Questions and responses will be posted on the districts website and the EPC portal site https://portal.usac.org/suite/.. In the event that there is a discrepancy between in documentation posted in multiple locations, the controlling (master) document will always be located https://www.hesperiausd.org/page/current-bids or by requesting, by e-mail, a digital copy from [redacted] (1) original, four (4) copies, and one (1) USB Drive containing the Proposal shall be sealed in one package. The package must be clearly labeled Hesperia USD RFP # 26/27-005 E-RATE  Firewalls and include the legal name, address, Bidders contact person, and a telephone number on the outside of the package. All Proposals must be received no later than 2:00 PM on THURSDAY, JANUARY 14, 2027. Proposals shall be delivered to the attention of Paul Lopez, Director, Purchasing Department, Hesperia Unified School District, 15576 Main Street, Hesperia, CA 92345. Please see RFP documents for additional details and requirements for proposal submissions.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "31",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "The Hesperia Unified School District of San Bernardino County, California is soliciting sealed Proposals from responsive and responsible Vendors to supply, deliver and install network Firewalls throughout the District. See specifics of individual components in RFP documents.Important Information:  Due to the way EPC has been created with the service category questions, please consider information drafted into quantities, fields, and units as an educated guess at a minimum for the issuance of this Form 470.  All quantities are estimates as solutions proposed by service providers to meet the minimum specifications required may necessitate differing quantities.  Please refer to the RFP for full specifications and requirements.Note that the service type Basic Maintenance of Internal Connections (BMIC) and Managed Internal Broadband Services (MIBS) are only as applicable with the Internal Connections solution proposed in the RFP.  The District is not soliciting separate bids for BMIC or MIBS.SPAM and/or robotic responses will not be considered valid Proposals and will be disqualified from consideration.All inquiries, comments, or exceptions to the RFP materials must be submitted in writing to the attention of Paul Lopez via email at [redacted] no later than Wednesday, January 6, 2027 at 12:00 P.M.Questions and responses will be posted on the districts website and the EPC portal site https://portal.usac.org/suite/.. In the event that there is a discrepancy between in documentation posted in multiple locations, the controlling (master) document will always be located https://www.hesperiausd.org/page/current-bids or by requesting, by e-mail, a digital copy from [redacted] (1) original, four (4) copies, and one (1) USB Drive containing the Proposal shall be sealed in one package. The package must be clearly labeled Hesperia USD RFP # 26/27-005 E-RATE  Firewalls and include the legal name, address, Bidders contact person, and a telephone number on the outside of the package. All Proposals must be received no later than 2:00 PM on THURSDAY, JANUARY 14, 2027. Proposals shall be delivered to the attention of Paul Lopez, Director, Purchasing Department, Hesperia Unified School District, 15576 Main Street, Hesperia, CA 92345. Please see RFP documents for additional details and requirements for proposal submissions.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "The Hesperia Unified School District of San Bernardino County, California is soliciting sealed Proposals from responsive and responsible Vendors to supply, deliver and install network Firewalls throughout the District. See specifics of individual components in RFP documents.Important Information:  Due to the way EPC has been created with the service category questions, please consider information drafted into quantities, fields, and units as an educated guess at a minimum for the issuance of this Form 470.  All quantities are estimates as solutions proposed by service providers to meet the minimum specifications required may necessitate differing quantities.  Please refer to the RFP for full specifications and requirements.Note that the service type Basic Maintenance of Internal Connections (BMIC) and Managed Internal Broadband Services (MIBS) are only as applicable with the Internal Connections solution proposed in the RFP.  The District is not soliciting separate bids for BMIC or MIBS.SPAM and/or robotic responses will not be considered valid Proposals and will be disqualified from consideration.All inquiries, comments, or exceptions to the RFP materials must be submitted in writing to the attention of Paul Lopez via email at [redacted] no later than Wednesday, January 6, 2027 at 12:00 P.M.Questions and responses will be posted on the districts website and the EPC portal site https://portal.usac.org/suite/.. In the event that there is a discrepancy between in documentation posted in multiple locations, the controlling (master) document will always be located https://www.hesperiausd.org/page/current-bids or by requesting, by e-mail, a digital copy from [redacted] (1) original, four (4) copies, and one (1) USB Drive containing the Proposal shall be sealed in one package. The package must be clearly labeled Hesperia USD RFP # 26/27-005 E-RATE  Firewalls and include the legal name, address, Bidders contact person, and a telephone number on the outside of the package. All Proposals must be received no later than 2:00 PM on THURSDAY, JANUARY 14, 2027. Proposals shall be delivered to the attention of Paul Lopez, Director, Purchasing Department, Hesperia Unified School District, 15576 Main Street, Hesperia, CA 92345. Please see RFP documents for additional details and requirements for proposal submissions.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008109/143721/23062702-Hesperia%20USD%2026_27%20ERATE%20Firewalls%20RFP_Final.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270008110",
    "funding_year": "2027",
    "entity_name": "INDIANOLA INDEP SCHOOL DIST 25",
@@ -400033,6 +400773,853 @@
      "manufacturer": "Aruba or equivalent",
      "description": "SEEKING ARUBA CENTRAL LICENSING OR EQUIVALENT FOR 330 FOUNDATION APS, 42 FOUNDATION-SWITCH-CLASS 3, 3 FOUNDATION-SWITCH-CLASS 4",
      "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008160",
+   "funding_year": "2027",
+   "entity_name": "HARTS BLUFF SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "140597",
+   "city": "Mount Pleasant",
+   "state": "TX",
+   "website": "http://www.hbisd.net/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008160/140597/23063139-USAC_FCC_FORM_470_APPLICATION_270008160_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008160/140597/23063131-Harts%20Bluff%20ISD%20DIA%20RFP%202027.16%20rev1e.docx"
+   ],
+   "certified_at": "2026-12-12T22:53:18",
+   "last_modified_at": "2026-12-12T22:53:18",
+   "allowable_contract_date": "2027-01-09",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008160/140597/23063131-Harts%20Bluff%20ISD%20DIA%20RFP%202027.16%20rev1e.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008166",
+   "funding_year": "2027",
+   "entity_name": "VISION WAY",
+   "applicant_type": "School",
+   "billed_entity_number": "16020951",
+   "city": "TAYLORVILLE",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008166/16020951/23063617-USAC_FCC_FORM_470_APPLICATION_270008166_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T10:49:24",
+   "last_modified_at": "2026-12-13T10:49:24",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Sophos or equivalent",
+     "description": "1 x Sophos XGS firewall or equivalentReplacement of one 24-port and one 48-port switch, including associated licensing. Alcatel-Lucent or equivalentNetwork Closet Cleanup: Cleanup and organization of existing network infrastructure, including patch cabling and labeling.Network Management: Renewal of OmniVista Cirrus management licensing or equivalent for our existing network switches and wireless access pointsAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.Network management of existing equipment.  This is not for licensing.  Onsite hours are preferred. Network includes the following; 25 x Alcatel Lucent OAWAP1321- US WAPs, 3 x OS6360- P24X-US switchesAll questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Alcatel-Lucent or equivalent",
+     "description": "1 x Sophos XGS firewall or equivalentReplacement of one 24-port and one 48-port switch, including associated licensing. Alcatel-Lucent or equivalentNetwork Closet Cleanup: Cleanup and organization of existing network infrastructure, including patch cabling and labeling.Network Management: Renewal of OmniVista Cirrus management licensing or equivalent for our existing network switches and wireless access pointsAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.Network management of existing equipment.  This is not for licensing.  Onsite hours are preferred. Network includes the following; 25 x Alcatel Lucent OAWAP1321- US WAPs, 3 x OS6360- P24X-US switchesAll questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "25",
+     "unit": "Each",
+     "manufacturer": "Alcatel-Lucent or equivalent",
+     "description": "1 x Sophos XGS firewall or equivalentReplacement of one 24-port and one 48-port switch, including associated licensing. Alcatel-Lucent or equivalentNetwork Closet Cleanup: Cleanup and organization of existing network infrastructure, including patch cabling and labeling.Network Management: Renewal of OmniVista Cirrus management licensing or equivalent for our existing network switches and wireless access pointsAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.Network management of existing equipment.  This is not for licensing.  Onsite hours are preferred. Network includes the following; 25 x Alcatel Lucent OAWAP1321- US WAPs, 3 x OS6360- P24X-US switchesAll questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": "Alcatel-Lucent or equivalent",
+     "description": "1 x Sophos XGS firewall or equivalentReplacement of one 24-port and one 48-port switch, including associated licensing. Alcatel-Lucent or equivalentNetwork Closet Cleanup: Cleanup and organization of existing network infrastructure, including patch cabling and labeling.Network Management: Renewal of OmniVista Cirrus management licensing or equivalent for our existing network switches and wireless access pointsAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.Network management of existing equipment.  This is not for licensing.  Onsite hours are preferred. Network includes the following; 25 x Alcatel Lucent OAWAP1321- US WAPs, 3 x OS6360- P24X-US switchesAll questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "1 x Sophos XGS firewall or equivalentReplacement of one 24-port and one 48-port switch, including associated licensing. Alcatel-Lucent or equivalentNetwork Closet Cleanup: Cleanup and organization of existing network infrastructure, including patch cabling and labeling.Network Management: Renewal of OmniVista Cirrus management licensing or equivalent for our existing network switches and wireless access pointsAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.Network management of existing equipment.  This is not for licensing.  Onsite hours are preferred. Network includes the following; 25 x Alcatel Lucent OAWAP1321- US WAPs, 3 x OS6360- P24X-US switchesAll questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008177",
+   "funding_year": "2027",
+   "entity_name": "Pace Charter Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17026567",
+   "city": "Columbia",
+   "state": "SC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008177/17026567/23063635-USAC_FCC_FORM_470_APPLICATION_270008177_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T11:01:15",
+   "last_modified_at": "2026-12-13T11:01:15",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "1 x Ubiquiti BEAST Dream Machine or equivalentAll quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008187",
+   "funding_year": "2027",
+   "entity_name": "ST MARY PARISH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "60806",
+   "city": "HALES CORNERS",
+   "state": "WI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008187/60806/23063660-USAC_FCC_FORM_470_APPLICATION_270008187_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T11:55:53",
+   "last_modified_at": "2026-12-13T11:55:53",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks",
+     "description": "1 year licensing for Fortigate 100F, 1-year ExtremeCloud IQ (XIQ) Pilot SaaS for 30 x AH-ACC-BKT-AX-TB WAPs and e Extreme 5320-48P-8XE switchesLicensing only- IC or ICM as the service is determined by review.All quantities are approximate.  Bids should include any patch cords, licenses, brackets, support or any other items deemed necessary to complete the upgrade.  All questions and bids concerning this 470 should be directed to the person listed as general contact and should be made ONLY via email.  Installation should be quoted as a separate line item/option. Bidders are responsible for checking for any addenda uploaded for this Form 470.  All bids should clearly delineate any non-E-Rate eligible items. Generic bids that are not specific to this application will not be considered. . Bids should be in PDF, Word, or Excel.  Bids that are obtained by following a link will not be considered. Failure to follow instructions may result in disqualification of the bid.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008188",
+   "funding_year": "2027",
+   "entity_name": "ARCHDIOCESE OF ST LOUIS SCHS",
+   "applicant_type": "School District",
+   "billed_entity_number": "136905",
+   "city": "SAINT LOUIS",
+   "state": "MO",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008188/136905/23063671-USAC_FCC_FORM_470_APPLICATION_270008188_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008188/136905/23063652-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-13T12:00:28",
+   "last_modified_at": "2026-12-13T12:00:28",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008188/136905/23063652-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008189",
+   "funding_year": "2027",
+   "entity_name": "Bishop John J Snyder High School",
+   "applicant_type": "School",
+   "billed_entity_number": "16061251",
+   "city": "Jacksonville",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008189/16061251/23063695-USAC_FCC_FORM_470_APPLICATION_270008189_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008189/16061251/23063686-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-13T12:49:37",
+   "last_modified_at": "2026-12-13T12:49:37",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008189/16061251/23063686-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008190",
+   "funding_year": "2027",
+   "entity_name": "San Jose Catholic School",
+   "applicant_type": "School",
+   "billed_entity_number": "35127",
+   "city": "Jacksonville",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008190/35127/23063712-USAC_FCC_FORM_470_APPLICATION_270008190_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008190/35127/23063698-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-13T13:29:56",
+   "last_modified_at": "2026-12-13T13:29:56",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008190/35127/23063698-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008190/35127/23063698-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008194",
+   "funding_year": "2027",
+   "entity_name": "LANDMARK CHRISTIAN SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "32704",
+   "city": "FAIRBURN",
+   "state": "GA",
+   "website": "landmarkchristianschool.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063846-USAC_FCC_FORM_470_APPLICATION_270008194_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063834-32704%20Landmark%20Christian%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-13T15:08:45",
+   "last_modified_at": "2026-12-13T15:08:45",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "20",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063834-32704%20Landmark%20Christian%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "20",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063834-32704%20Landmark%20Christian%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063834-32704%20Landmark%20Christian%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "25",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008194/32704/23063834-32704%20Landmark%20Christian%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008201",
+   "funding_year": "2027",
+   "entity_name": "Bethany Lutheran School",
+   "applicant_type": "School",
+   "billed_entity_number": "102072",
+   "city": "Long Beach",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008201/102072/23063889-USAC_FCC_FORM_470_APPLICATION_270008201_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008201/102072/23063871-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-13T15:25:33",
+   "last_modified_at": "2026-12-13T15:25:33",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008201/102072/23063871-FCC%20Form%20470%20Category%201%20Vendor%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008234",
+   "funding_year": "2027",
+   "entity_name": "Arlington Christian Academy",
+   "applicant_type": "School",
+   "billed_entity_number": "17024248",
+   "city": "Akron",
+   "state": "OH",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008234/17024248/23064056-USAC_FCC_FORM_470_APPLICATION_270008234_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-13T17:44:55",
+   "last_modified_at": "2026-12-13T17:44:55",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270008235",
+   "funding_year": "2027",
+   "entity_name": "BROWNING SCHOOL DISTRICT 9 a.k.a. Browning Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134916",
+   "city": "BROWNING",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064075-USAC_FCC_FORM_470_APPLICATION_270008235_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-13T18:40:36",
+   "last_modified_at": "2026-12-13T18:40:36",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "8",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "4000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Dark Fiber",
+     "quantity": "12",
+     "unit": "Fiber Strands",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Leased Lit Fiber",
+     "quantity": "13",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Self-Provisioned Network (Applicant Owned and Operated Network)",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Services Provided Over Third-Party Networks",
+     "quantity": "13",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064057-2027%20Form%20470%20RFP%20_%20Internet%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "11",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Maintenance and Operations",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008235/134916/23064060-2027%20Form%20470%20RFP%20_%20WAN%20_%20Browning%20School%20District%209%20A.K.A.%20Browning%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008236",
+   "funding_year": "2027",
+   "entity_name": "Harlowton School District 16 a.k.a. Harlowton Public Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134727",
+   "city": "HARLOWTON",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064092-USAC_FCC_FORM_470_APPLICATION_270008236_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064084-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlowton%20School%20District%2016%20a.k.a.%20Harlowton%20Public%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-13T19:13:13",
+   "last_modified_at": "2026-12-13T19:13:13",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064084-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlowton%20School%20District%2016%20a.k.a.%20Harlowton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064084-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlowton%20School%20District%2016%20a.k.a.%20Harlowton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064084-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlowton%20School%20District%2016%20a.k.a.%20Harlowton%20Public%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "5000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008236/134727/23064084-2027%20Form%20470%20RFP%20_%20Internet%20_%20Harlowton%20School%20District%2016%20a.k.a.%20Harlowton%20Public%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008237",
+   "funding_year": "2027",
+   "entity_name": "YAAK ELEMENTARY SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "68113",
+   "city": "TROY",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064127-USAC_FCC_FORM_470_APPLICATION_270008237_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064119-2027%20Form%20470%20RFP%20_%20Internet%20_%20Yaak%20Elementary%20School.pdf"
+   ],
+   "certified_at": "2026-12-13T19:47:47",
+   "last_modified_at": "2026-12-13T19:47:47",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064119-2027%20Form%20470%20RFP%20_%20Internet%20_%20Yaak%20Elementary%20School.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064119-2027%20Form%20470%20RFP%20_%20Internet%20_%20Yaak%20Elementary%20School.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064119-2027%20Form%20470%20RFP%20_%20Internet%20_%20Yaak%20Elementary%20School.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008237/68113/23064119-2027%20Form%20470%20RFP%20_%20Internet%20_%20Yaak%20Elementary%20School.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270008240",
+   "funding_year": "2027",
+   "entity_name": "Heart Butte School District 1 a.k.a. Heart Butte K-12 Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "134949",
+   "city": "HEART BUTTE",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064162-USAC_FCC_FORM_470_APPLICATION_270008240_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064151-2027%20Form%20470%20RFP%20_%20Internet%20_%20Heart%20Butte%20School%20District%201%20a.k.a.%20Heart%20Butte%20K12%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-13T20:14:50",
+   "last_modified_at": "2026-12-13T20:14:50",
+   "allowable_contract_date": "2027-01-10",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064151-2027%20Form%20470%20RFP%20_%20Internet%20_%20Heart%20Butte%20School%20District%201%20a.k.a.%20Heart%20Butte%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064151-2027%20Form%20470%20RFP%20_%20Internet%20_%20Heart%20Butte%20School%20District%201%20a.k.a.%20Heart%20Butte%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064151-2027%20Form%20470%20RFP%20_%20Internet%20_%20Heart%20Butte%20School%20District%201%20a.k.a.%20Heart%20Butte%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "1000000",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270008240/134949/23064151-2027%20Form%20470%20RFP%20_%20Internet%20_%20Heart%20Butte%20School%20District%201%20a.k.a.%20Heart%20Butte%20K12%20Schools.pdf"
+     ]
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 7199,
+ "count": 7223,
  "forms": [
   {
    "number": "270000001",
@@ -192856,14 +192856,15 @@
    "state": "CA",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23009326-USAC_FCC_FORM_470_APPLICATION_270003771_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23100628-USAC_FCC_FORM_470_APPLICATION_270003771_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22964249-Bid_No_RFP_03_26_27_for_ERate_Category%202_Project%20Manual_FINAL.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23009313-ESUHSD_Contractor_Prequalification_Notice_RFP_03_26_27.pdf",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23100625-RFP_03_26_27_ERate_Category%202_Add_No_01_2026_1218.pdf"
    ],
    "certified_at": "2026-11-20T19:51:57",
-   "last_modified_at": "2026-12-02T18:44:26",
+   "last_modified_at": "2026-12-19T23:55:30",
    "allowable_contract_date": "2026-12-18",
    "service_requests": [
     {
@@ -192878,7 +192879,8 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22964249-Bid_No_RFP_03_26_27_for_ERate_Category%202_Project%20Manual_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23009313-ESUHSD_Contractor_Prequalification_Notice_RFP_03_26_27.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23100625-RFP_03_26_27_ERate_Category%202_Add_No_01_2026_1218.pdf"
      ]
     },
     {
@@ -192893,7 +192895,8 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22964249-Bid_No_RFP_03_26_27_for_ERate_Category%202_Project%20Manual_FINAL.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23009313-ESUHSD_Contractor_Prequalification_Notice_RFP_03_26_27.pdf",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/22991064-QA_for_Districtwide_IT_Cabling_Project_for_E_Rate_Category_2_Funding_Year_2027.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270003771/144335/23100625-RFP_03_26_27_ERate_Category%202_Add_No_01_2026_1218.pdf"
      ]
     }
    ]
@@ -291902,6 +291905,43 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270005556/127288/22965844-2027_12%20Network%20Firewall%20Infrastructure.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005556/127288/23005028-Questions%20and%20Answers.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270005557",
+   "funding_year": "2027",
+   "entity_name": "San Carlos School District",
+   "applicant_type": "School District",
+   "billed_entity_number": "144143",
+   "city": "SAN CARLOS",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23101558-USAC_FCC_FORM_470_APPLICATION_270005557_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23033204-2027_rfp_general_info_20261203.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23101470-scsd_2027_pricing_form_c1_20261220.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23101469-scsd_2027_rfp_spec_info_c1_20261220.pdf"
+   ],
+   "certified_at": "2026-12-20T17:15:55",
+   "last_modified_at": "2026-12-20T17:15:55",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23033204-2027_rfp_general_info_20261203.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23101470-scsd_2027_pricing_form_c1_20261220.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005557/144143/23101469-scsd_2027_rfp_spec_info_c1_20261220.pdf"
      ]
     }
    ]
@@ -412911,6 +412951,69 @@
    ]
   },
   {
+   "number": "270007729",
+   "funding_year": "2027",
+   "entity_name": "MARTIN CO WEST SCH DIST 2448",
+   "applicant_type": "School District",
+   "billed_entity_number": "133849",
+   "city": "SHERBURN",
+   "state": "MN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101580-USAC_FCC_FORM_470_APPLICATION_270007729_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101568-C2%20Martin%20County%20West%20FY2027%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101569-Required%20C2%20Martin%20County%20West%20FY2027%20Pricing%20Form.xlsx"
+   ],
+   "certified_at": "2026-12-20T17:40:51",
+   "last_modified_at": "2026-12-20T17:40:51",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/4/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/18/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101568-C2%20Martin%20County%20West%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101569-Required%20C2%20Martin%20County%20West%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "20",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/4/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/18/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101568-C2%20Martin%20County%20West%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101569-Required%20C2%20Martin%20County%20West%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "12",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/4/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/18/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101568-C2%20Martin%20County%20West%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007729/133849/23101569-Required%20C2%20Martin%20County%20West%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270007730",
    "funding_year": "2027",
    "entity_name": "Mountain View Preparatory",
@@ -420551,6 +420654,41 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270007856",
+   "funding_year": "2027",
+   "entity_name": "BISHOP OGORMAN CATHOLIC SCHOOLS",
+   "applicant_type": "School District",
+   "billed_entity_number": "16080695",
+   "city": "SIOUX FALLS",
+   "state": "SD",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007856/16080695/23101606-USAC_FCC_FORM_470_APPLICATION_270007856_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007856/16080695/23101595-C2%20Network%20MIBS%20Bishop%20O_Gorman%20FY2027%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007856/16080695/23101596-Required%20C2%20Network%20MIBS%20Bishop%20O_Gorman%20FY2027%20Pricing%20Form.xlsx"
+   ],
+   "certified_at": "2026-12-20T18:14:24",
+   "last_modified_at": "2026-12-20T18:14:24",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Leased Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/4/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/18/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.A site visit is optional and recommended. Schedule it by emailing [redacted] (cc [redacted]) and complete it by the clarifying questions deadline.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007856/16080695/23101595-C2%20Network%20MIBS%20Bishop%20O_Gorman%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007856/16080695/23101596-Required%20C2%20Network%20MIBS%20Bishop%20O_Gorman%20FY2027%20Pricing%20Form.xlsx"
+     ]
     }
    ]
   },
@@ -473851,6 +473989,39 @@
    ]
   },
   {
+   "number": "270009036",
+   "funding_year": "2027",
+   "entity_name": "Paramount Englewood",
+   "applicant_type": "School",
+   "billed_entity_number": "17020257",
+   "city": "INDIANAPOLIS",
+   "state": "IN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009036/17020257/23101271-USAC_FCC_FORM_470_APPLICATION_270009036_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009036/17020257/23088096-FY2027%20Internet%20RFP%20Paramount%20Englewood.pdf"
+   ],
+   "certified_at": "2026-12-20T11:45:09",
+   "last_modified_at": "2026-12-20T11:45:09",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009036/17020257/23088096-FY2027%20Internet%20RFP%20Paramount%20Englewood.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270009037",
    "funding_year": "2027",
    "entity_name": "LEARY INDEP SCHOOL DISTRICT",
@@ -474713,6 +474884,39 @@
      "description": "Please see RFP for details. Quantities are approximate.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270009050/17004660/23088452-Kingsbury27SW%20FW.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009053",
+   "funding_year": "2027",
+   "entity_name": "Paramount South Bend Elementary",
+   "applicant_type": "School",
+   "billed_entity_number": "17053301",
+   "city": "SOUTH BEND",
+   "state": "IN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009053/17053301/23101292-USAC_FCC_FORM_470_APPLICATION_270009053_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009053/17053301/23088528-FY2027%20Internet%20RFP%20Paramount%20South%20Bend%20Elementary.pdf"
+   ],
+   "certified_at": "2026-12-20T11:51:20",
+   "last_modified_at": "2026-12-20T11:51:20",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009053/17053301/23088528-FY2027%20Internet%20RFP%20Paramount%20South%20Bend%20Elementary.pdf"
      ]
     }
    ]
@@ -487392,6 +487596,52 @@
    ]
   },
   {
+   "number": "270009363",
+   "funding_year": "2027",
+   "entity_name": "Bremen Community High School District 228",
+   "applicant_type": "School District",
+   "billed_entity_number": "135584",
+   "city": "Midothian",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009363/135584/23101652-USAC_FCC_FORM_470_APPLICATION_270009363_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009363/135584/23097059-UPS%20RFP%20correct.pdf"
+   ],
+   "certified_at": "2026-12-20T20:03:08",
+   "last_modified_at": "2026-12-20T20:03:08",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "42",
+     "unit": "Each",
+     "manufacturer": "Eaton or equivalent",
+     "description": "The District is seeking replacement Uninterruptible Power Supply (UPS) equipment and associated components, including necessary network management cards, or equivalent equipment.Installation and professional services are not requested, as implementation will be performed in-house.This FCC Form 470 supersedes FCC Form 470 #270002557 due to revisions to the District's equipment specifications.Please see the attached revised RFP for detailed specifications and bidding instructions. Vendors must separately identify and price all E-Rate ineligible equipment and components.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009363/135584/23097059-UPS%20RFP%20correct.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "42",
+     "unit": "Each",
+     "manufacturer": "Eaton or equivalent",
+     "description": "The District is seeking replacement Uninterruptible Power Supply (UPS) equipment and associated components, including necessary network management cards, or equivalent equipment.Installation and professional services are not requested, as implementation will be performed in-house.This FCC Form 470 supersedes FCC Form 470 #270002557 due to revisions to the District's equipment specifications.Please see the attached revised RFP for detailed specifications and bidding instructions. Vendors must separately identify and price all E-Rate ineligible equipment and components.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009363/135584/23097059-UPS%20RFP%20correct.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270009367",
    "funding_year": "2027",
    "entity_name": "LAKE ODESSA COMMUNITY LIBRARY",
@@ -489954,6 +490204,247 @@
    ]
   },
   {
+   "number": "270009447",
+   "funding_year": "2027",
+   "entity_name": "MALTA SCHOOL DISTRICT 14-A a.k.a. Malta K-12 Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "135010",
+   "city": "MALTA",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100518-USAC_FCC_FORM_470_APPLICATION_270009447_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+   ],
+   "certified_at": "2026-12-19T21:08:35",
+   "last_modified_at": "2026-12-19T21:08:35",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Routers and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Routers",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "3",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Controllers and Necessary Software and Licenses",
+     "quantity": "23",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Controllers",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "15",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "11",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "22",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "12",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "66",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "13",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "14",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "1200",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "15",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Cabling",
+     "quantity": "1200",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "16",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "2400",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "17",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "2400",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "Seeking bids for Category 2 services and/ or equipment according to the attached RFP documents.- Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.- Vendor must have a SPIN at the close of the competitive bidding process.- Vendors that impose additional costs after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Any required contracts, including any addendums, for services are required by E-Rate rules to be signed prior to certification of Form 471. Thus, preference may be given to bids that include - a letter of intent or service agreement, including all terms and conditions associated with acceptance of bid, and that is signed by the service provider, ready to be accepted and signed by the district.  Failure to include with the bid may result in bid dismissal. It is anticipated that by requesting this, the service agreement/ contract will be included in the bid submission in order to appropriately meet all deadlines.  Vendors that add/ change terms and conditions after bid submittal and/ or bid acceptance may be grounds for bid dismissal.- Contacting district employees, board members, or other individuals outside the guidance of the associated RFP may be deemed as trying to circumvent the open and fair competitive bidding process and be grounds for bid dismissal.- No customized service provider forms will be completed during the bidding period.- Bids will be accepted as an attachment to an email and should be sent to all individuals listed in the RFP associated with the Form 470 or by mailing to the district.  Bids submitted by other means including but not limited to texting, links embedded in an email, etc. will not be considered.  Bids sent to individuals other than those listed on this RFP may not be considered.  Failure to follow this guidance may be deemed as trying to circumvent the open and fair competitive bidding process and may be grounds for bid dismissal.- District is not responsible for late bids. At Districts discretion late bids may be accepted or rejected.- Per the Eligible Services List(s), the FCC prohibits the use of E-Rate funds to purchase or obtain any equipment or services produced or provided by a company that the Commission has designated as a national security threat to the integrity of communications networks or the communications supply chain. It is the responsibility of the service providers to ensure the equipment proposed are from reputable manufacturers not currently listed as a threat to the National Security. Bids should state such assurance.  Failure to state such assurance may be grounds for bid dismissal.- Failure to indicate on bid the portion that is eligible versus ineligible for Erate may be grounds for bid dismissal.- Proposed solution must have a useful life of a minimum of 5-years as required by Erate Program Rules.  Solutions with end of life or end of support dates less than five years may be dismissed.- District reserves the right to reject bids that do not meet the Mandatory Requirements or any other requirement as described in the RFP documents.  Failure to follow the guidance of the associated RFP(s) or similar documents may be grounds for bid dismissal.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009447/135010/23100319-2027%20Form%20470%20RFP%20_%20Cat%202%20_%20Malta%20School%20District%2014A%20a.k.a.%20Malta%20K12%20Schools.pdf"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270009451",
    "funding_year": "2027",
    "entity_name": "LIGHTHOUSE CHRISTIAN SCHOOL OFFICE",
@@ -491472,6 +491963,1139 @@
      "description": "Applicant is requesting proposals for E-Rate eligible Category Two license renewal for currently installed school owned equipment. No new devices are requested.SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270009491/33216/23100465-33216%20St.%20Pius%20X%20Catholic%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009492",
+   "funding_year": "2027",
+   "entity_name": "ST THOMAS MORE SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "32056",
+   "city": "DECATUR",
+   "state": "GA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009492/32056/23100530-USAC_FCC_FORM_470_APPLICATION_270009492_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009492/32056/23100512-32056%20St.%20Thomas%20More%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:13:07",
+   "last_modified_at": "2026-12-19T21:13:07",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009492/32056/23100512-32056%20St.%20Thomas%20More%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009492/32056/23100512-32056%20St.%20Thomas%20More%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009492/32056/23100512-32056%20St.%20Thomas%20More%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009493",
+   "funding_year": "2027",
+   "entity_name": "St. Pauls Lutheran School",
+   "applicant_type": "School",
+   "billed_entity_number": "74210",
+   "city": "DES PERES",
+   "state": "MO",
+   "website": "www.stpaulsdesperes.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009493/74210/23100541-USAC_FCC_FORM_470_APPLICATION_270009493_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009493/74210/23100533-74210%20St.%20Puals%20Lutheran%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:20:49",
+   "last_modified_at": "2026-12-19T21:20:49",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009493/74210/23100533-74210%20St.%20Puals%20Lutheran%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "4",
+     "unit": "Feet",
+     "manufacturer": "Extreme Networks or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009493/74210/23100533-74210%20St.%20Puals%20Lutheran%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009493/74210/23100533-74210%20St.%20Puals%20Lutheran%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009494",
+   "funding_year": "2027",
+   "entity_name": "NATIVITY ELEMENTARY SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "36381",
+   "city": "HOLLYWOOD",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009494/36381/23100550-USAC_FCC_FORM_470_APPLICATION_270009494_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009494/36381/23100542-36381%20Nativity%20Catholic%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:28:49",
+   "last_modified_at": "2026-12-19T21:28:49",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009494/36381/23100542-36381%20Nativity%20Catholic%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009494/36381/23100542-36381%20Nativity%20Catholic%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009494/36381/23100542-36381%20Nativity%20Catholic%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009496",
+   "funding_year": "2027",
+   "entity_name": "ST CHARLES BORROMEO SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "38313",
+   "city": "PORT CHARLOTTE",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100561-USAC_FCC_FORM_470_APPLICATION_270009496_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:38:42",
+   "last_modified_at": "2026-12-19T21:38:42",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "14",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "12",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "48",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "25",
+     "unit": "Each",
+     "manufacturer": "American Power Conversion or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "74",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009496/38313/23100553-38313%20St%20Charles%20Borromer%20Catholic%20School%20%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009497",
+   "funding_year": "2027",
+   "entity_name": "CHRISTIAN BROTHERS HIGH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "111743",
+   "city": "SACRAMENTO",
+   "state": "CA",
+   "website": "http://www.cbhs-sacramento.org/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009497/111743/23100573-USAC_FCC_FORM_470_APPLICATION_270009497_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009497/111743/23100562-111743%20Christian%20Brothers%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:46:41",
+   "last_modified_at": "2026-12-19T21:46:41",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Dell or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009497/111743/23100562-111743%20Christian%20Brothers%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Caching and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Dell or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009497/111743/23100562-111743%20Christian%20Brothers%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009497/111743/23100562-111743%20Christian%20Brothers%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009498",
+   "funding_year": "2027",
+   "entity_name": "MERCY HIGH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "5757",
+   "city": "MIDDLETOWN",
+   "state": "CT",
+   "website": "http://mercyhigh.com/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100582-USAC_FCC_FORM_470_APPLICATION_270009498_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T21:57:31",
+   "last_modified_at": "2026-12-19T21:57:31",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "American Power Conversion or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009498/5757/23100574-5757%20Mercy%20High%20School%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009499",
+   "funding_year": "2027",
+   "entity_name": "HOLY REDEEMER CATHOLIC SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "221444",
+   "city": "JOHNS CREEK",
+   "state": "GA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009499/221444/23100594-USAC_FCC_FORM_470_APPLICATION_270009499_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009499/221444/23100585-221444%20Holy%20Redeemer%20Catholic%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-19T22:10:38",
+   "last_modified_at": "2026-12-19T22:10:38",
+   "allowable_contract_date": "2027-01-16",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "36",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Applicant is requesting proposals for E-Rate eligible Category Two license renewal for currently installed school owned equipment. No new devices are requested.SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009499/221444/23100585-221444%20Holy%20Redeemer%20Catholic%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Applicant is requesting proposals for E-Rate eligible Category Two license renewal for currently installed school owned equipment. No new devices are requested.SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009499/221444/23100585-221444%20Holy%20Redeemer%20Catholic%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Applicant is requesting proposals for E-Rate eligible Category Two license renewal for currently installed school owned equipment. No new devices are requested.SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009499/221444/23100585-221444%20Holy%20Redeemer%20Catholic%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009501",
+   "funding_year": "2027",
+   "entity_name": "FONTANA J8 SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "132819",
+   "city": "FONTANA",
+   "state": "WI",
+   "website": "www.fontana.k12.wi.us",
+   "has_consultant": false,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009501/132819/23101280-USAC_FCC_FORM_470_APPLICATION_270009501_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-20T11:47:51",
+   "last_modified_at": "2026-12-20T11:47:51",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270009502",
+   "funding_year": "2027",
+   "entity_name": "DISCOVERY CHARTER SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "16057223",
+   "city": "PORTER",
+   "state": "IN",
+   "website": "http://www.discoverycharter.org/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009502/16057223/23101241-USAC_FCC_FORM_470_APPLICATION_270009502_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009502/16057223/23101227-Discovery%20Charter%20School%20FY2027%20C1%20IA%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-20T10:20:00",
+   "last_modified_at": "2026-12-20T10:20:00",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009502/16057223/23101227-Discovery%20Charter%20School%20FY2027%20C1%20IA%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009503",
+   "funding_year": "2027",
+   "entity_name": "ST. JOHN THE EVANGELIST CATHOLIC SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "33242",
+   "city": "ATLANTA",
+   "state": "GA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101326-USAC_FCC_FORM_470_APPLICATION_270009503_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101315-33242%20St.%20John%20the%20Evangelist%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-20T12:10:27",
+   "last_modified_at": "2026-12-20T12:10:27",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": "Ubiquiti or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101315-33242%20St.%20John%20the%20Evangelist%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101315-33242%20St.%20John%20the%20Evangelist%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101315-33242%20St.%20John%20the%20Evangelist%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009503/33242/23101315-33242%20St.%20John%20the%20Evangelist%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009504",
+   "funding_year": "2027",
+   "entity_name": "Lewis Cass Schools",
+   "applicant_type": "School District",
+   "billed_entity_number": "130510",
+   "city": "WALTON",
+   "state": "IN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009504/130510/23101357-USAC_FCC_FORM_470_APPLICATION_270009504_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009504/130510/23101331-FY2027%20C1%20Internet%20Access%20RFP%20Lewis%20Cass%20Schools.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009504/130510/23101332-FY2027%20C1%20WAN%20RFP%20Lewis%20Cass%20Schools%20.pdf"
+   ],
+   "certified_at": "2026-12-20T12:28:41",
+   "last_modified_at": "2026-12-20T12:28:41",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009504/130510/23101331-FY2027%20C1%20Internet%20Access%20RFP%20Lewis%20Cass%20Schools.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009504/130510/23101332-FY2027%20C1%20WAN%20RFP%20Lewis%20Cass%20Schools%20.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009505",
+   "funding_year": "2027",
+   "entity_name": "ST BRENDAN CATHOLIC HIGH SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "36906",
+   "city": "MIAMI",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009505/36906/23101351-USAC_FCC_FORM_470_APPLICATION_270009505_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009505/36906/23101341-36906%20St.%20Brendan%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-20T12:27:45",
+   "last_modified_at": "2026-12-20T12:27:45",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "4",
+     "unit": "Each",
+     "manufacturer": "Eaton or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009505/36906/23101341-36906%20St.%20Brendan%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009505/36906/23101341-36906%20St.%20Brendan%20HS%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009506",
+   "funding_year": "2027",
+   "entity_name": "ST. JUDE THE APOSTLE CATHOLIC SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "33113",
+   "city": "ATLANTA",
+   "state": "GA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009506/33113/23101366-USAC_FCC_FORM_470_APPLICATION_270009506_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009506/33113/23101358-33113%20St%20Jude%20the%20Apostle%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-20T12:40:16",
+   "last_modified_at": "2026-12-20T12:40:16",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009506/33113/23101358-33113%20St%20Jude%20the%20Apostle%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009506/33113/23101358-33113%20St%20Jude%20the%20Apostle%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009508",
+   "funding_year": "2027",
+   "entity_name": "OUR LADY QUEEN OF MARTYRS CATHOLIC SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "37135",
+   "city": "FT LAUDERDALE",
+   "state": "FL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009508/37135/23101375-USAC_FCC_FORM_470_APPLICATION_270009508_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009508/37135/23101367-37135%20Our%20Lady%20Queen%20of%20Martyrs%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-20T12:50:18",
+   "last_modified_at": "2026-12-20T12:50:18",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009508/37135/23101367-37135%20Our%20Lady%20Queen%20of%20Martyrs%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009510",
+   "funding_year": "2027",
+   "entity_name": "HANALANI SCHOOLS",
+   "applicant_type": "School",
+   "billed_entity_number": "112786",
+   "city": "MILILANI",
+   "state": "HI",
+   "website": "http://www.hanalani.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101428-USAC_FCC_FORM_470_APPLICATION_270009510_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+   ],
+   "certified_at": "2026-12-20T13:41:19",
+   "last_modified_at": "2026-12-20T13:41:19",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Caching and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Controllers and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "36",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "SEE RFP AND VENDOR BIDDING INSTRUCTION PDF AND REVIEW ALL PAGES.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009510/112786/23101414-112786%20Hanalani%20Schools%20C2%20RFP%20and%20Bidding%20Instructions%20FY27.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009511",
+   "funding_year": "2027",
+   "entity_name": "EAST ALLEN COUNTY SCHOOLS",
+   "applicant_type": "School District",
+   "billed_entity_number": "130439",
+   "city": "NEW HAVEN",
+   "state": "IN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009511/130439/23101645-USAC_FCC_FORM_470_APPLICATION_270009511_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009511/130439/23101449-EACS%20FY2027%20C1%20Equipment%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-20T19:59:14",
+   "last_modified_at": "2026-12-20T19:59:14",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Category One Network Equipment",
+     "quantity": "54",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009511/130439/23101449-EACS%20FY2027%20C1%20Equipment%20RFP.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270009512",
+   "funding_year": "2027",
+   "entity_name": "EAST ALLEN COUNTY SCHOOLS",
+   "applicant_type": "School District",
+   "billed_entity_number": "130439",
+   "city": "NEW HAVEN",
+   "state": "IN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101643-USAC_FCC_FORM_470_APPLICATION_270009512_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101453-EACS%20FY2027%20C1%20Equipment%20RFP.pdf"
+   ],
+   "certified_at": "2026-12-20T19:58:52",
+   "last_modified_at": "2026-12-20T19:58:52",
+   "allowable_contract_date": "2027-01-17",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "30",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "90",
+     "unit": "Feet",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Cabling",
+     "quantity": "90",
+     "unit": "Feet",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "7",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "75",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "8",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "75",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "9",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "10",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "11",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "12",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "18",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101453-EACS%20FY2027%20C1%20Equipment%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "13",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "18",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101453-EACS%20FY2027%20C1%20Equipment%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "14",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "150",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101453-EACS%20FY2027%20C1%20Equipment%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
+     ]
+    },
+    {
+     "id": "15",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "150",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems",
+     "description": "Please reference 470 #270009512 on all correspondence.  Please refer to the RFP associated with this Form 470 for complete details.  Direct all technology questions to the technology contact listed on the RFP and this Form 470.  NOTE that there is Category 1 equipment being requested on a separate 470 (270009511).  That equipment is being listed on this 470 only in the case that USAC would deem it ineligible for Category 1.  Please bid separately for that equipment under the coordinating 470.East Allen County Schools (the Applicant) is seeking proposals for a project to supply network equipment at its eligible locations.  Bidders are advised that this project will be contingent upon the successful obtaining of Category 2 E-Rate funding, and the contract agreement between the district and the successful bidder must recognize that contingency.   Project ScopeThe Applicant seeks eligible equipment as outlined in Appendix A.  Equipment shall be new, factory-sealed equipment currently available from the manufacturer; the Applicant will not accept proposals of used, remanufactured, refurbished, B stock, returns, open-box, discontinued, gray market, or equipment in any other condition other than new and factory-sealed with all original manufacturer warranties.  No installation is being requested for this project.  The school will install and update all equipment.Training would only be required if it is a different manufacturer/model than specified.  If this is the case, proposals should include pricing for onsite professional training that is manufacturer-specific basic instruction on the use of eligible equipment.  The training should be directly associated with equipment installation, and part of the contract or agreement for the equipment being proposed.QuestionsNo site visits or meetings will be held for this project.  Any questions related to the technical aspects of this document should be directed to Pete Miesle, Senior Network Infrastructure Engineer, [redacted] with a copy to [redacted], no later than 10:00 AM EST on January 4, 2027.  Answers to any written questions or any additional information, revisions, or clarifications to the RFP will be provided in the form of an addendum to be posted with the FCC Form 470 on the Universal Service (E-Rate) website.  It is the sole responsibility of the Service Provider to check for any addenda that may be issued.Proposal DeliveryNotice is hereby given that the Board of School Trustees of the East Allen County Schools, New Haven, Indiana, will receive sealed bids at the EACS Administrative Annes, Room 103, 800 Homestead Drive, New Haven, IN, 46774, until 10:30 AM EST, on February 3, 2027, at which time they will be publicly opened and read aloud.  Envelopes containing bids shall be plainly marked Bids  Category 2  Network Upgrades Bids received after the designated time will be returned unopened.Bidders must submit a hard copy of their bid and any required forms, AND an electronic version of the bid response (including any required forms) on a USB flash drive in a sealed envelope, with their firms name and address clearly indicated on the envelope.  Note that FAXED OR EMAILED bids are not acceptable and will be rejected as non-responsive. Bids are to be addressed as follows: EACS Administrative Annex, New Haven, IN 46774, ATTN: Pete Miesle.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101453-EACS%20FY2027%20C1%20Equipment%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009512/130439/23101452-EACS%20FY2027%20C2%20RFP.pdf"
      ]
     }
    ]

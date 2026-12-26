@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 7736,
+ "count": 7746,
  "forms": [
   {
    "number": "270000001",
@@ -3592,6 +3592,52 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270000103/130698/22298260-470%20Addendum%20Notice.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270000103/130698/22198812-FY%202027%20Mt%20Vernon%20C2%20Equipment.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270000104",
+   "funding_year": "2027",
+   "entity_name": "Garvey Elementary School District",
+   "applicant_type": "School District",
+   "billed_entity_number": "143605",
+   "city": "ROSEMEAD",
+   "state": "CA",
+   "website": "http://www.garvey.k12.ca.us/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270000104/143605/23119318-USAC_FCC_FORM_470_APPLICATION_270000104_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270000104/143605/23117005-Garvey%20ESD%20FY27%20C1%20IA%20470%20270000104.pdf"
+   ],
+   "certified_at": "2026-12-24T23:06:26",
+   "last_modified_at": "2026-12-24T23:06:26",
+   "allowable_contract_date": "2027-01-21",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270000104/143605/23117005-Garvey%20ESD%20FY27%20C1%20IA%20470%20270000104.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270000104/143605/23117005-Garvey%20ESD%20FY27%20C1%20IA%20470%20270000104.pdf"
      ]
     }
    ]
@@ -127971,14 +128017,15 @@
    "state": "AR",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23036495-USAC_FCC_FORM_470_APPLICATION_270002523_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119659-USAC_FCC_FORM_470_APPLICATION_270002523_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
    ],
    "certified_at": "2026-12-08T12:08:18",
-   "last_modified_at": "2026-12-08T12:08:18",
+   "last_modified_at": "2026-12-25T10:13:26",
    "allowable_contract_date": "2027-01-05",
    "service_requests": [
     {
@@ -127991,6 +128038,7 @@
      "manufacturer": "Extreme Networks or equivalent",
      "description": "Requesting proposals for network switches and Wireless controller and associated software and licenses, network racks, transceivers, and modules. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. The applicant is seeking bundled warranty and licenses including manufacturer maintenance support services (MSS) for equipment listed in the RFP and proposed solutions may include products and services defined as BMIC and/or MIBS in the E-Rate Eligible Services list. See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
@@ -128006,6 +128054,7 @@
      "manufacturer": "Extreme Networks",
      "description": "Requesting proposals for network switches and Wireless controller and associated software and licenses, network racks, transceivers, and modules. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. The applicant is seeking bundled warranty and licenses including manufacturer maintenance support services (MSS) for equipment listed in the RFP and proposed solutions may include products and services defined as BMIC and/or MIBS in the E-Rate Eligible Services list. See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
@@ -128021,6 +128070,7 @@
      "manufacturer": null,
      "description": "Requesting proposals for network switches and Wireless controller and associated software and licenses, network racks, transceivers, and modules. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. The applicant is seeking bundled warranty and licenses including manufacturer maintenance support services (MSS) for equipment listed in the RFP and proposed solutions may include products and services defined as BMIC and/or MIBS in the E-Rate Eligible Services list. See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
@@ -128036,6 +128086,7 @@
      "manufacturer": "Extreme Networks or equivalent",
      "description": "Requesting proposals for network switches and Wireless controller and associated software and licenses, network racks, transceivers, and modules. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. The applicant is seeking bundled warranty and licenses including manufacturer maintenance support services (MSS) for equipment listed in the RFP and proposed solutions may include products and services defined as BMIC and/or MIBS in the E-Rate Eligible Services list. See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
@@ -128051,6 +128102,7 @@
      "manufacturer": "Extreme Networks",
      "description": "Requesting proposals for network switches and Wireless controller and associated software and licenses, network racks, transceivers, and modules. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. Offeror requested to include all necessary cabling, licenses, connectors, components, installation, configuration, travel, per diem, shipping and any other applicable fees. The applicant is seeking bundled warranty and licenses including manufacturer maintenance support services (MSS) for equipment listed in the RFP and proposed solutions may include products and services defined as BMIC and/or MIBS in the E-Rate Eligible Services list. See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23119657-BERR%20270002523%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035292-BERR%20C2%20Equipment%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035288-BERR%20C2%20RFP%202728%20IC.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270002523/139646/23035291-Sample%20Service%20Provider%20Contract%20FY2027%20C2%20NRC.docx"
@@ -217696,13 +217748,15 @@
    "state": "CA",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22998047-USAC_FCC_FORM_470_APPLICATION_270004143_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119312-USAC_FCC_FORM_470_APPLICATION_270004143_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
    ],
    "certified_at": "2026-12-01T19:43:17",
-   "last_modified_at": "2026-12-01T19:43:17",
-   "allowable_contract_date": "2026-12-29",
+   "last_modified_at": "2026-12-24T22:59:01",
+   "allowable_contract_date": "2027-01-21",
    "service_requests": [
     {
      "id": "1",
@@ -217714,6 +217768,8 @@
      "manufacturer": "Panduit or equivalent",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217727,6 +217783,8 @@
      "manufacturer": "Panduit",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217740,6 +217798,8 @@
      "manufacturer": "Panduit or equivalent",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217753,6 +217813,8 @@
      "manufacturer": "Panduit",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217766,6 +217828,8 @@
      "manufacturer": "Panduit or equivalent",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217779,6 +217843,8 @@
      "manufacturer": "Panduit",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217792,6 +217858,8 @@
      "manufacturer": "Panduit or equivalent",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     },
@@ -217805,6 +217873,8 @@
      "manufacturer": "Panduit",
      "description": "The district seeks cabling infrastructure modernization for approximately 49 rooms, 311 Drops, 7 fiber runs, 65,142 feet of copper, 2,685 feet of fiber. Work includes removal of obsolete and abandoned cabling; installation of Category 6A Riser and OSP rated copper cabling and an OS2 fiber optic backbone; installation and modification of cable pathways; improvements to network equipment racks and cable management; and testing, certification, labeling, and documentation. across 2 school sites from qualified cabling contractor. See attached RFP. The project map will be distributed at the mandatory job walk. This project requires a mandatory job walk December 18, 2026, beginning at 9:00 AM at Anthony W. Ochoa Int. School, 2121 Depot Rd., Hayward, CA 94545, followed by one additional site. Vendor must be present at the full job walk to submit a final proposal. Bidders who fail to attend the entire mandatory pre-bid walk will be disqualified. Bidders must submit any questions arising from the walk in writing to [redacted] by 10:00 AM on Monday, January 11, 2027. Sealed bids shall be delivered by January 25, 2027, at 10:00 AM to Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 and publicly opened and read at Hayward Unified School District / Purchasing Department, located at 24411 Amador St., Hayward, CA 94544 on January 25, 2027, at 10:00 AM. Each sealed bid package must identify the Project title and Bid No. and must include a complete bid for the entire Project. Late bids will not be opened or considered. SPAM and/or robotic responses will not be considered valid bid responses and will be disqualified from consideration.Due to fixed field structure in the USAC EPC system with the service category questions have general numbers related to total cabling distances. Please consider information drafted into quantities, fields, and units as estimated only, and a minimum for the issuance of this Form 470 and RFP. All quantities are estimates as solutions proposed by vendors to meet the minimum specifications required may necessitate differing quantities. Please refer to the RFP for details on equipment/services being requested and all requirements. In addition, it is expected that any of these details will be clarified by service providers and applicant at the mandatory cabling walk-through.Multiple function and service types have been added as a precaution in the event that any services may be reclassified by USAC as needed during the application review process.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119307-27.009%20Addenda%20No%201%2012.23.26.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/23119310-27.009%20Sign%20In%20Out%20Sheet.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004143/144192/22997601-Bid%20No%2027.009%20Project%20Manual%20COMPLETED%20ZZZZZ.pdf"
      ]
     }
@@ -394729,14 +394799,15 @@
    "state": "AR",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23036504-USAC_FCC_FORM_470_APPLICATION_270007243_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23119662-USAC_FCC_FORM_470_APPLICATION_270007243_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23119660-BERR%20270007243%20C2%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035873-BERR%20C2%20MIBs%20Pricing%20Sheet%20Sample.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035862-BERR%20OK%20C2%20RFP%202728%20MIBS.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035865-BERR%20Sample%20Service%20provider%20Contract%20MIBS%20FY2027%20MRC.docx"
    ],
    "certified_at": "2026-12-08T12:08:43",
-   "last_modified_at": "2026-12-08T12:08:43",
+   "last_modified_at": "2026-12-25T10:18:52",
    "allowable_contract_date": "2027-01-05",
    "service_requests": [
     {
@@ -394749,6 +394820,7 @@
      "manufacturer": null,
      "description": "The Applicant is requesting managed internal broadband services (MIBS). See RFP for further details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23119660-BERR%20270007243%20C2%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035873-BERR%20C2%20MIBs%20Pricing%20Sheet%20Sample.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035862-BERR%20OK%20C2%20RFP%202728%20MIBS.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007243/139646/23035865-BERR%20Sample%20Service%20provider%20Contract%20MIBS%20FY2027%20MRC.docx"
@@ -420170,14 +420242,15 @@
    "state": "OK",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23060339-USAC_FCC_FORM_470_APPLICATION_270007679_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23119598-USAC_FCC_FORM_470_APPLICATION_270007679_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23119596-ALTU%20270007679%20C1%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051258-ALTU%20Attachment%20A%20Internet%20Pricing%20Sheet.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23059361-ALTU%20OK%20C1%20RFP%202728%20INT.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051263-Service%20Provider%20Contract%20FY2027%20C1.docx"
    ],
    "certified_at": "2026-12-11T14:16:28",
-   "last_modified_at": "2026-12-11T14:16:28",
+   "last_modified_at": "2026-12-25T09:54:22",
    "allowable_contract_date": "2027-01-08",
    "service_requests": [
     {
@@ -420190,6 +420263,7 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23119596-ALTU%20270007679%20C1%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051258-ALTU%20Attachment%20A%20Internet%20Pricing%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23059361-ALTU%20OK%20C1%20RFP%202728%20INT.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051263-Service%20Provider%20Contract%20FY2027%20C1.docx"
@@ -420205,6 +420279,7 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23119596-ALTU%20270007679%20C1%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051258-ALTU%20Attachment%20A%20Internet%20Pricing%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23059361-ALTU%20OK%20C1%20RFP%202728%20INT.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007679/139881/23051263-Service%20Provider%20Contract%20FY2027%20C1.docx"
@@ -422923,14 +422998,15 @@
    "state": "OK",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23060370-USAC_FCC_FORM_470_APPLICATION_270007732_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23119601-USAC_FCC_FORM_470_APPLICATION_270007732_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23119599-ALTU%20270007732%20C1%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053178-ALTUS%20%20%20Attachement%20A%20WAN%20Pricing%20Sheet.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23059421-ALTUS%20OK%20C1%20RFP%202728%20WAN.pdf.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053176-Service%20Provider%20Contract%20FY2027%20C1.docx"
    ],
    "certified_at": "2026-12-11T14:18:21",
-   "last_modified_at": "2026-12-11T14:18:21",
+   "last_modified_at": "2026-12-25T09:57:05",
    "allowable_contract_date": "2027-01-08",
    "service_requests": [
     {
@@ -422943,6 +423019,7 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23119599-ALTU%20270007732%20C1%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053178-ALTUS%20%20%20Attachement%20A%20WAN%20Pricing%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23059421-ALTUS%20OK%20C1%20RFP%202728%20WAN.pdf.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053176-Service%20Provider%20Contract%20FY2027%20C1.docx"
@@ -422958,6 +423035,7 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23119599-ALTU%20270007732%20C1%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053178-ALTUS%20%20%20Attachement%20A%20WAN%20Pricing%20Sheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23059421-ALTUS%20OK%20C1%20RFP%202728%20WAN.pdf.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007732/139881/23053176-Service%20Provider%20Contract%20FY2027%20C1.docx"
@@ -497724,13 +497802,15 @@
    "state": "HI",
    "website": "https://www.dreamhouseewabeach.org/",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23094035-USAC_FCC_FORM_470_APPLICATION_270009261_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119900-USAC_FCC_FORM_470_APPLICATION_270009261_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
    ],
    "certified_at": "2026-12-18T09:53:38",
-   "last_modified_at": "2026-12-18T09:53:38",
-   "allowable_contract_date": "2027-01-15",
+   "last_modified_at": "2026-12-25T15:26:19",
+   "allowable_contract_date": "2027-01-22",
    "service_requests": [
     {
      "id": "1",
@@ -497742,6 +497822,8 @@
      "manufacturer": "Meraki or equivalent",
      "description": "Review all details contained in this RFP to verify products, services, and quantities.Refer to this RFP and the corresponding FCC Form 470 for specific bid, procurement, and needs details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
      ]
     },
@@ -497755,6 +497837,8 @@
      "manufacturer": "Meraki or equivalent",
      "description": "Review all details contained in this RFP to verify products, services, and quantities.Refer to this RFP and the corresponding FCC Form 470 for specific bid, procurement, and needs details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
      ]
     },
@@ -497768,6 +497852,8 @@
      "manufacturer": "Meraki or equivalent",
      "description": "Review all details contained in this RFP to verify products, services, and quantities.Refer to this RFP and the corresponding FCC Form 470 for specific bid, procurement, and needs details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
      ]
     },
@@ -497781,6 +497867,8 @@
      "manufacturer": "No Preference",
      "description": "Review all details contained in this RFP to verify products, services, and quantities.Refer to this RFP and the corresponding FCC Form 470 for specific bid, procurement, and needs details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
      ]
     },
@@ -497794,6 +497882,8 @@
      "manufacturer": "Meraki or equivalent",
      "description": "Review all details contained in this RFP to verify products, services, and quantities.Refer to this RFP and the corresponding FCC Form 470 for specific bid, procurement, and needs details.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119898-QA%20Addendum%20470%20No.%20270009261.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23119895-QA%20Addendum%20No.%20270009261%20Dreamhouse%2012.25.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270009261/17025648/23093967-RFP%20FY2027%20No.%20270009261%20DreamHouse.docx"
      ]
     },
@@ -533921,6 +534011,287 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010193",
+   "funding_year": "2027",
+   "entity_name": "Liberty Christian School",
+   "applicant_type": "School",
+   "billed_entity_number": "17021106",
+   "city": "Durham",
+   "state": "NC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010193/17021106/23119461-USAC_FCC_FORM_470_APPLICATION_270010193_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-25T09:02:30",
+   "last_modified_at": "2026-12-25T09:02:30",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010194",
+   "funding_year": "2027",
+   "entity_name": "SCHOOL DISTRICT OF GREENFIELD",
+   "applicant_type": "School District",
+   "billed_entity_number": "132902",
+   "city": "GREENFIELD",
+   "state": "WI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010194/132902/23119530-USAC_FCC_FORM_470_APPLICATION_270010194_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-25T09:11:27",
+   "last_modified_at": "2026-12-25T09:11:27",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010195",
+   "funding_year": "2027",
+   "entity_name": "HIGH POINT CHRISTIAN ACADEMY",
+   "applicant_type": "School",
+   "billed_entity_number": "27891",
+   "city": "HIGH POINT",
+   "state": "NC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010195/27891/23119538-USAC_FCC_FORM_470_APPLICATION_270010195_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-25T09:14:52",
+   "last_modified_at": "2026-12-25T09:14:52",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010196",
+   "funding_year": "2027",
+   "entity_name": "CHANEY-MONGE SCHOOL DIST 88",
+   "applicant_type": "School District",
+   "billed_entity_number": "135555",
+   "city": "CREST HILL",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010196/135555/23119546-USAC_FCC_FORM_470_APPLICATION_270010196_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-25T09:21:36",
+   "last_modified_at": "2026-12-25T09:21:36",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010197",
+   "funding_year": "2027",
+   "entity_name": "DANVILLE PUBLIC LIBRARY",
+   "applicant_type": "Library",
+   "billed_entity_number": "170005",
+   "city": "DANVILLE",
+   "state": "IL",
+   "website": "www.danvillepubliclibrary.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010197/170005/23119575-USAC_FCC_FORM_470_APPLICATION_270010197_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010197/170005/23119547-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-25T09:34:12",
+   "last_modified_at": "2026-12-25T09:34:12",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010197/170005/23119547-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010198",
+   "funding_year": "2027",
+   "entity_name": "COLLETON COUNTY MEMORIAL LIBRARY-SYSTEM",
+   "applicant_type": "Library System",
+   "billed_entity_number": "127188",
+   "city": "WALTERBORO",
+   "state": "SC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010198/127188/23119569-USAC_FCC_FORM_470_APPLICATION_270010198_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010198/127188/23119550-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-25T09:33:53",
+   "last_modified_at": "2026-12-25T09:33:53",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010198/127188/23119550-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010199",
+   "funding_year": "2027",
+   "entity_name": "DORCHESTER COUNTY LIBRARY",
+   "applicant_type": "Library System",
+   "billed_entity_number": "127183",
+   "city": "SAINT GEORGE",
+   "state": "SC",
+   "website": "www.dorchesterlibrarysc.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010199/127183/23119577-USAC_FCC_FORM_470_APPLICATION_270010199_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010199/127183/23119557-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-25T09:34:31",
+   "last_modified_at": "2026-12-25T09:34:31",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010199/127183/23119557-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010200",
+   "funding_year": "2027",
+   "entity_name": "FAIRFIELD COUNTY LIBRARY",
+   "applicant_type": "Library System",
+   "billed_entity_number": "127144",
+   "city": "WINNSBORO",
+   "state": "SC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010200/127144/23119586-USAC_FCC_FORM_470_APPLICATION_270010200_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010200/127144/23119578-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-25T09:39:03",
+   "last_modified_at": "2026-12-25T09:39:03",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010200/127144/23119578-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010201",
+   "funding_year": "2027",
+   "entity_name": "KERSHAW COUNTY LIBRARY",
+   "applicant_type": "Library System",
+   "billed_entity_number": "127120",
+   "city": "CAMDEN",
+   "state": "SC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010201/127120/23119595-USAC_FCC_FORM_470_APPLICATION_270010201_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010201/127120/23119587-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-25T09:47:33",
+   "last_modified_at": "2026-12-25T09:47:33",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010201/127120/23119587-Hot%20spot%20for%20bookmobile.docx"
+     ]
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 7746,
+ "count": 7762,
  "forms": [
   {
    "number": "270000001",
@@ -71478,6 +71478,104 @@
       "https://publicdata.usac.org/EPC/Prd/Form470/270001483/145182/22727118-Appendix%20G%20Project%20Specific%20Questions.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001483/145182/23071488-Delay%20of%20Awarding%20Fiber%20RFP.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001483/145182/22727087-Fiber%20Optic%20Cable%20Infrastructure%20RFP%202026%20final.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270001484",
+   "funding_year": "2027",
+   "entity_name": "ESPERANZA CYBER CHARTER SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "16071808",
+   "city": "PHILADELPHIA",
+   "state": "PA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120390-USAC_FCC_FORM_470_APPLICATION_270001484_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+   ],
+   "certified_at": "2026-12-26T14:52:20",
+   "last_modified_at": "2026-12-26T14:52:20",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "American Power Conversion or equivalent",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Cabling",
+     "quantity": "2000",
+     "unit": "Feet",
+     "manufacturer": "Belkin",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Wireless Access Points",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Meraki",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+     ]
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Firewall Service and Components",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Barracuda",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
+     ]
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "American Power Conversion",
+     "description": "Please refer to the RFP for details.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270001484/16071808/23120382-ECCS_RFP_2027.pdf"
      ]
     }
    ]
@@ -464903,46 +465001,6 @@
    ]
   },
   {
-   "number": "270008612",
-   "funding_year": "2027",
-   "entity_name": "ST FRANCIS XAVIER SCHOOL",
-   "applicant_type": "School",
-   "billed_entity_number": "49335",
-   "city": "WILLARD",
-   "state": "OH",
-   "website": "www.sfxwillard.net",
-   "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270008612/49335/23090275-USAC_FCC_FORM_470_APPLICATION_270008612_CERTIFIED.pdf",
-   "rfp_document_urls": [],
-   "certified_at": "2026-12-17T14:40:50",
-   "last_modified_at": "2026-12-17T14:40:50",
-   "allowable_contract_date": "2027-01-14",
-   "service_requests": [
-    {
-     "id": "1",
-     "category": "Category 2",
-     "service_type": "Internal Connections",
-     "function": "Switches and Necessary Software and Licenses",
-     "quantity": "1",
-     "unit": "Each",
-     "manufacturer": "Other or equivalent",
-     "description": "Applicant is seeking bids for: 1.(1)C9200L-48P-4X-EDU  switch, or equivalent - must include all components essential to installation, operation and functionality as well as 3-yr DNA license or equivalent.2.Basic Maintenance is only needed in the event USAC deems a software/license Basic Maintenance instead of Internal Connections.Attendance at a pre-bid site visit is mandatory. Bidders that do not attend shall not be eligible to submit a proposal. Site Visit Details - January 7, 2027 and January 8, 2027 from 9:00 am to 3:00 pm. To participate in the site visit, bidders must: Confirm attendance in writing to Kevin Beeson - [redacted]. Previous experience with vendor preferred.All hardware quoted must be compatible with existing infrastructure.Bidder shall document what percentage of the item(s) cost is eligible under E-rate program guidelines.Installation costs must be listed separately from hardware costs.Any applicable fees, taxes, shipping or supplemental charges must be listed separately.The applicant reserves the right to reject bids received on or after the Allowable Contract Date. The applicant reserves the right to disqualify providers who don't offer discounted invoices.SPAM and/or automated responses will not be considered valid bid responses and will be disqualified from consideration.Potential bidders are reminded of the E-Rate program requirement to provide the Lowest Corresponding Price (LCP) to E-Rate applicants.All proposals and questions should be submitted via email to technical contact listed below.",
-     "rfp_document_urls": []
-    },
-    {
-     "id": "2",
-     "category": "Category 2",
-     "service_type": "Basic Maintenance of Internal Connections",
-     "function": "Switches",
-     "quantity": "1",
-     "unit": "Each",
-     "manufacturer": "Other or equivalent",
-     "description": "Applicant is seeking bids for: 1.(1)C9200L-48P-4X-EDU  switch, or equivalent - must include all components essential to installation, operation and functionality as well as 3-yr DNA license or equivalent.2.Basic Maintenance is only needed in the event USAC deems a software/license Basic Maintenance instead of Internal Connections.Attendance at a pre-bid site visit is mandatory. Bidders that do not attend shall not be eligible to submit a proposal. Site Visit Details - January 7, 2027 and January 8, 2027 from 9:00 am to 3:00 pm. To participate in the site visit, bidders must: Confirm attendance in writing to Kevin Beeson - [redacted]. Previous experience with vendor preferred.All hardware quoted must be compatible with existing infrastructure.Bidder shall document what percentage of the item(s) cost is eligible under E-rate program guidelines.Installation costs must be listed separately from hardware costs.Any applicable fees, taxes, shipping or supplemental charges must be listed separately.The applicant reserves the right to reject bids received on or after the Allowable Contract Date. The applicant reserves the right to disqualify providers who don't offer discounted invoices.SPAM and/or automated responses will not be considered valid bid responses and will be disqualified from consideration.Potential bidders are reminded of the E-Rate program requirement to provide the Lowest Corresponding Price (LCP) to E-Rate applicants.All proposals and questions should be submitted via email to technical contact listed below.",
-     "rfp_document_urls": []
-    }
-   ]
-  },
-  {
    "number": "270008613",
    "funding_year": "2027",
    "entity_name": "CONCORD PUBLIC SCHOOL DISTRICT",
@@ -518592,6 +518650,46 @@
    ]
   },
   {
+   "number": "270009789",
+   "funding_year": "2027",
+   "entity_name": "ST FRANCIS XAVIER SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "49335",
+   "city": "WILLARD",
+   "state": "OH",
+   "website": "www.sfxwillard.net",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009789/49335/23120074-USAC_FCC_FORM_470_APPLICATION_270009789_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-25T23:00:43",
+   "last_modified_at": "2026-12-25T23:00:43",
+   "allowable_contract_date": "2027-01-22",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "Applicant is seeking bids for: 1.(1)C9200L-48P-4X-EDU  switch, or equivalent - must include all components essential to installation, operation and functionality as well as 5-yr DNA license or equivalent.2.Basic Maintenance is only needed in the event USAC deems a software/license Basic Maintenance instead of Internal Connections.Attendance at a pre-bid site visit is mandatory. Bidders that do not attend shall not be eligible to submit a proposal. Site Visit Details - January 7, 2027 and January 8, 2027 from 9:00 am to 3:00 pm. To participate in the site visit, bidders must: Confirm attendance in writing to Kevin Beeson - [redacted]. Previous experience with vendor preferred.All hardware quoted must be compatible with existing infrastructure.Bidder shall document what percentage of the item(s) cost is eligible under E-rate program guidelines.Installation costs must be listed separately from hardware costs.Any applicable fees, taxes, shipping or supplemental charges must be listed separately.The applicant reserves the right to reject bids received on or after the Allowable Contract Date. The applicant reserves the right to disqualify providers who don't offer discounted invoices.SPAM and/or automated responses will not be considered valid bid responses and will be disqualified from consideration.Potential bidders are reminded of the E-Rate program requirement to provide the Lowest Corresponding Price (LCP) to E-Rate applicants.All proposals and questions should be submitted via email to technical contact listed below.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Basic Maintenance of Internal Connections",
+     "function": "Switches",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "Applicant is seeking bids for: 1.(1)C9200L-48P-4X-EDU  switch, or equivalent - must include all components essential to installation, operation and functionality as well as 5-yr DNA license or equivalent.2.Basic Maintenance is only needed in the event USAC deems a software/license Basic Maintenance instead of Internal Connections.Attendance at a pre-bid site visit is mandatory. Bidders that do not attend shall not be eligible to submit a proposal. Site Visit Details - January 7, 2027 and January 8, 2027 from 9:00 am to 3:00 pm. To participate in the site visit, bidders must: Confirm attendance in writing to Kevin Beeson - [redacted]. Previous experience with vendor preferred.All hardware quoted must be compatible with existing infrastructure.Bidder shall document what percentage of the item(s) cost is eligible under E-rate program guidelines.Installation costs must be listed separately from hardware costs.Any applicable fees, taxes, shipping or supplemental charges must be listed separately.The applicant reserves the right to reject bids received on or after the Allowable Contract Date. The applicant reserves the right to disqualify providers who don't offer discounted invoices.SPAM and/or automated responses will not be considered valid bid responses and will be disqualified from consideration.Potential bidders are reminded of the E-Rate program requirement to provide the Lowest Corresponding Price (LCP) to E-Rate applicants.All proposals and questions should be submitted via email to technical contact listed below.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
    "number": "270009791",
    "funding_year": "2027",
    "entity_name": "GOTHENBURG SCHOOL DISTRICT",
@@ -519873,6 +519971,35 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270009837/141630/23107244-RFP%202025_013%20Network%20Switches%20and%20Wireless%20Access%20Points.pdf"
      ]
+    }
+   ]
+  },
+  {
+   "number": "270009839",
+   "funding_year": "2027",
+   "entity_name": "ZION LUTHERAN SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "65338",
+   "city": "ALEXANDRIA",
+   "state": "MN",
+   "website": "https://zionalex.org",
+   "has_consultant": false,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009839/65338/23120084-USAC_FCC_FORM_470_APPLICATION_270009839_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T00:11:24",
+   "last_modified_at": "2026-12-26T00:11:24",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
     }
    ]
   },
@@ -534291,6 +534418,557 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270010201/127120/23119587-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010203",
+   "funding_year": "2027",
+   "entity_name": "Michigan Math and Science Academy Dequindre",
+   "applicant_type": "School",
+   "billed_entity_number": "17025729",
+   "city": "Warren,",
+   "state": "MI",
+   "website": "http://hs.mmsaonline.org/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010203/17025729/23120325-USAC_FCC_FORM_470_APPLICATION_270010203_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010203/17025729/23120066-RFP%20FY2027%20C2.IC.Watchguard%20No.%20270010203%20MMSA%20Dequindre.docx"
+   ],
+   "certified_at": "2026-12-26T11:12:27",
+   "last_modified_at": "2026-12-26T11:12:27",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "2",
+     "unit": "Each",
+     "manufacturer": "Watch Guard Technologies or equivalent",
+     "description": "Review all details contained in RFP to verify products, services and quantitiesRefer to this RFP for specific bid/procurement details & requirementsProducts should include all necessary hardware, ancillaries where applicable, each item listed should include associated eligible licenses, software, and basic maintenance and support.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010203/17025729/23120066-RFP%20FY2027%20C2.IC.Watchguard%20No.%20270010203%20MMSA%20Dequindre.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010207",
+   "funding_year": "2027",
+   "entity_name": "NEW HORIZON CENTER FOR DEVELOPMENTALLY DISABLED",
+   "applicant_type": "School",
+   "billed_entity_number": "70677",
+   "city": "CHICAGO",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010207/70677/23120115-USAC_FCC_FORM_470_APPLICATION_270010207_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T09:04:23",
+   "last_modified_at": "2026-12-26T09:04:23",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Leased Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Network management of 7 leased WAPs, leased 48-port switches, and 1 firewall capable of supporting up to 1 Gbs of internet access.  .   Onsite hours are preferred. Network includes the following; All questions and bids concerning this 470 should be directed to the person listed as technical contact and should be made ONLY via email.  A copy must be sent to the person listed as general contact.  All bids should clearly delineate any non E-Rate eligible items.  Bids that reference master contracts are preferred to ensure that all purchasing laws/requirements are met. SPI billing is preferred.",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010208",
+   "funding_year": "2027",
+   "entity_name": "SHOREWOOD SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "132886",
+   "city": "SHOREWOOD",
+   "state": "WI",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010208/132886/23120123-USAC_FCC_FORM_470_APPLICATION_270010208_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T09:08:51",
+   "last_modified_at": "2026-12-26T09:08:51",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Standalone Internet Access Service",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010210",
+   "funding_year": "2027",
+   "entity_name": "Special Education Services- MO",
+   "applicant_type": "School District",
+   "billed_entity_number": "17048011",
+   "city": "Nixa",
+   "state": "MO",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010210/17048011/23120142-USAC_FCC_FORM_470_APPLICATION_270010210_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T09:16:12",
+   "last_modified_at": "2026-12-26T09:16:12",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010211",
+   "funding_year": "2027",
+   "entity_name": "SUMTER COUNTY LIBRARY",
+   "applicant_type": "Library System",
+   "billed_entity_number": "127136",
+   "city": "SUMTER",
+   "state": "SC",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010211/127136/23120136-USAC_FCC_FORM_470_APPLICATION_270010211_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010211/127136/23120126-Hot%20spot%20for%20bookmobile.docx"
+   ],
+   "certified_at": "2026-12-26T09:15:51",
+   "last_modified_at": "2026-12-26T09:15:51",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Cellular Data Plan/Air Card Service",
+     "quantity": "1",
+     "unit": "Lines",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010211/127136/23120126-Hot%20spot%20for%20bookmobile.docx"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010212",
+   "funding_year": "2027",
+   "entity_name": "FRANKLIN PARK SCHOOL DIST 84",
+   "applicant_type": "School District",
+   "billed_entity_number": "135390",
+   "city": "FRANKLIN PARK",
+   "state": "IL",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010212/135390/23120150-USAC_FCC_FORM_470_APPLICATION_270010212_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T09:25:05",
+   "last_modified_at": "2026-12-26T09:25:05",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010214",
+   "funding_year": "2027",
+   "entity_name": "FAIRVIEW SCHOOL DIST 3 & 13",
+   "applicant_type": "School District",
+   "billed_entity_number": "134806",
+   "city": "FAIRVIEW",
+   "state": "MT",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010214/134806/23120166-USAC_FCC_FORM_470_APPLICATION_270010214_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T09:51:44",
+   "last_modified_at": "2026-12-26T09:51:44",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010215",
+   "funding_year": "2027",
+   "entity_name": "Horizon Science Academy Toledo",
+   "applicant_type": "School",
+   "billed_entity_number": "16028792",
+   "city": "Toledo",
+   "state": "OH",
+   "website": "http://www.horizontoledo.org/",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010215/16028792/23120331-USAC_FCC_FORM_470_APPLICATION_270010215_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T11:12:52",
+   "last_modified_at": "2026-12-26T11:12:52",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ruckus or equivalent",
+     "description": "(1) Each Ruckus ICX8200-C08ZP-R5 Compact 8-port managed Layer 3 Multi-Gigabit PoE++ Ethernet switch",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010216",
+   "funding_year": "2027",
+   "entity_name": "ATHENS AREA SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "126036",
+   "city": "ATHENS",
+   "state": "PA",
+   "website": "www.athensasd.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010216/126036/23120381-USAC_FCC_FORM_470_APPLICATION_270010216_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010216/126036/23120373-ATHENS%20ASD%20YR300005_CABLING_BID___xxxxx.pdf"
+   ],
+   "certified_at": "2026-12-26T14:05:52",
+   "last_modified_at": "2026-12-26T14:05:52",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "6000",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES AND OR RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/CLARIFICATIONS/ETC. BID IS PER-UNIT OF SERVICE SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC SERVICES/ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP. SERVICES AS OUTLINED IN PER-SERVICE SCOPE CABLING BID POSTED IN THIS 470 AND ON WWW.ADVANEDGESOLUTIONS.COM WEBSITE",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010216/126036/23120373-ATHENS%20ASD%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "5",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES AND OR RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/CLARIFICATIONS/ETC. BID IS PER-UNIT OF SERVICE SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC SERVICES/ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP. SERVICES AS OUTLINED IN PER-SERVICE SCOPE CABLING BID POSTED IN THIS 470 AND ON WWW.ADVANEDGESOLUTIONS.COM WEBSITE",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010216/126036/23120373-ATHENS%20ASD%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010217",
+   "funding_year": "2027",
+   "entity_name": "AVONWORTH SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "125277",
+   "city": "PITTSBURGH",
+   "state": "PA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010217/125277/23120399-USAC_FCC_FORM_470_APPLICATION_270010217_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010217/125277/23120391-AVONWORTH%20YR300005_CABLING_BID___xxxxx.pdf"
+   ],
+   "certified_at": "2026-12-26T15:37:52",
+   "last_modified_at": "2026-12-26T15:37:52",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "7000",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES SCOPES INCLUDING ALL RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/WALK THROUGH DATE, CLARIFICATIONS/ETC. BID IS PER-UNIT SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. ADDITIONALLY, A PER-SITE EXCEL WALK THROUGH DISCOVERY PROCESS SHEET AND PRICING IS ALSO INCLUDED FOR ADDITIONAL PRICING OPTIONS. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP.  MUST RESPOND AS PER BID INSTRUCTIONS TO BE CONSIDERED AN ACCEPTABLE BID PROPOSAL. ALL MANDATES ARE IDENTIFIED WITHIN BID DOCUMENTS AS IS BID RESPONSE REQUIREMENTS. DO NOT E-MAIL SCHOOL DIRECTLY AS THIS MAY DISQUALIFY YOUR BID RESPONSE!",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010217/125277/23120391-AVONWORTH%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "10",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES SCOPES INCLUDING ALL RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/WALK THROUGH DATE, CLARIFICATIONS/ETC. BID IS PER-UNIT SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. ADDITIONALLY, A PER-SITE EXCEL WALK THROUGH DISCOVERY PROCESS SHEET AND PRICING IS ALSO INCLUDED FOR ADDITIONAL PRICING OPTIONS. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP.  MUST RESPOND AS PER BID INSTRUCTIONS TO BE CONSIDERED AN ACCEPTABLE BID PROPOSAL. ALL MANDATES ARE IDENTIFIED WITHIN BID DOCUMENTS AS IS BID RESPONSE REQUIREMENTS. DO NOT E-MAIL SCHOOL DIRECTLY AS THIS MAY DISQUALIFY YOUR BID RESPONSE!",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010217/125277/23120391-AVONWORTH%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010218",
+   "funding_year": "2027",
+   "entity_name": "Community Action Marin",
+   "applicant_type": "School District",
+   "billed_entity_number": "16045225",
+   "city": "Novato",
+   "state": "CA",
+   "website": "http://www.camarin.org",
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010218/16045225/23120417-USAC_FCC_FORM_470_APPLICATION_270010218_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010218/16045225/23120408-CAM%20HS%20Inet%202027..2028.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010218/16045225/23120409-CAM%20MIBS%202027.2028.pdf"
+   ],
+   "certified_at": "2026-12-26T16:35:28",
+   "last_modified_at": "2026-12-26T16:35:28",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Managed Internal Broadband services for nine locations. RFP includes list of all equipment to be included in service.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010218/16045225/23120408-CAM%20HS%20Inet%202027..2028.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Managed Internal Broadband services for nine locations. RFP includes list of all equipment to be included in service.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010218/16045225/23120409-CAM%20MIBS%202027.2028.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010219",
+   "funding_year": "2027",
+   "entity_name": "SONOMA COMMUNITY ACTION NETWORK",
+   "applicant_type": "School District",
+   "billed_entity_number": "16045449",
+   "city": "SANTA ROSA",
+   "state": "CA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120485-USAC_FCC_FORM_470_APPLICATION_270010219_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120420-CAN%20HS%20Inet%202027..2028.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120421-CAN%20MIBS%202027.2028.pdf"
+   ],
+   "certified_at": "2026-12-26T17:24:37",
+   "last_modified_at": "2026-12-26T17:24:37",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "7",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Managed Internal Broadband services for nine locations. RFP includes list of all equipment to be included in this service.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120420-CAN%20HS%20Inet%202027..2028.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": "Managed Internal Broadband services for nine locations. RFP includes list of all equipment to be included in this service.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120420-CAN%20HS%20Inet%202027..2028.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "Managed Internal Broadband services for nine locations. RFP includes list of all equipment to be included in this service.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010219/16045449/23120421-CAN%20MIBS%202027.2028.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010220",
+   "funding_year": "2027",
+   "entity_name": "WAVERLY CITY SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "130059",
+   "city": "WAVERLY",
+   "state": "OH",
+   "website": "WWW.WAVERLY.K12.OH.US",
+   "has_consultant": false,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010220/130059/23120498-USAC_FCC_FORM_470_APPLICATION_270010220_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-26T18:30:24",
+   "last_modified_at": "2026-12-26T18:30:24",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "45",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Waverly City Schools, located in Waverly, Ohio, is seeking E-Rate Category 2 funding to upgrade its existing network infrastructure across the district. This project will improve network performance, reliability, security, and capacity to support the growing technology needs of students, teachers, and administrative staff.The district is requesting the following equipment, or equivalent:13 Cisco C9350-48HM switches28 Cisco C9350-48P switches41 stacking cables13 Cisco C9350-NM-8Y network modules1 Cisco C9350-24Y switch52 LC-SC single-mode fiber patch cables52 10Gb single-mode fiber SFP+ transceiversThese upgrades will enhance internal network connectivity, provide increased bandwidth between district facilities, and support wireless access points, instructional technology, and digital learning resources.All proposed equipment must be compatible with the districts network infrastructure and provide equivalent or greater functionality, performance, and reliability. Waverly City Schools will consider all equivalent solutions through the E-Rate competitive bidding process.Note 1: Vendor must have SPIN at the time of awarding contract.Note 2: All equipment must be new and have mfg warranty.Note 3: Cabling vendors must be insured.Note 4: Vendor must be authorized reseller of equipment mfg.Note 5: All equipment must be new. Refurbished or used is not acceptable.Note 6: All questions should be emailed to [redacted]",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Antennas, Connectors, and Related Components",
+     "quantity": "150",
+     "unit": "Each",
+     "manufacturer": "Cisco Systems or equivalent",
+     "description": "Waverly City Schools, located in Waverly, Ohio, is seeking E-Rate Category 2 funding to upgrade its existing network infrastructure across the district. This project will improve network performance, reliability, security, and capacity to support the growing technology needs of students, teachers, and administrative staff.The district is requesting the following equipment, or equivalent:13 Cisco C9350-48HM switches28 Cisco C9350-48P switches41 stacking cables13 Cisco C9350-NM-8Y network modules1 Cisco C9350-24Y switch52 LC-SC single-mode fiber patch cables52 10Gb single-mode fiber SFP+ transceiversThese upgrades will enhance internal network connectivity, provide increased bandwidth between district facilities, and support wireless access points, instructional technology, and digital learning resources.All proposed equipment must be compatible with the districts network infrastructure and provide equivalent or greater functionality, performance, and reliability. Waverly City Schools will consider all equivalent solutions through the E-Rate competitive bidding process.Note 1: Vendor must have SPIN at the time of awarding contract.Note 2: All equipment must be new and have mfg warranty.Note 3: Cabling vendors must be insured.Note 4: Vendor must be authorized reseller of equipment mfg.Note 5: All equipment must be new. Refurbished or used is not acceptable.Note 6: All questions should be emailed to [redacted]",
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010221",
+   "funding_year": "2027",
+   "entity_name": "BRAGGS PUBLIC SCHOOL",
+   "applicant_type": "School District",
+   "billed_entity_number": "225621",
+   "city": "BRAGGS",
+   "state": "OK",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120512-USAC_FCC_FORM_470_APPLICATION_270010221_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
+   ],
+   "certified_at": "2026-12-26T20:42:15",
+   "last_modified_at": "2026-12-26T20:42:15",
+   "allowable_contract_date": "2027-01-23",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR MORE DETAILS. \tCost allocate any ineligible charges.\tPlease price installation & configuration separate from the devices.\tOn the line item for Network Drops, the cost of the tangible cabling and related items must be priced separately from the installation of the network drops. \tAll bids must be sent to [redacted] by 11:59 PM on or before January 25, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "20",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR MORE DETAILS. \tCost allocate any ineligible charges.\tPlease price installation & configuration separate from the devices.\tOn the line item for Network Drops, the cost of the tangible cabling and related items must be priced separately from the installation of the network drops. \tAll bids must be sent to [redacted] by 11:59 PM on or before January 25, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "5",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR MORE DETAILS. \tCost allocate any ineligible charges.\tPlease price installation & configuration separate from the devices.\tOn the line item for Network Drops, the cost of the tangible cabling and related items must be priced separately from the installation of the network drops. \tAll bids must be sent to [redacted] by 11:59 PM on or before January 25, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "PLEASE SEE THE ATTACHED RFP FOR MORE DETAILS. \tCost allocate any ineligible charges.\tPlease price installation & configuration separate from the devices.\tOn the line item for Network Drops, the cost of the tangible cabling and related items must be priced separately from the installation of the network drops. \tAll bids must be sent to [redacted] by 11:59 PM on or before January 25, 2027.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
      ]
     }
    ]

@@ -1,6 +1,6 @@
 {
  "funding_year": "2027",
- "count": 7762,
+ "count": 7765,
  "forms": [
   {
    "number": "270000001",
@@ -66430,39 +66430,6 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270001388/141453/22783429-RFP%20270001388_Addendum%201_M%20and%20C%20Error.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270001388/141453/22779753-RFP%20270001388_Final.pdf"
-     ]
-    }
-   ]
-  },
-  {
-   "number": "270001389",
-   "funding_year": "2027",
-   "entity_name": "SANKOFA FREEDOM ACADEMY CHARTER SCHOOL",
-   "applicant_type": "School",
-   "billed_entity_number": "16057622",
-   "city": "PHILADELPHIA",
-   "state": "PA",
-   "website": null,
-   "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270001389/16057622/22756268-USAC_FCC_FORM_470_APPLICATION_270001389_CERTIFIED.pdf",
-   "rfp_document_urls": [
-    "https://publicdata.usac.org/EPC/Prd/Form470/270001389/16057622/22753733-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf"
-   ],
-   "certified_at": "2026-10-15T11:40:18",
-   "last_modified_at": "2026-10-15T11:40:18",
-   "allowable_contract_date": "2026-11-12",
-   "service_requests": [
-    {
-     "id": "1",
-     "category": "Category 1",
-     "service_type": "Data Transmission and/or Internet Access",
-     "function": "Internet Access and Data Transmission Service",
-     "quantity": "1",
-     "unit": "Each",
-     "manufacturer": null,
-     "description": null,
-     "rfp_document_urls": [
-      "https://publicdata.usac.org/EPC/Prd/Form470/270001389/16057622/22753733-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf"
      ]
     }
    ]
@@ -251922,13 +251889,14 @@
    "state": "SD",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039928-USAC_FCC_FORM_470_APPLICATION_270004801_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23120877-USAC_FCC_FORM_470_APPLICATION_270004801_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039797-C1%20Meade%20FY2027%20Pricing%20Form.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23120875-C1%20Meade%20FY2027%20RFP%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039795-C1%20Meade%20FY2027%20RFP.pdf"
    ],
    "certified_at": "2026-12-08T16:58:38",
-   "last_modified_at": "2026-12-08T16:58:38",
+   "last_modified_at": "2026-12-27T16:49:37",
    "allowable_contract_date": "2027-01-05",
    "service_requests": [
     {
@@ -251942,6 +251910,7 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039797-C1%20Meade%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23120875-C1%20Meade%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039795-C1%20Meade%20FY2027%20RFP.pdf"
      ]
     },
@@ -251956,6 +251925,7 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039797-C1%20Meade%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23120875-C1%20Meade%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039795-C1%20Meade%20FY2027%20RFP.pdf"
      ]
     },
@@ -251970,6 +251940,7 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039797-C1%20Meade%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23120875-C1%20Meade%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004801/134311/23039795-C1%20Meade%20FY2027%20RFP.pdf"
      ]
     }
@@ -252576,13 +252547,14 @@
    "state": "MN",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23039210-USAC_FCC_FORM_470_APPLICATION_270004812_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23120874-USAC_FCC_FORM_470_APPLICATION_270004812_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037130-C1%20Sebeka%20FY2027%20Pricing%20Form.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23120872-C1%20Sebeka%20FY2027%20RFP%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037128-C1%20Sebeka%20FY2027%20RFP.pdf"
    ],
    "certified_at": "2026-12-08T15:42:52",
-   "last_modified_at": "2026-12-08T15:42:52",
+   "last_modified_at": "2026-12-27T16:48:07",
    "allowable_contract_date": "2027-01-05",
    "service_requests": [
     {
@@ -252596,6 +252568,7 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037130-C1%20Sebeka%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23120872-C1%20Sebeka%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037128-C1%20Sebeka%20FY2027%20RFP.pdf"
      ]
     },
@@ -252610,6 +252583,7 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037130-C1%20Sebeka%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23120872-C1%20Sebeka%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270004812/133960/23037128-C1%20Sebeka%20FY2027%20RFP.pdf"
      ]
     }
@@ -280392,13 +280366,14 @@
    "state": "IL",
    "website": "www.calumetcitypl.org",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23067934-USAC_FCC_FORM_470_APPLICATION_270005294_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120853-USAC_FCC_FORM_470_APPLICATION_270005294_CERTIFIED.pdf",
    "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
    ],
    "certified_at": "2026-12-14T14:29:20",
-   "last_modified_at": "2026-12-14T14:29:20",
+   "last_modified_at": "2026-12-27T14:54:27",
    "allowable_contract_date": "2027-01-11",
    "service_requests": [
     {
@@ -280411,6 +280386,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280425,6 +280401,7 @@
      "manufacturer": "Fortinet",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280439,6 +280416,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280453,6 +280431,7 @@
      "manufacturer": "Fortinet",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280467,6 +280446,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280481,6 +280461,7 @@
      "manufacturer": "Fortinet",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280495,6 +280476,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280509,6 +280491,7 @@
      "manufacturer": "Fortinet",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280523,6 +280506,7 @@
      "manufacturer": "Fortinet or equivalent",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280537,6 +280521,7 @@
      "manufacturer": "Fortinet",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280551,6 +280536,7 @@
      "manufacturer": "No Preference",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280565,6 +280551,7 @@
      "manufacturer": "No Preference",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280579,6 +280566,7 @@
      "manufacturer": "No Preference",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280593,6 +280581,7 @@
      "manufacturer": "No Preference",
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -280607,6 +280596,7 @@
      "manufacturer": null,
      "description": "Calumet City Public Library is seeking proposals for one turnkey Category Two network upgrade. The project covers a next-generation firewall (1), PoE network switches (3), Wi-Fi 7 wireless access points (8 indoor and 1 outdoor), and the licensing, support and optics that go with them. Installation and configuration of all equipment are required, and equipment must be pre-staged before deployment. The project also includes 39 Category 6 structured cabling drops: 9 for access points, 12 in the multimedia room and 18 rewired in the lab. The specified equipment is Fortinet, and functionally equivalent equipment will be accepted.The project will go to one bidder for the entire scope, and partial bids will not be accepted. Bidders must price every line item on the pricing worksheet. Installation and configuration must be priced on separate lines, and any ineligible components, such as UTP security subscriptions, must be cost-allocated. There will be no pre-bid meeting or site visit.Please see RFP document for all details related to this soliciation.",
      "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23120851-Calumet_City_Public_Library_FY2027_C2_Addendum_No_1.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065902-FY27%20Calumet%20City%20Public%20Library%20Cat2%20Pricing%20Worksheet.xlsx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270005294/135498/23065901-FY27%20Calumet%20City%20Public%20Library%20Cat2%20RFP.pdf"
      ]
@@ -346814,13 +346804,14 @@
    "state": "SD",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041329-USAC_FCC_FORM_470_APPLICATION_270006458_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23120871-USAC_FCC_FORM_470_APPLICATION_270006458_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041265-C2%20Harrisburg%20FY2027%20Pricing%20Form.xlsx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23120869-C2%20Harrisburg%20FY2027%20RFP%20Addendum%201.pdf",
     "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041264-C2%20Harrisburg%20FY2027%20RFP.pdf"
    ],
    "certified_at": "2026-12-08T18:11:06",
-   "last_modified_at": "2026-12-08T18:11:06",
+   "last_modified_at": "2026-12-27T16:46:09",
    "allowable_contract_date": "2027-01-05",
    "service_requests": [
     {
@@ -346834,6 +346825,7 @@
      "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.All communication must be by email to [redacted], with a copy to [redacted], for documentation purposes. No phone calls or text messages. The applicant is not accepting product demonstrations.Clarifying questions are due by 12/22/2026 at 9:00 am applicant time. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/7/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041265-C2%20Harrisburg%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23120869-C2%20Harrisburg%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041264-C2%20Harrisburg%20FY2027%20RFP.pdf"
      ]
     },
@@ -346848,6 +346840,7 @@
      "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.All communication must be by email to [redacted], with a copy to [redacted], for documentation purposes. No phone calls or text messages. The applicant is not accepting product demonstrations.Clarifying questions are due by 12/22/2026 at 9:00 am applicant time. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/7/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041265-C2%20Harrisburg%20FY2027%20Pricing%20Form.xlsx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23120869-C2%20Harrisburg%20FY2027%20RFP%20Addendum%201.pdf",
       "https://publicdata.usac.org/EPC/Prd/Form470/270006458/134078/23041264-C2%20Harrisburg%20FY2027%20RFP.pdf"
      ]
     }
@@ -360406,13 +360399,14 @@
    "state": "PA",
    "website": "www.westernwayne.org",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23053781-USAC_FCC_FORM_470_APPLICATION_270006656_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120838-USAC_FCC_FORM_470_APPLICATION_270006656_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
    ],
    "certified_at": "2026-12-10T13:30:57",
-   "last_modified_at": "2026-12-10T13:30:57",
+   "last_modified_at": "2026-12-27T14:41:34",
    "allowable_contract_date": "2027-01-07",
    "service_requests": [
     {
@@ -360426,7 +360420,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360440,7 +360435,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360454,7 +360450,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360468,7 +360465,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360482,7 +360480,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360496,7 +360495,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360510,7 +360510,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360524,7 +360525,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360538,7 +360540,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360552,7 +360555,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -360566,7 +360570,8 @@
      "description": "Western Wayne School District is seeking bids for Category Two internal connections equipment, as detailed in the attached RFP and Category 2 Pricing Worksheet. All modules, transceivers, supervisor engines, and power supplies are requested under the \"Antennas, Connectors, and Related Components\" function on this Form 470. Switch chassis, switches, and required software licensing are requested under \"Switches and Necessary Software and Licenses.\"Manufacturers and models are listed for reference only. Bids for functionally equivalent equipment will be considered, and vendors proposing alternatives must include full technical specifications. Partial bids will not be accepted. No pre-bid meeting or site visit will be held. Vendors must respond using the RFP and Pricing Worksheet, and all questions must be submitted in writing to the RFP contacts. Pricing must comply with Lowest Corresponding Price requirements. Price of eligible products and services will be the most heavily weighted evaluation factor.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051127-Western%20Wayne%20SD%20FY2027%20C2%20Pricing%20Worksheet.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23051123-Western%20Wayne%20SD%20FY2027%20C2%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006656/125987/23120836-Western_Wayne_SD_FY2027_C2_No_Questions_Notice.pdf"
      ]
     }
    ]
@@ -362536,13 +362541,14 @@
    "state": "MO",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069462-USAC_FCC_FORM_470_APPLICATION_270006682_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120850-USAC_FCC_FORM_470_APPLICATION_270006682_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
    ],
    "certified_at": "2026-12-14T15:51:37",
-   "last_modified_at": "2026-12-14T15:51:37",
+   "last_modified_at": "2026-12-27T14:49:09",
    "allowable_contract_date": "2027-01-11",
    "service_requests": [
     {
@@ -362556,7 +362562,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362570,7 +362577,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362584,7 +362592,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362598,7 +362607,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362612,7 +362622,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362626,7 +362637,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362640,7 +362652,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362654,7 +362667,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -362668,7 +362682,8 @@
      "description": "Nixa School District R-2 (BEN 137497) is requesting sealed competitive proposals for FY2027 Category Two internal connections: Ruckus ICX Layer 3 Premium licenses for existing ICX7550, ICX7650 and ICX8200 switches; three new Ruckus ICX7550-24F fiber switches with Layer 3 Premium licenses; five Ruckus R650 indoor wireless access points; and Tripp Lite rackmount UPS units supporting eligible network equipment. Functionally equivalent makes and models will be accepted. Bidders must price every line item, and partial bids will be rejected. One vendor will receive the entire project.This is a SEALED BID. Proposals will be accepted only by mail or hand delivery to Technology Services, Nixa School District R-2, 1375 W Baldwin Blvd, Nixa, MO 65714. Proposals sent by email, fax or any other electronic method will be rejected. Each sealed package must include five printed copies, a USB drive with a PDF of the full proposal, and the completed pricing worksheet.See RFP for all details related to this soliciation.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069178-Nixa%20SD%20R_2%20FY2027%20C2%20Pricing%20Worksheet%20_%20Form%20470%20270006682.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23069177-Nixa%20SD%20R_2%20FY2027%20C2%20RFP%20_%20Form%20470%20270006682.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270006682/137497/23120848-Nixa_SD_R_2_FY2027_C2_No_Questions_Notice.pdf"
      ]
     }
    ]
@@ -392178,13 +392193,14 @@
    "state": "GA",
    "website": "https://www.colquitt.k12.ga.us",
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23065431-USAC_FCC_FORM_470_APPLICATION_270007185_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23120856-USAC_FCC_FORM_470_APPLICATION_270007185_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064608-Colquitt%20FY2027%20C2%20Aruba%20License%20Pricing%20Workbook.xlsx",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23120854-Colquitt_FY2027_C2_Aruba_License_Addendum_No_1.pdf"
    ],
    "certified_at": "2026-12-14T10:41:48",
-   "last_modified_at": "2026-12-14T10:41:48",
+   "last_modified_at": "2026-12-27T15:03:59",
    "allowable_contract_date": "2027-01-11",
    "service_requests": [
     {
@@ -392198,7 +392214,8 @@
      "description": "Colquitt County School District requests pricing for HPE Aruba Networking Central AP Foundation subscription licenses (or functionally equivalent licenses) for 525 existing Aruba AP-515 access points. This procurement is for licenses only. Proposals that include access point hardware, or hardware bundled with licenses at one combined cost, will be disqualified. Advanced-tier licenses and installation labor are not requested.Vendors should price two alternate terms, each covering the full 525 licenses as a single one-time charge: Option A for a 3-year term (Q9Y59AAE) and Option B for a 5-year term (Q9Y60AAE). The District will award only one option. See RFP for all details relating to this solication.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064608-Colquitt%20FY2027%20C2%20Aruba%20License%20Pricing%20Workbook.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23120854-Colquitt_FY2027_C2_Aruba_License_Addendum_No_1.pdf"
      ]
     },
     {
@@ -392212,7 +392229,8 @@
      "description": "Colquitt County School District requests pricing for HPE Aruba Networking Central AP Foundation subscription licenses (or functionally equivalent licenses) for 525 existing Aruba AP-515 access points. This procurement is for licenses only. Proposals that include access point hardware, or hardware bundled with licenses at one combined cost, will be disqualified. Advanced-tier licenses and installation labor are not requested.Vendors should price two alternate terms, each covering the full 525 licenses as a single one-time charge: Option A for a 3-year term (Q9Y59AAE) and Option B for a 5-year term (Q9Y60AAE). The District will award only one option. See RFP for all details relating to this solication.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064608-Colquitt%20FY2027%20C2%20Aruba%20License%20Pricing%20Workbook.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23120854-Colquitt_FY2027_C2_Aruba_License_Addendum_No_1.pdf"
      ]
     },
     {
@@ -392226,7 +392244,8 @@
      "description": "Colquitt County School District requests pricing for HPE Aruba Networking Central AP Foundation subscription licenses (or functionally equivalent licenses) for 525 existing Aruba AP-515 access points. This procurement is for licenses only. Proposals that include access point hardware, or hardware bundled with licenses at one combined cost, will be disqualified. Advanced-tier licenses and installation labor are not requested.Vendors should price two alternate terms, each covering the full 525 licenses as a single one-time charge: Option A for a 3-year term (Q9Y59AAE) and Option B for a 5-year term (Q9Y60AAE). The District will award only one option. See RFP for all details relating to this solication.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064608-Colquitt%20FY2027%20C2%20Aruba%20License%20Pricing%20Workbook.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23064597-Colquitt%20FY2027%20C2%20Aruba%20License%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007185/127526/23120854-Colquitt_FY2027_C2_Aruba_License_Addendum_No_1.pdf"
      ]
     }
    ]
@@ -412612,13 +412631,14 @@
    "state": "CO",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23053829-USAC_FCC_FORM_470_APPLICATION_270007558_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23120841-USAC_FCC_FORM_470_APPLICATION_270007558_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051213-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20Pricing%20Workbook.xlsx",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051209-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20RFP.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051209-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23120839-Centennial_SD_R_1_FY2027_Internet_Access_No_Questions_Notice.pdf"
    ],
    "certified_at": "2026-12-10T13:34:40",
-   "last_modified_at": "2026-12-10T13:34:40",
+   "last_modified_at": "2026-12-27T14:42:55",
    "allowable_contract_date": "2027-01-07",
    "service_requests": [
     {
@@ -412632,7 +412652,8 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051213-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20Pricing%20Workbook.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051209-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23051209-Centennial%20SD%20R_1%20FY2027%20Internet%20Access%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007558/142400/23120839-Centennial_SD_R_1_FY2027_Internet_Access_No_Questions_Notice.pdf"
      ]
     }
    ]
@@ -419331,13 +419352,14 @@
    "state": "CA",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076423-USAC_FCC_FORM_470_APPLICATION_270007654_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23120847-USAC_FCC_FORM_470_APPLICATION_270007654_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076255-FY27%20Hot%20Springs%20C1%20Price%20Workbook%20IA%20and%20Transport.xlsx",
-    "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23120845-Hot_Springs_FY2027_Internet_and_Transport_No_Questions_Notice.pdf"
    ],
    "certified_at": "2026-12-15T16:13:01",
-   "last_modified_at": "2026-12-15T16:13:01",
+   "last_modified_at": "2026-12-27T14:47:24",
    "allowable_contract_date": "2027-01-12",
    "service_requests": [
     {
@@ -419351,7 +419373,8 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076255-FY27%20Hot%20Springs%20C1%20Price%20Workbook%20IA%20and%20Transport.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23120845-Hot_Springs_FY2027_Internet_and_Transport_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -419365,7 +419388,8 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076255-FY27%20Hot%20Springs%20C1%20Price%20Workbook%20IA%20and%20Transport.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23120845-Hot_Springs_FY2027_Internet_and_Transport_No_Questions_Notice.pdf"
      ]
     },
     {
@@ -419379,7 +419403,8 @@
      "description": null,
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076255-FY27%20Hot%20Springs%20C1%20Price%20Workbook%20IA%20and%20Transport.xlsx",
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23076246-FY27%20Hot%20Springs%20Internet%20and%20Transport%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007654/143843/23120845-Hot_Springs_FY2027_Internet_and_Transport_No_Questions_Notice.pdf"
      ]
     }
    ]
@@ -428124,14 +428149,15 @@
    "state": "OH",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116927-USAC_FCC_FORM_470_APPLICATION_270007805_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120835-USAC_FCC_FORM_470_APPLICATION_270007805_CERTIFIED.pdf",
    "rfp_document_urls": [
     "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
     "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
    ],
    "certified_at": "2026-12-19T16:55:07",
-   "last_modified_at": "2026-12-23T14:43:04",
+   "last_modified_at": "2026-12-27T13:33:21",
    "allowable_contract_date": "2027-01-16",
    "service_requests": [
     {
@@ -428145,6 +428171,7 @@
      "description": "Horizon Science Academy Lorain (BEN 16057204) seeks bids for FY2027 Cat 2 Internal Connections across two Lorain, OH sites:1.\tMain Bldg (760 Tower Blvd.): Itemized network equipment & installation (functional equivalents accepted).  2.\tAnnex Bldg (2140 E. 36th St.): Turnkey Cat 6/6A cabling redo, closet hardware, certification & optional edge gear (quantities measured on-site).Requirements (see RFP 2027.470.HSA Lorain.C2):\tRecommended Site Visit: Jan 12 or Jan 14, 2027 at 10:00 AM EST (or request approved virtual/alt consult >=5 business days before ACD). RSVP: [redacted] & [redacted].  \tSite Visit Meet at:  760 Tower Blvd., Lorain, OH 44052  General Office\tBid Format: Submit PDF proposal + unlocked Excel worksheet (RFP FY2027 Vendor Bid Worksheet HSA Lorain.xlsx), itemized by site with 0%-100% E-Rate eligibility. Valid SPIN & SPI/BEAR required.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
      ]
@@ -428160,6 +428187,7 @@
      "description": "Horizon Science Academy Lorain (BEN 16057204) seeks bids for FY2027 Cat 2 Internal Connections across two Lorain, OH sites:1.\tMain Bldg (760 Tower Blvd.): Itemized network equipment & installation (functional equivalents accepted).  2.\tAnnex Bldg (2140 E. 36th St.): Turnkey Cat 6/6A cabling redo, closet hardware, certification & optional edge gear (quantities measured on-site).Requirements (see RFP 2027.470.HSA Lorain.C2):\tRecommended Site Visit: Jan 12 or Jan 14, 2027 at 10:00 AM EST (or request approved virtual/alt consult >=5 business days before ACD). RSVP: [redacted] & [redacted].  \tSite Visit Meet at:  760 Tower Blvd., Lorain, OH 44052  General Office\tBid Format: Submit PDF proposal + unlocked Excel worksheet (RFP FY2027 Vendor Bid Worksheet HSA Lorain.xlsx), itemized by site with 0%-100% E-Rate eligibility. Valid SPIN & SPI/BEAR required.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
      ]
@@ -428175,6 +428203,7 @@
      "description": "Horizon Science Academy Lorain (BEN 16057204) seeks bids for FY2027 Cat 2 Internal Connections across two Lorain, OH sites:1.\tMain Bldg (760 Tower Blvd.): Itemized network equipment & installation (functional equivalents accepted).  2.\tAnnex Bldg (2140 E. 36th St.): Turnkey Cat 6/6A cabling redo, closet hardware, certification & optional edge gear (quantities measured on-site).Requirements (see RFP 2027.470.HSA Lorain.C2):\tRecommended Site Visit: Jan 12 or Jan 14, 2027 at 10:00 AM EST (or request approved virtual/alt consult >=5 business days before ACD). RSVP: [redacted] & [redacted].  \tSite Visit Meet at:  760 Tower Blvd., Lorain, OH 44052  General Office\tBid Format: Submit PDF proposal + unlocked Excel worksheet (RFP FY2027 Vendor Bid Worksheet HSA Lorain.xlsx), itemized by site with 0%-100% E-Rate eligibility. Valid SPIN & SPI/BEAR required.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
      ]
@@ -428190,6 +428219,7 @@
      "description": "Horizon Science Academy Lorain (BEN 16057204) seeks bids for FY2027 Cat 2 Internal Connections across two Lorain, OH sites:1.\tMain Bldg (760 Tower Blvd.): Itemized network equipment & installation (functional equivalents accepted).  2.\tAnnex Bldg (2140 E. 36th St.): Turnkey Cat 6/6A cabling redo, closet hardware, certification & optional edge gear (quantities measured on-site).Requirements (see RFP 2027.470.HSA Lorain.C2):\tRecommended Site Visit: Jan 12 or Jan 14, 2027 at 10:00 AM EST (or request approved virtual/alt consult >=5 business days before ACD). RSVP: [redacted] & [redacted].  \tSite Visit Meet at:  760 Tower Blvd., Lorain, OH 44052  General Office\tBid Format: Submit PDF proposal + unlocked Excel worksheet (RFP FY2027 Vendor Bid Worksheet HSA Lorain.xlsx), itemized by site with 0%-100% E-Rate eligibility. Valid SPIN & SPI/BEAR required.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
      ]
@@ -428205,6 +428235,7 @@
      "description": "Horizon Science Academy Lorain (BEN 16057204) seeks bids for FY2027 Cat 2 Internal Connections across two Lorain, OH sites:1.\tMain Bldg (760 Tower Blvd.): Itemized network equipment & installation (functional equivalents accepted).  2.\tAnnex Bldg (2140 E. 36th St.): Turnkey Cat 6/6A cabling redo, closet hardware, certification & optional edge gear (quantities measured on-site).Requirements (see RFP 2027.470.HSA Lorain.C2):\tRecommended Site Visit: Jan 12 or Jan 14, 2027 at 10:00 AM EST (or request approved virtual/alt consult >=5 business days before ACD). RSVP: [redacted] & [redacted].  \tSite Visit Meet at:  760 Tower Blvd., Lorain, OH 44052  General Office\tBid Format: Submit PDF proposal + unlocked Excel worksheet (RFP FY2027 Vendor Bid Worksheet HSA Lorain.xlsx), itemized by site with 0%-100% E-Rate eligibility. Valid SPIN & SPI/BEAR required.",
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23116925-2027%20FRP%20Q%20and%20A%20470%20No.%20270007805%20HSA%20Lorain.docx",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23120833-QA%20Clarification%20No.%20270007805%20HSA%20Lorain%2012.27.26.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100183-RFP%20FY2027%20No.%20270007805%20HSA%20Lorain.docx",
       "https://publicdata.usac.org/EPC/Prd/Form470/270007805/16057204/23100196-RFP%20FY2027%20Vendor%20Bid%20Worksheet%20HSA%20Lorain.xlsx"
      ]
@@ -428948,12 +428979,13 @@
    "state": "PA",
    "website": null,
    "has_consultant": true,
-   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23055600-USAC_FCC_FORM_470_APPLICATION_270007820_CERTIFIED.pdf",
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23120844-USAC_FCC_FORM_470_APPLICATION_270007820_CERTIFIED.pdf",
    "rfp_document_urls": [
-    "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23055529-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf"
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23055529-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23120842-Sankofa_Freedom_Academy_FY2027_Internet_Access_No_Questions_Notice.pdf"
    ],
    "certified_at": "2026-12-10T16:06:36",
-   "last_modified_at": "2026-12-10T16:06:36",
+   "last_modified_at": "2026-12-27T14:45:38",
    "allowable_contract_date": "2027-01-07",
    "service_requests": [
     {
@@ -428966,7 +428998,8 @@
      "manufacturer": null,
      "description": null,
      "rfp_document_urls": [
-      "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23055529-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf"
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23055529-FY27%20Sankofa%20Freedom%20Academy%20Internet%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270007820/16057622/23120842-Sankofa_Freedom_Academy_FY2027_Internet_Access_No_Questions_Notice.pdf"
      ]
     }
    ]
@@ -498956,6 +498989,83 @@
    ]
   },
   {
+   "number": "270009287",
+   "funding_year": "2027",
+   "entity_name": "LAKE OF THE WOODS SCHOOL DISTRICT",
+   "applicant_type": "School District",
+   "billed_entity_number": "205161",
+   "city": "BAUDETTE",
+   "state": "MN",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120991-USAC_FCC_FORM_470_APPLICATION_270009287_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120981-C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20RFP.pdf",
+    "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120982-Required%20C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20Pricing%20Form.xlsx"
+   ],
+   "certified_at": "2026-12-27T19:36:50",
+   "last_modified_at": "2026-12-27T19:36:50",
+   "allowable_contract_date": "2027-01-24",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "55",
+     "unit": "Each",
+     "manufacturer": "Ruckus or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/11/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/25/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.A site visit is optional and recommended. Schedule it by emailing [redacted] (cc [redacted]) and complete it by the clarifying questions deadline.Maps and floor plans will not be posted publicly. They will be provided to any interested bidder on request or at the site visit.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120981-C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120982-Required%20C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Controllers and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Ruckus or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/11/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/25/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.A site visit is optional and recommended. Schedule it by emailing [redacted] (cc [redacted]) and complete it by the clarifying questions deadline.Maps and floor plans will not be posted publicly. They will be provided to any interested bidder on request or at the site visit.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120981-C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120982-Required%20C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Firewall Service, Components, and Necessary Software and Licenses",
+     "quantity": "1",
+     "unit": "Each",
+     "manufacturer": "Fortinet or equivalent",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/11/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/25/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.A site visit is optional and recommended. Schedule it by emailing [redacted] (cc [redacted]) and complete it by the clarifying questions deadline.Maps and floor plans will not be posted publicly. They will be provided to any interested bidder on request or at the site visit.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120981-C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120982-Required%20C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "500",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "All bids must be emailed to [redacted] with the attached pricing form.Bids not sent to this email address will be disqualified.Interested bidders must review the RFP attached to this Form 470 for the full scope of the project, bid submission requirements and timelines.Clarifying questions are due by 1/11/2027 at 9:00 am applicant time to the appropriate contacts identified in the RFP. Answers will be posted to this Form 470 in a Q&A addendum available to all bidders. Bids are due by 1/25/2027 at 9:00 am applicant time to [redacted] a manufacturer or model is listed, equivalent products will be considered. The applicant is not accepting product demonstrations.A site visit is optional and recommended. Schedule it by emailing [redacted] (cc [redacted]) and complete it by the clarifying questions deadline.Maps and floor plans will not be posted publicly. They will be provided to any interested bidder on request or at the site visit.Requests to consider products or services not included on this Form 470 will not be considered legitimate inquiries or proposals. Questions asking for information already in the Form 470 or RFP will not be answered. Spam, robotic, generic and encyclopedic responses will not be considered legitimate bid inquiries or proposals and will be disqualified.Discounted billing: Bidders must be willing to provide E-rate discounted billing (FCC Form 474, SPI invoicing) if the applicant requests it.",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120981-C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20RFP.pdf",
+      "https://publicdata.usac.org/EPC/Prd/Form470/270009287/205161/23120982-Required%20C2%20Lake%20of%20the%20Woods%20MN%20FY2027%20Pricing%20Form.xlsx"
+     ]
+    }
+   ]
+  },
+  {
    "number": "270009288",
    "funding_year": "2027",
    "entity_name": "SHIDLER INDEP SCHOOL DIST 11",
@@ -534970,6 +535080,165 @@
      "rfp_document_urls": [
       "https://publicdata.usac.org/EPC/Prd/Form470/270010221/225621/23120504-RFPBraggsYear30.pdf"
      ]
+    }
+   ]
+  },
+  {
+   "number": "270010222",
+   "funding_year": "2027",
+   "entity_name": "LENAPE AREA VOCATIONAL TECHNICAL SCHOOL",
+   "applicant_type": "School",
+   "billed_entity_number": "17533",
+   "city": "FORD CITY",
+   "state": "PA",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010222/17533/23120794-USAC_FCC_FORM_470_APPLICATION_270010222_CERTIFIED.pdf",
+   "rfp_document_urls": [
+    "https://publicdata.usac.org/EPC/Prd/Form470/270010222/17533/23120786-LENAPE%20YR300005_CABLING_BID___xxxxx.pdf"
+   ],
+   "certified_at": "2026-12-27T11:32:29",
+   "last_modified_at": "2026-12-27T11:32:29",
+   "allowable_contract_date": "2027-01-24",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "6000",
+     "unit": "Feet",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES SCOPES INCLUDING ALL RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/WALK THROUGH DATE, CLARIFICATIONS/ETC. BID IS PER-UNIT SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. ADDITIONALLY, A PER-SITE EXCEL WALK THROUGH DISCOVERY PROCESS SHEET AND PRICING IS ALSO INCLUDED FOR ADDITIONAL PRICING OPTIONS. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP.  MUST RESPOND AS PER BID INSTRUCTIONS TO BE CONSIDERED AN ACCEPTABLE BID PROPOSAL. ALL MANDATES ARE IDENTIFIED WITHIN BID DOCUMENTS AS IS BID RESPONSE REQUIREMENTS. DO NOT E-MAIL SCHOOL DIRECTLY AS THIS MAY DISQUALIFY YOUR BID RESPONSE!",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010222/17533/23120786-LENAPE%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Racks",
+     "quantity": "6",
+     "unit": "Each",
+     "manufacturer": "Other or equivalent",
+     "description": "BID FOR NUMEROUS TURN KEY CABLING SERVICES SCOPES INCLUDING ALL RELATED COMPONENTS AS DEFINED IN RFP. ALL SPECS/REQUIREMENTS OF ITEMS AND SERVICES REQUEST ARE OUTLINED IN THE 470 BID DOCS ATTACHMENTS AREA AND AT THE WWW.ADVANEDGESOLUTIONS.COM WEB SITE UNDER E-RATE BID OPPORTUNITIES.  NOTE THAT POTENTIAL RESPONDENTS ARE RESPONSIBLE FOR MONITORING THESE SITES FOR ANY POTENTIAL ADDENDUMS/SCHEDULE CHANGES/WALK THROUGH DATE, CLARIFICATIONS/ETC. BID IS PER-UNIT SCOPE PRICING WITH OPPORTUNITY TO PROVIDE QUANTITY DISCOUNTING. ADDITIONALLY, A PER-SITE EXCEL WALK THROUGH DISCOVERY PROCESS SHEET AND PRICING IS ALSO INCLUDED FOR ADDITIONAL PRICING OPTIONS. SCHOOL HAS THE OPTION OF AWARDING ITEMS IN PART OR AS A WHOLE TO MORE THAT ONE VENDOR.  AWARDED PROPOSALS WILL BE EXTENDED AGAINST DESIRED QUANTITIES OF SPECIFIC ITEMS AT THE TIME OF SUBMITTING THE 471. NOTE THAT THE DEADLINE POSTED ON THE RFP DOCUMENTS IS THE MANDATED RESPONSE DATE AS THE SCHOOL RESERVES THE RIGHT TO DISQUALIFY LATE RESPONSES. ALL MANDATES AND REQUESTED SERVICE SCOPES ARE DETAILED IN SAID RFP.  MUST RESPOND AS PER BID INSTRUCTIONS TO BE CONSIDERED AN ACCEPTABLE BID PROPOSAL. ALL MANDATES ARE IDENTIFIED WITHIN BID DOCUMENTS AS IS BID RESPONSE REQUIREMENTS. DO NOT E-MAIL SCHOOL DIRECTLY AS THIS MAY DISQUALIFY YOUR BID RESPONSE!",
+     "rfp_document_urls": [
+      "https://publicdata.usac.org/EPC/Prd/Form470/270010222/17533/23120786-LENAPE%20YR300005_CABLING_BID___xxxxx.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "number": "270010223",
+   "funding_year": "2027",
+   "entity_name": "BIRCH FAMILY SERVICES, INC.",
+   "applicant_type": "School District",
+   "billed_entity_number": "16050374",
+   "city": "NEW YORK",
+   "state": "NY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010223/16050374/23120818-USAC_FCC_FORM_470_APPLICATION_270010223_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-27T12:33:12",
+   "last_modified_at": "2026-12-27T12:33:12",
+   "allowable_contract_date": "2027-01-24",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 1",
+     "service_type": "Data Transmission and/or Internet Access",
+     "function": "Internet Access and Data Transmission Service",
+     "quantity": "9",
+     "unit": "Each",
+     "manufacturer": null,
+     "description": null,
+     "rfp_document_urls": []
+    }
+   ]
+  },
+  {
+   "number": "270010224",
+   "funding_year": "2027",
+   "entity_name": "BIRCH FAMILY SERVICES, INC.",
+   "applicant_type": "School District",
+   "billed_entity_number": "16050374",
+   "city": "NEW YORK",
+   "state": "NY",
+   "website": null,
+   "has_consultant": true,
+   "form_pdf_url": "https://publicdata.usac.org/EPC/Prd/Form470/270010224/16050374/23120824-USAC_FCC_FORM_470_APPLICATION_270010224_CERTIFIED.pdf",
+   "rfp_document_urls": [],
+   "certified_at": "2026-12-27T12:33:44",
+   "last_modified_at": "2026-12-27T12:33:44",
+   "allowable_contract_date": "2027-01-24",
+   "service_requests": [
+    {
+     "id": "1",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Wireless Access Points and Necessary Software and Licenses",
+     "quantity": "75",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "2",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Cabling",
+     "quantity": "30000",
+     "unit": "Feet",
+     "manufacturer": "No Preference",
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "3",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Switches and Necessary Software and Licenses",
+     "quantity": "26",
+     "unit": "Each",
+     "manufacturer": "Aruba or equivalent",
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "4",
+     "category": "Category 2",
+     "service_type": "Internal Connections",
+     "function": "Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses",
+     "quantity": "16",
+     "unit": "Each",
+     "manufacturer": "No Preference",
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "5",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Leased Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
+    },
+    {
+     "id": "6",
+     "category": "Category 2",
+     "service_type": "Managed Internal Broadband Services",
+     "function": "Existing Equipment",
+     "quantity": null,
+     "unit": null,
+     "manufacturer": null,
+     "description": "1. Approximately (75) Aruba Central cloud-based subscription licenses or equivalent. Request is for E-Rate eligible licensing only. Please provide separate pricing for 1-year, 3-year, and 5-year terms-----2. Up to (100) network cabling drops, with a maximum of 300 feet per run (up to 30,000 feet of cabling). To include faceplates, data jacks, all necessary conduit, and associated installation materials. Drops will be installed on an as-needed basis. Please provide per-drop pricing, inclusive of installation, termination, and testing.-----3. Approximately (26) 48-port, Layer 2, PoE+ switches, Aruba or equivalent. To include all necessary E-Rate eligible licenses for up to five years, if applicable. Vendors must separately identify and cost-allocate any ineligible components or services. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----4. Approximately (16) uninterruptible power supplies (UPS), with a minimum capacity of 1000 VA, 1U rack-mountable. Vendors may provide pricing for equipment purchase only, equipment installed and configured, or both options.-----5 - 6. Managed Internal Broadband Services (MIBS) to include the management and operation of up to (11) next-generation firewalls with SD-WAN capabilities. Services to include installation, activation, initial configuration, and on-site training associated with eligible equipment and functionality. Vendors must separately identify and cost-allocate any ineligible components, features, or services.",
+     "rfp_document_urls": []
     }
    ]
   }
